@@ -1,0 +1,353 @@
+{
+  "id": "carpathians-popadia-osmoloda-001",
+  "slug": "popadia-from-osmoloda",
+  "name": "Попадинське кільце з Осмолоди",
+  "short_description": "Триденне кільце від Осмолоди через Грофу, Паренки, Коретвину й Велику Попадю (1740 м): один із найвіддаленіших і найскладніших горганських маршрутів, переважно без маркування.",
+  "description": "Велика Попадя (1740 м) вершина на вододілі річок Тересва й Лімниця, на межі Рожнятівського району Івано-Франківської області та Тячівського району Закарпатської області. Класичне Попадинське кільце стартує в Осмолоді (близько 713 м) і проходить через Грофу, Паренки, Малу й Велику Попадю, Коретвину та Петрос Горганський, а потім повертається долиною. Маршрут довгий (близько 40 км) із набором понад 2000 м, переважно без маркування, із ділянками жерепу, тому підходить лише досвідченим туристам.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська та Закарпатська області",
+    "range": "Горгани, Українські Карпати",
+    "protected_area": "Ландшафтний заказник «Грофа»",
+    "nearest_settlement": "Осмолода"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Велика Попадя",
+    "elevation_m": 1740
+  },
+  "start": {
+    "name": "Село Осмолода",
+    "elevation_m": 713,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Село Осмолода",
+    "elevation_m": 713,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Осмолода (старт/фініш)",
+      "type": "start",
+      "elevation_m": 713,
+      "coordinates": null,
+      "description": "Початок кільця."
+    },
+    {
+      "name": "Гора Грофа",
+      "type": "peak",
+      "elevation_m": 1748,
+      "coordinates": {
+        "lat": 48.62019,
+        "lon": 23.93118
+      },
+      "description": "Перша велика вершина кільця."
+    },
+    {
+      "name": "Гора Паренки",
+      "type": "peak",
+      "elevation_m": 1735,
+      "coordinates": null,
+      "description": "Вершина на гребені."
+    },
+    {
+      "name": "Гора Велика Попадя",
+      "type": "summit",
+      "elevation_m": 1740,
+      "coordinates": null,
+      "description": "На вододілі Тересви й Лімниці."
+    },
+    {
+      "name": "Гора Коретвина",
+      "type": "peak",
+      "elevation_m": 1671,
+      "coordinates": null,
+      "description": "Далі гребенем до Петроса Горганського."
+    }
+  ],
+  "metrics": {
+    "distance_km": 40.6,
+    "elevation_gain_m": 2038,
+    "elevation_loss_m": null,
+    "min_elevation_m": 713,
+    "max_elevation_m": 1740,
+    "duration_hours": {
+      "min": 16,
+      "max": 20
+    },
+    "days": 3,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.7,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 3,
+      "navigation": 4,
+      "objective_hazards": 3,
+      "remoteness": 5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": null,
+    "winter_notes": null,
+    "weather_notes": "Оптимальний час червень–вересень за каталогом karpaty.rocks."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree",
+    "dwarf_pine"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Каталог karpaty.rocks позначає маршрут як немаркований (може бути частково маркований); потрібні GPX і досвід орієнтування."
+  },
+  "variants": [
+    {
+      "id": "loop_40",
+      "name": "Осмолода — Грофа — Коретвина — Попадя",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Основний варіант: 40,6 км, набір 2038 м, висоти 713–1723 м (karpaty.rocks).",
+      "recommended_direction": null
+    },
+    {
+      "id": "via_parenky",
+      "name": "З Паренками",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "42,5 км, набір 1982 м, висоти 722–1744 м (karpaty.rocks).",
+      "recommended_direction": null
+    },
+    {
+      "id": "vpohid_36",
+      "name": "Попадинське кільце (vpohid)",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "36,6 км, 3 дні, рівень «досвідчений»; турист питав про прохідність жерепу за Коретвиною.",
+      "recommended_direction": null
+    },
+    {
+      "id": "mandry_41",
+      "name": "Грофецько-Попадійське кільце",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "40,9 км, 3–4 дні, з хребтом Матагів і Малою Попадею (mandry.if.ua).",
+      "recommended_direction": null
+    },
+    {
+      "id": "one_day_darov",
+      "name": "Одноденний на Попадю долиною Дарів",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Долина Дарів — Дальній Дарів — хребет Дарів — Прелука — Коретвина — Попадя (karpaty.info; довжину не вказано).",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "До села Осмолода з Калуша чи Івано-Франківська автобусом; частина описів стартує від КПП при виході з села.",
+    "public_transport": "Автобуси на Осмолоду; розклад не перевірений.",
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл заказника «Грофа»",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [
+      {
+        "name": "Туристичний притулок на полонині Плісце",
+        "type": "shelter",
+        "capacity": null,
+        "elevation_m": null,
+        "notes": "На початковій частині маршруту до Грофи; стан не перевірений."
+      }
+    ],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "navigation",
+        "severity": "high",
+        "description": "Маршрут переважно без маркування, є ділянки жерепу; потрібен GPX і досвід орієнтування."
+      },
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "Три дні, понад 2000 м набору, віддалена місцевість."
+      },
+      {
+        "type": "dwarf_pine",
+        "severity": "medium",
+        "description": "За відгуками на ділянці після Коретвини може бути важкопрохідний жереп."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди на відкритих гребенях Горган."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Гора Мала Попадя",
+      "type": "peak",
+      "elevation_m": 1597,
+      "coordinates": null,
+      "description": "На шляху до Великої Попаді."
+    },
+    {
+      "name": "Гора Коретвина",
+      "type": "peak",
+      "elevation_m": 1671,
+      "coordinates": null,
+      "description": "Також пишуть Коритвина."
+    },
+    {
+      "name": "Гора Петрос Горганський",
+      "type": "peak",
+      "elevation_m": 1702,
+      "coordinates": null,
+      "description": "За польською картою 1935 р.; перехід від Коретвини майже без зміни висоти."
+    },
+    {
+      "name": "Гора Паренки",
+      "type": "peak",
+      "elevation_m": 1735,
+      "coordinates": null,
+      "description": "Вершина на гребені."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Осмолода через Грофу, Коретвину, Попадю (karpaty.rocks)",
+      "url": "https://karpaty.rocks/s-osmoloda-cherez-g-grofa-g-koretvyna-g-popadya-do-s-osmoloda",
+      "accessed": "2026-11-19",
+      "used_for": "40,6 км, набір 2038 м, висоти 713–1723 м"
+    },
+    {
+      "title": "Осмолода через Грофу, Паренки, Коретвину, Попадю (karpaty.rocks)",
+      "url": "https://karpaty.rocks/s-osmoloda-cherez-g-grofa-g-parenky-g-koretvyna-g-popadya-do-s-osmoloda",
+      "accessed": "2026-11-19",
+      "used_for": "42,5 км, набір 1982 м, без маркування"
+    },
+    {
+      "title": "Попадинське кільце (vpohid)",
+      "url": "https://vpohid.com.ua/routes/v/route/34",
+      "accessed": "2026-11-19",
+      "used_for": "36,6 км, 3 дні, досвідчений"
+    },
+    {
+      "title": "Грофецько-Попадійське кільце (mandry.if.ua)",
+      "url": "https://mandry.if.ua/103-marshrut-grofecko-popadyske-klce-orani-karpati.html",
+      "accessed": "2026-11-19",
+      "used_for": "40,9 км, 3–4 дні, вершини, висоти Попаді 1740 м"
+    },
+    {
+      "title": "Осмолода: маршрути (karpaty.info)",
+      "url": "https://www.karpaty.info/ua/uk/if/kl/osmoloda/routes/",
+      "accessed": "2026-11-19",
+      "used_for": "одноденний маршрут на Попадю, висота 1740,6 м"
+    },
+    {
+      "title": "Велике Попадинське кільце (author-tour)",
+      "url": "https://author-tour.com.ua/ua/tour/opisanie/avtorskiy-tour-pohod-v-gory-diki-gorgani-velike-popadinske-kilce",
+      "accessed": "2026-11-19",
+      "used_for": "поденний розклад, 4 дні"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час 16–20 год обчислено за правилом Нейсміта (≈13,5 год) із запасом, а не взято із джерела; джерела дають 3–4 дні",
+      "Довжина 36,6–42,5 км і набір 1982–2038 м у різних джерелах",
+      "Перевірити умови для заказника «Грофа» і прохідність жерепу за Коретвиною",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

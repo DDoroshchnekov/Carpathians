@@ -1,0 +1,257 @@
+{
+  "id": "carpathians-pozhyzhevska-nesamovyte-zaroslyak-001",
+  "slug": "pozhyzhevska-nesamovyte-zaroslyak",
+  "name": "Заросляк – Несамовите – Пожижевська (коло)",
+  "short_description": "Коло із Заросляка через озеро Несамовите, Туркул і Пожижевську: 13,8 км, ~6 год.",
+  "description": "За vpohid: кільцевий маршрут 13,8 км, набір 699 м, ~6 год, «Початківець». Старт і фініш на Заросляку (1270 м). Точки: водоспад Данцежик (1424 м), озеро Несамовите (1735 м), Скали (1820 м), Верхнє озеро (1630 м), Туркул (1933 м), Данцер (1855 м), Пожижевська (1822 м). Спуск із Пожижевської крутий, із заростями й слизький у вологу погоду. Біля Несамовитого є джерело, що не пересихає; дрова практично недоступні — газовий пальник.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": "Карпатський національний природний парк",
+    "nearest_settlement": "Ворохта (Заросляк)"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Пожижевська",
+    "elevation_m": 1822
+  },
+  "start": {
+    "name": "Заросляк",
+    "elevation_m": 1270,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Заросляк",
+    "elevation_m": 1270,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Заросляк (старт/фініш)",
+      "type": "start",
+      "elevation_m": 1270,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Данцежик",
+      "type": "waterfall",
+      "elevation_m": 1424,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро Несамовите",
+      "type": "lake",
+      "elevation_m": 1735,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Туркул",
+      "type": "peak",
+      "elevation_m": 1933,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Пожижевська",
+      "type": "summit",
+      "elevation_m": 1822,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 13.8,
+    "elevation_gain_m": 699,
+    "elevation_loss_m": null,
+    "min_elevation_m": 1266,
+    "max_elevation_m": 1933,
+    "duration_hours": {
+      "min": 6,
+      "max": 7.8
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.75,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3,
+      "technical": 2.5,
+      "navigation": 3.5,
+      "objective_hazards": 2.5,
+      "remoteness": 2.5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано; коментар згадує помаранчеві мітки."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт на Заросляку; з Ворохти трансфер ~200–350 грн (коментарі, можуть бути застарілі).",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "steep",
+        "severity": "medium",
+        "description": "Спуск із Пожижевської крутий, із заростями, слизький у вологу погоду."
+      },
+      {
+        "type": "navigation",
+        "severity": "medium",
+        "description": "Кілька розвилок: легко збитись зі стежки."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Озеро Несамовите",
+      "type": "lake",
+      "elevation_m": 1735,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Туркул",
+      "type": "peak",
+      "elevation_m": 1933,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Пожижевська",
+      "type": "summit",
+      "elevation_m": 1822,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Данцежик",
+      "type": "waterfall",
+      "elevation_m": 1424,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Заросляк – оз. Несамовите – г. Пожижевська – Заросляк (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/9/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, вода"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Не плутати з наявним nesamovyte-zaroslyak",
+      "Платний вхід у НПП — перевірити",
+      "Час 6 год із джерела; +30% верхня межа",
+      "Час із джерела (~6 год)",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

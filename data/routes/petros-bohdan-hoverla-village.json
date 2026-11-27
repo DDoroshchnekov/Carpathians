@@ -1,0 +1,265 @@
+{
+  "id": "carpathians-petros-bohdan-hoverla-village-001",
+  "slug": "petros-bohdan-hoverla-village",
+  "name": "Петрос: Богдан – село Говерла (2 дні)",
+  "short_description": "Дводенний лінійний перехід на Петрос (2020 м) із села Богдан через полонину Рогнеська до села Говерла.",
+  "description": "За vpohid: 46,6 км, набір 1415 м, 2 дні, рівень «Любитель». Старт у Богдані (549 м), фініш у селі Говерла (669 м). Точки: Рогнеська полонина (кошари, вода, кемпінги), Петросул (1848 м), Комин (1850 м), печера під Петросом (1865 м), Петрос (2020 м), Клявза Говерла (762 м). Біля Петроса є місця для наметів, джерела й проста колиба.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська область",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": "Карпатський біосферний заповідник",
+    "nearest_settlement": "Богдан"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Петрос",
+    "elevation_m": 2020
+  },
+  "start": {
+    "name": "Богдан",
+    "elevation_m": 549,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Село Говерла",
+    "elevation_m": 669,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Богдан (старт)",
+      "type": "start",
+      "elevation_m": 549,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Рогнеська полонина",
+      "type": "meadow",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Кошари, вода, місця для наметів."
+    },
+    {
+      "name": "Петросул",
+      "type": "peak",
+      "elevation_m": 1848,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Петрос",
+      "type": "summit",
+      "elevation_m": 2020,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Клявза Говерла",
+      "type": "poi",
+      "elevation_m": 762,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Говерла, село (фініш)",
+      "type": "finish",
+      "elevation_m": 669,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 46.6,
+    "elevation_gain_m": 1415,
+    "elevation_loss_m": null,
+    "min_elevation_m": 549,
+    "max_elevation_m": 2020,
+    "duration_hours": {
+      "min": 14.0,
+      "max": 18.2
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.47,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4.5,
+      "technical": 2,
+      "navigation": 3,
+      "objective_hazards": 3,
+      "remoteness": 4.5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Богдані, фініш у селі Говерла (Рахівський район).",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "~47 км і ~1400 м набору за 2 дні."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      },
+      {
+        "type": "border_zone",
+        "severity": "medium",
+        "description": "Район поблизу кордону: перевірити, чи потрібен дозвіл прикордонної служби."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Петрос",
+      "type": "summit",
+      "elevation_m": 2020,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Петросул",
+      "type": "peak",
+      "elevation_m": 1848,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Комин",
+      "type": "peak",
+      "elevation_m": 1850,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Печера під Петросом",
+      "type": "cave",
+      "elevation_m": 1865,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Вихід на Петрос з сіл Богдан та Говерла (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/64/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, вода, ночівля"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Каталог: 45,6 км; сторінка: 46,6 км — взято сторінку",
+      "Час у годинах — моя оцінка; джерело: 2 дні",
+      "Коментар 2025 запитує, чи маршрут відкритий — відповіді нема: перевірити доступність (заповідник, прикордонна зона)",
+      "Транспорт до Богдана й Говерли складніший, ніж до інших стартів Чорногори (за джерелом)",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

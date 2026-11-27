@@ -1,0 +1,285 @@
+{
+  "id": "carpathians-chornohora-hoverla-village-loop-001",
+  "slug": "chornohora-hoverla-village-loop",
+  "name": "Чорногора з села Говерла (коло, 2 дні)",
+  "short_description": "Дводенне коло з села Говерла через озера Верхнє й Несамовите, Ребру, Гутин Томнатик і Бребенескул.",
+  "description": "За vpohid: 35,1 км, набір 1390 м, ~2 дні. Старт і фініш у селі Говерла (669 м, Рахівський район). Точки: Клявза Говерла (762 м), Верхнє озеро (1630 м), Скелі (1820 м), Туркул (1933 м), Несамовите (1735 м), Дзеркало Шпиць (1847 м), Ребра (2001 м), Гутин Томнатик (2016 м), Бребенескул (1792 м), полонина Лемська (1825 м). Дрова практично недоступні — потрібен газовий пальник.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська область",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": "Карпатський біосферний заповідник",
+    "nearest_settlement": "Говерла (село)"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Гутин Томнатик",
+    "elevation_m": 2016
+  },
+  "start": {
+    "name": "Село Говерла",
+    "elevation_m": 669,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Село Говерла",
+    "elevation_m": 667,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Говерла, село (старт/фініш)",
+      "type": "start",
+      "elevation_m": 669,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Верхнє озеро",
+      "type": "lake",
+      "elevation_m": 1630,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Туркул",
+      "type": "peak",
+      "elevation_m": 1933,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Несамовите",
+      "type": "lake",
+      "elevation_m": 1735,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ребра",
+      "type": "peak",
+      "elevation_m": 2001,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Гутин Томнатик",
+      "type": "summit",
+      "elevation_m": 2016,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Бребенескул",
+      "type": "lake",
+      "elevation_m": 1792,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 35.1,
+    "elevation_gain_m": 1390,
+    "elevation_loss_m": null,
+    "min_elevation_m": 667,
+    "max_elevation_m": 2016,
+    "duration_hours": {
+      "min": 11.1,
+      "max": 14.4
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.38,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 2,
+      "navigation": 3,
+      "objective_hazards": 3.5,
+      "remoteness": 4
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у селі Говерла (Рахівський район); громадський транспорт повільний.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "border_zone",
+        "severity": "high",
+        "description": "Коментар: група без дозволу Державної міграційної служби розвернута на КПП Дземброня; дозвіл оформлюється наперед."
+      },
+      {
+        "type": "navigation",
+        "severity": "medium",
+        "description": "Біля урочища Кліфа стара стежка заросла: потрібен навігатор."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      },
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "~35 км за 2 дні."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Гутин Томнатик",
+      "type": "summit",
+      "elevation_m": 2016,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ребра",
+      "type": "peak",
+      "elevation_m": 2001,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Туркул",
+      "type": "peak",
+      "elevation_m": 1933,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Несамовите",
+      "type": "lake",
+      "elevation_m": 1735,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Бребенескул",
+      "type": "lake",
+      "elevation_m": 1792,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Чорногора з села Говерла (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/65/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, вода, небезпеки"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "КРИТИЧНО: прикордонна зона й дозвіл — уточнити, чи доступна ділянка Бребенескул",
+      "Сторінка не вказує складність; рівень мій",
+      "Час у годинах — оцінка; джерело: ~2 дні",
+      "Дорога вздовж Бребенескула в 2020 р. була розмита (коментар)",
+      "Висота Бребенескула 1792 м (озеро)",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

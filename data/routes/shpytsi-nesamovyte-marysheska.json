@@ -1,0 +1,265 @@
+{
+  "id": "carpathians-shpytsi-nesamovyte-marysheska-001",
+  "slug": "shpytsi-nesamovyte-marysheska",
+  "name": "Шпиці й Несамовите повз Маришевську (коло)",
+  "short_description": "Одноденне коло із Заросляка через Маришевську, Гомул, Шпиці й озеро Несамовите.",
+  "description": "За vpohid: кільцевий маршрут 14,3 км, набір 788 м, ~7 год, «Любитель». Старт на Заросляку (≈1120 м), біля першого з двох мостів. Точки: Мала Маришевська (1452 м), хрест УПА (1410 м), Велика Маришевська (1567 м), Гомул (1788 м), Шпиці (1863 м), Дзеркало Шпиць (1847 м), Несамовите (1735 м), Туркул (1933 м), Скали (1820 м), Данцер (1855 м), водоспад Данцежик (1424 м). Маркування: неофіційні помаранчеві мітки до Маришевської, потім без позначень до Шпиць.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": "Карпатський національний природний парк",
+    "nearest_settlement": "Ворохта (Заросляк)"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Шпиці",
+    "elevation_m": 1863
+  },
+  "start": {
+    "name": "Заросляк (перший міст)",
+    "elevation_m": 1120,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Заросляк (другий міст)",
+    "elevation_m": 1136,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Заросляк (старт)",
+      "type": "start",
+      "elevation_m": 1120,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Велика Маришевська",
+      "type": "peak",
+      "elevation_m": 1567,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Гомул",
+      "type": "peak",
+      "elevation_m": 1788,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Шпиці",
+      "type": "summit",
+      "elevation_m": 1863,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро Несамовите",
+      "type": "lake",
+      "elevation_m": 1735,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Данцежик",
+      "type": "waterfall",
+      "elevation_m": 1424,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 14.3,
+    "elevation_gain_m": 788,
+    "elevation_loss_m": null,
+    "min_elevation_m": 1120,
+    "max_elevation_m": 1933,
+    "duration_hours": {
+      "min": 7,
+      "max": 9.1
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.08,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3.5,
+      "technical": 2.5,
+      "navigation": 4,
+      "objective_hazards": 3,
+      "remoteness": 2.5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Неофіційні помаранчеві мітки до Маришевської; далі до Шпиць без позначень; ділянка від Несамовитого вниз марковано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Потяг до Ворохти, далі таксі на Заросляк (200–350 грн, коментарі).",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "navigation",
+        "severity": "high",
+        "description": "Неозначені ділянки, легко збитись; коментарі розходяться щодо повороту біля хреста УПА."
+      },
+      {
+        "type": "wind",
+        "severity": "medium",
+        "description": "Сильний холодний вітер на хребті."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Шпиці",
+      "type": "summit",
+      "elevation_m": 1863,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Гомул",
+      "type": "peak",
+      "elevation_m": 1788,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро Несамовите",
+      "type": "lake",
+      "elevation_m": 1735,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ребра",
+      "type": "peak",
+      "elevation_m": 2001,
+      "coordinates": null,
+      "description": "Можна додати ~1,6 км туди й назад."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Гора Шпиці і озеро Несамовите попри Маришевську (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/126/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, маркування, транспорт"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Дозвіл: коментарі суперечать (деякі кажуть, що не потрібен — прикордонна зона починається після Бребенескула)",
+      "Не офіційна стежка НПП",
+      "Перетин з shpytsi-zaroslyak і marysheska-vorokhta",
+      "Час 7 год із джерела; +30% верхня межа",
+      "Час із джерела (~7 год)",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

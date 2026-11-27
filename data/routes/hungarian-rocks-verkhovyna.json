@@ -1,0 +1,214 @@
+{
+  "id": "carpathians-hungarian-rocks-verkhovyna-001",
+  "slug": "hungarian-rocks-verkhovyna",
+  "name": "Угорські скелі (Верховина)",
+  "short_description": "Дуже коротка легка прогулянка до Угорських скель біля Верховини: 0,6 км.",
+  "description": "Короткий жовто-марковий маршрут 0,6 км із набором 153 м і висотами від 1117 до 1253 м. Старт і фініш у Верховині. Найкращий сезон — з травня по жовтень; узимку можливий глибокий сніг.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Покутсько-Буковинські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Верховина"
+  },
+  "route_type": "radial",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Угорські скелі",
+    "elevation_m": 1253
+  },
+  "start": {
+    "name": "Верховина",
+    "elevation_m": 1117,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Верховина",
+    "elevation_m": 1117,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Верховина (старт)",
+      "type": "start",
+      "elevation_m": 1117,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Угорські скелі",
+      "type": "summit",
+      "elevation_m": 1253,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 0.6,
+    "elevation_gain_m": 153,
+    "elevation_loss_m": null,
+    "min_elevation_m": 1117,
+    "max_elevation_m": 1253,
+    "duration_hours": {
+      "min": 0.5,
+      "max": 0.7
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "easy",
+    "overall_score": 1.0,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 1,
+      "technical": 1,
+      "navigation": 1,
+      "objective_hazards": 1,
+      "remoteness": 1
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path"
+  ],
+  "waymarking": {
+    "marked": true,
+    "colors": [
+      "yellow"
+    ],
+    "notes": "Жовте."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Верховині.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "winter",
+        "severity": "medium",
+        "description": "Узимку можливий глибокий сніг: потрібен досвід і спорядження."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Угорські скелі",
+      "type": "summit",
+      "elevation_m": 1253,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Джерело",
+      "type": "spring",
+      "elevation_m": 1200,
+      "coordinates": null,
+      "description": "~0,5 км від старту, 180 м від стежки, не перевірене."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Karpaty.rocks, node/24117",
+      "url": "https://karpaty.rocks/en/node/24117",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти, час, маркування"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Тип маршруту (радіальний чи петля) і точка найвищої висоти — уточнити",
+      "Назва «Угорські скелі» у джерелі — Hungarian Rocks",
+      "Мін. висота 1117 м — із каталогу, «Верховина» як селище лежить нижче: уточнити старт",
+      "Час із джерела (~0,5 год)",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

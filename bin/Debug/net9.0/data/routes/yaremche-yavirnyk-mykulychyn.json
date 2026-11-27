@@ -1,0 +1,296 @@
+{
+  "id": "carpathians-yaremche-yavirnyk-mykulychyn-001",
+  "slug": "yaremche-yavirnyk-ridge-mykulychyn",
+  "name": "Яремче — хребет Явірник — Микуличин",
+  "short_description": "Лінійний одноденний перехід із Яремче через хребет Явірник (1467 м) до Микуличина: 24 км і понад 1100 м набору, з видами й полонинами.",
+  "description": "Маршрут стартує в Яремче (близько 523 м), піднімається на хребет Явірник і виходить на висоту близько 1467 м, а потім спускається в село Микуличин. Це один із найдовших одноденних переходів околиць Яремче. На шляху є хатка на висоті близько 1200 м (за каталогом, стан не перевірений), а в Микуличині Троїцька церква й Музей звичаєвої символіки Гуцульщини. Дводенний варіант цього ж переходу має довжину 24,2 км із набором 1227 м.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Горгани, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Яремче / Микуличин"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Явірник",
+    "elevation_m": 1467
+  },
+  "start": {
+    "name": "Місто Яремче",
+    "elevation_m": 523,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Місто Яремче",
+    "elevation_m": 523,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Яремче (старт)",
+      "type": "start",
+      "elevation_m": 523,
+      "coordinates": null,
+      "description": "Початок маршруту."
+    },
+    {
+      "name": "Хатка біля Микуличина",
+      "type": "shelter",
+      "elevation_m": 1199,
+      "coordinates": null,
+      "description": "За каталогом на 15,9 км від старту; стан не перевірений."
+    },
+    {
+      "name": "Микуличин (фініш)",
+      "type": "finish",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Село, кінцева точка."
+    }
+  ],
+  "metrics": {
+    "distance_km": 24.2,
+    "elevation_gain_m": 1156,
+    "elevation_loss_m": null,
+    "min_elevation_m": 523,
+    "max_elevation_m": 1467,
+    "duration_hours": {
+      "min": 8,
+      "max": 10
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.85,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 2,
+      "navigation": 3,
+      "objective_hazards": 2,
+      "remoteness": 3
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": null,
+    "winter_notes": null,
+    "weather_notes": "Сезонність за джерелами не перевірена."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Дані про маркування не підтверджені."
+  },
+  "variants": [
+    {
+      "id": "one_day",
+      "name": "Одноденний перехід",
+      "marker_color": null,
+      "length_km_one_way": 24.2,
+      "duration_up_hours": null,
+      "character": "24,2 км, набір 1156 м, висоти 523–1467 м, ≈8 год чистого ходу (karpaty.rocks).",
+      "recommended_direction": null
+    },
+    {
+      "id": "two_day",
+      "name": "Дводенний варіант",
+      "marker_color": null,
+      "length_km_one_way": 24.2,
+      "duration_up_hours": null,
+      "character": "24,2 км, набір 1227 м, висоти 521–1442 м.",
+      "recommended_direction": null
+    },
+    {
+      "id": "yavirnyk_peak",
+      "name": "Через гору Явірник до Яремче",
+      "marker_color": null,
+      "length_km_one_way": 19.3,
+      "duration_up_hours": null,
+      "character": "19,3 км, набір 1052 м, висоти 500–1499 м, 2 дні.",
+      "recommended_direction": null
+    },
+    {
+      "id": "polonyna",
+      "name": "Микуличин — полонина Явірник — Яремче",
+      "marker_color": null,
+      "length_km_one_way": 16.3,
+      "duration_up_hours": null,
+      "character": "16,3 км, набір 833 м, висоти 521–1230 м.",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "До Яремче (залізнична станція й автобуси); фініш у Микуличині.",
+    "public_transport": "Потяг або автобус до Яремче; розклад не перевірений.",
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл на територію",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [
+      {
+        "name": "Хатка біля Микуличина",
+        "type": "shelter",
+        "capacity": null,
+        "elevation_m": 1199,
+        "notes": "За каталогом karpaty.rocks; не перевірено."
+      }
+    ],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "fatigue",
+        "severity": "medium",
+        "description": "Довгий день з набором понад 1100 м, ≈8 год чистого ходу."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Відкриті ділянки хребта: швидка зміна погоди."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Троїцька церква в Микуличині",
+      "type": "church",
+      "elevation_m": 622,
+      "coordinates": null,
+      "description": "Старовинна церква біля фінішу."
+    },
+    {
+      "name": "Музей звичаєвої символіки Гуцульщини",
+      "type": "museum",
+      "elevation_m": 622,
+      "coordinates": null,
+      "description": "У Микуличині."
+    },
+    {
+      "name": "Скеля Слон",
+      "type": "rocks",
+      "elevation_m": 539,
+      "coordinates": null,
+      "description": "Біля Яремче."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Яремче через хр. Явірник до Микуличина, одноденний (karpaty.rocks)",
+      "url": "https://karpaty.rocks/m-yaremche-cherez-hr-yavirnyk-do-s-mykulychyn",
+      "accessed": "2026-11-19",
+      "used_for": "24,2 км, набір 1156 м, 523–1467 м, ≈8 год"
+    },
+    {
+      "title": "Яремче через хр. Явірник до Микуличина, багатоденний (karpaty.rocks)",
+      "url": "https://karpaty.rocks/m-yaremche-cherez-hr-yavirnik-do-s-mikulichin",
+      "accessed": "2026-11-19",
+      "used_for": "24,2 км, набір 1227 м, 521–1442 м"
+    },
+    {
+      "title": "Микуличин через г. Явірник до Яремче (karpaty.rocks)",
+      "url": "https://karpaty.rocks/s-mykulychyn-cherez-g-yavirnyk-do-m-yaremche",
+      "accessed": "2026-11-19",
+      "used_for": "19,3 км, набір 1052 м, пам'ятки Микуличина"
+    },
+    {
+      "title": "Микуличин через пол. Явірник до Яремче (karpaty.rocks)",
+      "url": "https://karpaty.rocks/s-mikulichin-cherez-pol-yavirnik-do-m-yaremche",
+      "accessed": "2026-11-19",
+      "used_for": "16,3 км, набір 833 м"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час 8–10 год: нижня межа з каталогу (чистий хід ≈8 год), верхня моя оцінка із запасом",
+      "Довжина й набір відрізняються між варіантами одного маршруту; точні цифри з GPX",
+      "Перевірити маркування й наявність хатки",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

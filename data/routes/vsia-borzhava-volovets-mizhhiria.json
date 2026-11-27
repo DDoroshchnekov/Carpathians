@@ -1,0 +1,279 @@
+{
+  "id": "carpathians-vsia-borzhava-volovets-mizhhiria-001",
+  "slug": "vsia-borzhava-volovets-mizhhiria",
+  "name": "Вся Боржава: Воловець – Міжгір'я (3 дні)",
+  "short_description": "Триденний перехід усім хребтом Боржави через Великий Верх, Стій і Менчул.",
+  "description": "Лінійний маршрут 53,2 км із набором 1922 м від Воловця (491 м) до Міжгір'я (436 м) через Плай, Великий Верх (1598 м), Стій (1681 м), руїни РЛС, Гимбу, Жид-Магуру (1517 м) і Менчул (1247 м). Рівень за каталогом «Любитель». За відповіддю сайту дозвіл прикордонників не потрібен, бо маршрут далеко від кордону. Коментарі згадують табори ромів і людні місця біля Шипоту.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська область",
+    "range": "Полонинський хребет (Боржава), Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Воловець"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Стій",
+    "elevation_m": 1681
+  },
+  "start": {
+    "name": "Воловець",
+    "elevation_m": 491,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Міжгір'я",
+    "elevation_m": 436,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Воловець (старт)",
+      "type": "start",
+      "elevation_m": 491,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Плай",
+      "type": "peak",
+      "elevation_m": 1323,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Великий Верх",
+      "type": "peak",
+      "elevation_m": 1598,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Стій",
+      "type": "summit",
+      "elevation_m": 1681,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Руїни РЛС",
+      "type": "ruin",
+      "elevation_m": 1657,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Жид-Магура",
+      "type": "peak",
+      "elevation_m": 1517,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Менчул",
+      "type": "peak",
+      "elevation_m": 1247,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Міжгір'я (фініш)",
+      "type": "finish",
+      "elevation_m": 436,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 53.2,
+    "elevation_gain_m": 1922,
+    "elevation_loss_m": null,
+    "min_elevation_m": 436,
+    "max_elevation_m": 1681,
+    "duration_hours": {
+      "min": 16.5,
+      "max": 21.5
+    },
+    "days": 3,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.27,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4.5,
+      "technical": 2,
+      "navigation": 3,
+      "objective_hazards": 2.5,
+      "remoteness": 4
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "dirt_road"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Воловці, фініш у Міжгір'ї (автостанція).",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "~53 км за три дні."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      },
+      {
+        "type": "people",
+        "severity": "low",
+        "description": "Коментарі згадують табори ромів і людні кемпінги."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Стій",
+      "type": "summit",
+      "elevation_m": 1681,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Великий Верх",
+      "type": "peak",
+      "elevation_m": 1598,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Мала Гимба",
+      "type": "peak",
+      "elevation_m": 1416,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро на полонині Боржава",
+      "type": "lake",
+      "elevation_m": 1411,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Вся Боржава (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/50/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, точки й висоти, відповідь про прикордонну зону"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Макс. висота 1681 м — за списком точок",
+      "Час у годинах — моя оцінка; джерело: 3 дні",
+      "Додати воду (джерела в списку точок) і місця для кемпінгу",
+      "Таксі Воловець–Міжгір'я ≈1000 грн (коментар 2024, не перевірено)",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "id": "carpathians-yayko-perehinske-moloda-osmoloda-001",
+  "slug": "yayko-perehinske-moloda-osmoloda",
+  "name": "Яйко-Перегінське та Молода з Осмолоди",
+  "short_description": "Дводенне (можна за день) коло з Осмолоди на Яйко-Перегінське (1595 м) і Молоду (1723 м).",
+  "description": "За vpohid: 31,7 км, набір 1192 м, ~2 дні (можливий і день), «Любитель». Старт і фініш в Осмолоді (718/750 м). Точки: водоспад Мшана (800 м), Яйко-Перегінське (1595 м), Монумент туристу (1542 м), Молода (1723 м). Є гірський притулок біля місця ночівлі між вершинами; джерело на маршруті — погана якість води.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Горгани, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Осмолода"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Молода",
+    "elevation_m": 1723
+  },
+  "start": {
+    "name": "Осмолода",
+    "elevation_m": 718,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Осмолода",
+    "elevation_m": 750,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Осмолода (старт/фініш)",
+      "type": "start",
+      "elevation_m": 718,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Мшана",
+      "type": "waterfall",
+      "elevation_m": 800,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Яйко-Перегінське",
+      "type": "peak",
+      "elevation_m": 1595,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Молода",
+      "type": "summit",
+      "elevation_m": 1723,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 31.7,
+    "elevation_gain_m": 1192,
+    "elevation_loss_m": null,
+    "min_elevation_m": 718,
+    "max_elevation_m": 1723,
+    "duration_hours": {
+      "min": 9.9,
+      "max": 12.9
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.23,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 2.5,
+      "navigation": 3,
+      "objective_hazards": 2.5,
+      "remoteness": 4
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "rocky_scree",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт в Осмолоді.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "water",
+        "severity": "medium",
+        "description": "Єдине джерело на маршруті має погану воду; рекомендована ночівля біля притулку, де є вода."
+      },
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "~1200 м набору."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Молода",
+      "type": "summit",
+      "elevation_m": 1723,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Яйко-Перегінське",
+      "type": "peak",
+      "elevation_m": 1595,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Монумент туристу",
+      "type": "poi",
+      "elevation_m": 1542,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Мшана",
+      "type": "waterfall",
+      "elevation_m": 800,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Яйко-Перегінське та гора Молода (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/105/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, вода, притулок"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час у годинах — оцінка; джерело: ~2 дні",
+      "Прикордонна зона не згадується",
+      "Перетин з іншими горганськими файлами",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "carpathians-kukul-vorokhta-voronenko-001",
+  "slug": "kukul-vorokhta-voronenko",
+  "name": "Полонина Кукул: Ворохта – Вороненко (2 дні)",
+  "short_description": "Дводенний перехід полониною Кукул (1540 м) від Ворохти до Вороненка з багатьма джерелами й місцями для кемпінгу.",
+  "description": "За vpohid: 22,6 км, набір 764 м, 2 дні, рівень «Початківець». Старт у Ворохті (745 м), фініш у Вороненку (828 м). Точки: церква Успіння (743 м), музей-хата (819 м), Кичера (1225 м), Кукул (1540 м), військові поховання ПСВ, Під-Берди (1388 м), Буковина (1216 м), гойдалка (1112 м). Багато джерел і місць для наметів, кошари. Можна пройти і навпаки.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Українські Карпати (масив уточнити)",
+    "protected_area": null,
+    "nearest_settlement": "Ворохта"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Кукул",
+    "elevation_m": 1540
+  },
+  "start": {
+    "name": "Ворохта",
+    "elevation_m": 745,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Вороненко",
+    "elevation_m": 828,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Ворохта (старт)",
+      "type": "start",
+      "elevation_m": 745,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Кичера",
+      "type": "peak",
+      "elevation_m": 1225,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Кукул",
+      "type": "summit",
+      "elevation_m": 1540,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Під-Берди",
+      "type": "peak",
+      "elevation_m": 1388,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Вороненко (фініш)",
+      "type": "finish",
+      "elevation_m": 828,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 22.6,
+    "elevation_gain_m": 764,
+    "elevation_loss_m": null,
+    "min_elevation_m": 743,
+    "max_elevation_m": 1540,
+    "duration_hours": {
+      "min": 6.9,
+      "max": 9.0
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.52,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3,
+      "technical": 1.5,
+      "navigation": 2.5,
+      "objective_hazards": 2.5,
+      "remoteness": 3
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "dirt_road"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Електричкою до Ворохти / Вороненка (за коментарем).",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "steep",
+        "severity": "medium",
+        "description": "Круте закінчення підйому з корінням (коментар)."
+      },
+      {
+        "type": "mud",
+        "severity": "low",
+        "description": "Багнюка й колії квадроциклів після дощу."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      },
+      {
+        "type": "border_zone",
+        "severity": "medium",
+        "description": "Район поблизу кордону: перевірити, чи потрібен дозвіл прикордонної служби."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Кукул",
+      "type": "summit",
+      "elevation_m": 1540,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Кичера",
+      "type": "peak",
+      "elevation_m": 1225,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Під-Берди",
+      "type": "peak",
+      "elevation_m": 1388,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Полонина Кукул з Ворохти у Вороненко (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/71/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, вода, транспорт"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час у годинах — моя оцінка; джерело: 2 дні",
+      "Прикордонні коментарі суперечливі; офіційної відповіді на сторінці немає",
+      "Не плутати з наявним kukul-lazeshchyna",
+      "Добирання: електрички до Ворохти й Вороненка (коментарі кажуть про запізнення)",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

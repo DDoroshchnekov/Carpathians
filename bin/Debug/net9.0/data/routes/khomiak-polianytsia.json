@@ -1,0 +1,298 @@
+{
+  "id": "carpathians-khomiak-polianytsia-001",
+  "slug": "khomiak-from-polianytsia",
+  "name": "Хомʼяк із Поляниці",
+  "short_description": "Одноденний радіальний підйом на гору Хомʼяк (1542 м) у Горганах поблизу Буковелю: лісовою серпантинною стежкою й кам'янистою ділянкою під вершиною.",
+  "description": "Хомʼяк (1542 м) вершина Горганського масиву неподалік від Буковелю. Найпоширеніший варіант стартує в селі Поляниця й веде лісовою серпантинною стежкою, яка біля вершини виходить на кам'яні розсипи. Маршрут вважають доступним для першого походу в горах за умови базової форми й сухої погоди. Є альтернативні підходи від водоспаду Женецький Гук через полонину Хомʼяків і від розвилки Татарів — Поляниця — Яблуниця.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Горгани, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Поляниця"
+  },
+  "route_type": "radial",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Хомʼяк",
+    "elevation_m": 1542
+  },
+  "start": {
+    "name": "Село Поляниця",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Село Поляниця",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Поляниця (старт/фініш)",
+      "type": "start",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Початок маршруту поруч із Буковелем."
+    },
+    {
+      "name": "Вершина Хомʼяка",
+      "type": "summit",
+      "elevation_m": 1542,
+      "coordinates": null,
+      "description": "Кам'яні розсипи на вершині."
+    }
+  ],
+  "metrics": {
+    "distance_km": 14,
+    "elevation_gain_m": 880,
+    "elevation_loss_m": 880,
+    "min_elevation_m": null,
+    "max_elevation_m": 1542,
+    "duration_hours": {
+      "min": 5,
+      "max": 6
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.3,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3,
+      "technical": 2,
+      "navigation": 2,
+      "objective_hazards": 2,
+      "remoteness": 2
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Хомʼяк відомий лавинонебезпечністю; взимку лише з досвідом. Не перевірено, чернетка.",
+    "weather_notes": "Найкраще йти в суху погоду; останній відрізок кам'янистий."
+  },
+  "surface": [
+    "forest_path",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Дані про маркування не перевірені."
+  },
+  "variants": [
+    {
+      "id": "polianytsia",
+      "name": "З Поляниці (кільце туди й назад)",
+      "marker_color": null,
+      "length_km_one_way": 7,
+      "duration_up_hours": {
+        "min": 2,
+        "max": 3
+      },
+      "character": "Близько 14 км усього, набір ~880 м, 5–6 год разом із зупинками (biligorvaty.in.ua).",
+      "recommended_direction": null
+    },
+    {
+      "id": "tatariv",
+      "name": "Від розвилки Татарів — Поляниця — Яблуниця",
+      "marker_color": null,
+      "length_km_one_way": 5.6,
+      "duration_up_hours": {
+        "min": 3,
+        "max": 3
+      },
+      "character": "5,6 км в один бік, набір 734 м, висоти 777 → 1527 м; туди й назад відгуки дають від 7 до 10 год (vpohid).",
+      "recommended_direction": null
+    },
+    {
+      "id": "zhenets",
+      "name": "Від водоспаду Женецький Гук через полонину Хомʼяків",
+      "marker_color": null,
+      "length_km_one_way": 6,
+      "duration_up_hours": {
+        "min": 2.5,
+        "max": 2.5
+      },
+      "character": "Близько 6 км і 2,5 год за описом karpatium; довгий варіант із Женця близько 22 км.",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "До села Поляниця поблизу Буковелю. Подробиці добирання не перевірені.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл на територію",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Є джерело під вершиною за описом vpohid; не підтверджено.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "avalanche",
+        "severity": "medium",
+        "description": "Хомʼяк відомий лавинонебезпечністю в холодну пору (за старим описом маршруту)."
+      },
+      {
+        "type": "scree",
+        "severity": "low",
+        "description": "Останній відрізок до вершини проходить кам'яними розсипами й може виснажувати."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди на відкритих ділянках біля вершини."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Вершина Хомʼяка",
+      "type": "summit",
+      "elevation_m": 1542,
+      "coordinates": null,
+      "description": "Горганський пісковик і конгломерати."
+    },
+    {
+      "name": "Водоспад Женецький Гук",
+      "type": "waterfall",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Початок одного з альтернативних підходів."
+    },
+    {
+      "name": "Полонина Хомʼяків",
+      "type": "polonyna",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Колиба й місце для привалу."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Гора Хомʼяк біля Буковелю (biligorvaty.in.ua)",
+      "url": "https://biligorvaty.in.ua/gora-homyak-legkyj-marshrut-dlya-pochatkivcziv/",
+      "accessed": "2026-11-19",
+      "used_for": "14 км, набір ~880 м, маршрут для першого походу"
+    },
+    {
+      "title": "Сходження на гору Хомʼяк (biligorvaty.in.ua)",
+      "url": "https://biligorvaty.in.ua/shodzhennya-na-goru-homyak-marshrut-dlya-pochatkivcziv/",
+      "accessed": "2026-11-19",
+      "used_for": "7 км в один бік, 2–3 год, складність"
+    },
+    {
+      "title": "Підйом на Хомʼяк (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/25/",
+      "accessed": "2026-11-19",
+      "used_for": "5,6 км, набір 734 м, 777→1527 м, відгуки про час"
+    },
+    {
+      "title": "Гора Хомʼяк (karpatium.com.ua)",
+      "url": "https://karpatium.com.ua/hirski-masyvy/hora-khomiak",
+      "accessed": "2026-11-19",
+      "used_for": "висота 1542 м, підхід від Женецького Гуку"
+    },
+    {
+      "title": "Гора Хомʼяк (karpaty.rocks)",
+      "url": "https://karpaty.rocks/gora-homyak",
+      "accessed": "2026-11-19",
+      "used_for": "кільце з Поляниці 14,1 км, 1089 м"
+    },
+    {
+      "title": "Маршрут на гору Хомʼяк (firtka.if.ua)",
+      "url": "https://firtka.if.ua/blog/view/marsrut-na-goru-homak-cerez-prisilok-zenec-ta-ablunicku-dorogu81069",
+      "accessed": "2026-11-19",
+      "used_for": "довгий варіант 22 км, лавинонебезпечність"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Набір висоти з Поляниці у джерелах 880–1089 м; час на весь день 5–10 год залежно від джерела",
+      "Висоту старту в Поляниці потрібно взяти з GPX",
+      "Для довгого варіанта з Женця джерело старе (понад 10 років)",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

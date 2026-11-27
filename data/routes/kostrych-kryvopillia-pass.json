@@ -1,0 +1,225 @@
+{
+  "id": "carpathians-kostrych-kryvopillia-pass-001",
+  "slug": "kostrych-kryvopillia-pass",
+  "name": "Кострич з Кривопільського перевалу",
+  "short_description": "Кругова або подвійна прогулянка з Кривопільського перевалу на Кострич (1516 м) і Кострицю (1589 м).",
+  "description": "За vpohid: 16,7 км, набір 742 м, ~7 год, рівень «Початківець». Старт на Кривопільському перевалі (≈964 м). Точки: Маковиця Верховинська (1147 м), Кострич (1516 м), Кострича (1589 м). У коментарі за липень 2024 згадано тимчасові обмеження на Кострич і Кривопільський перевал, потрібен дозвіл начальника прикордонного загону — не підтверджено на сторінці.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Кривопілля"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Кострича",
+    "elevation_m": 1589
+  },
+  "start": {
+    "name": "Кривопільський перевал",
+    "elevation_m": 964,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Кривопільський перевал",
+    "elevation_m": 975,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Кривопільський перевал (старт)",
+      "type": "start",
+      "elevation_m": 964,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Маковиця",
+      "type": "peak",
+      "elevation_m": 1147,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Кострич",
+      "type": "peak",
+      "elevation_m": 1516,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Кострича",
+      "type": "summit",
+      "elevation_m": 1589,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 16.7,
+    "elevation_gain_m": 742,
+    "elevation_loss_m": null,
+    "min_elevation_m": 964,
+    "max_elevation_m": 1589,
+    "duration_hours": {
+      "min": 7,
+      "max": 9.1
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.25,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 2.5,
+      "technical": 1.5,
+      "navigation": 2,
+      "objective_hazards": 2.5,
+      "remoteness": 2.5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Маркування сторінкою не вказане; коментарі згадують червоне та жовте."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Автобусна зупинка й паркування на Кривопільському перевалі.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "border_zone",
+        "severity": "medium",
+        "description": "Район поблизу кордону: перевірити, чи потрібен дозвіл прикордонної служби."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Кострича",
+      "type": "summit",
+      "elevation_m": 1589,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Кострич з Кривопільського перевалу (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/24/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, час, набір, висоти, коментар про обмеження"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Тип маршруту (коло) — з коментарів, сторінка не підтверджує",
+      "Прикордонна зона / обмеження — перевірити актуальність до публікації",
+      "Старий коментар згадує 9,3 км в один бік",
+      "Мін/макс висоти — за старт/точками",
+      "Час 7 год із джерела; +30% верхня межа",
+      "Час із джерела",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

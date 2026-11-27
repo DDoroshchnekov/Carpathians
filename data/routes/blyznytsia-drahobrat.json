@@ -1,0 +1,312 @@
+{
+  "id": "carpathians-blyznytsia-drahobrat-001",
+  "slug": "blyznytsia-from-drahobrat",
+  "name": "Близниця з Драгобрату",
+  "short_description": "Одноденне кільце від курорту Драгобрат на гору Близниця (1883 м) і Стіг у Свидовецькому хребті: короткий, але крутий підйом з відкритими панорамами.",
+  "description": "Маршрут стартує на Драгобраті, одному з найвищих гірських курортів Карпат, і веде на гору Близниця (Велика Близниця, 1883 м) та сусідній Стіг у Свидовецькому хребті. Підйом короткий, але з помітним набором висоти. На гребені відкриваються панорами на Свидовець і Чорногору. Є кілька варіантів кільця від 7 до 10 км, а також довший одноденний маршрут із Ясіня.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська область",
+    "range": "Свидовецький хребет, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Драгобрат (Ясіня)"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Близниця",
+    "elevation_m": 1883
+  },
+  "start": {
+    "name": "Курорт Драгобрат",
+    "elevation_m": 1335,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Курорт Драгобрат",
+    "elevation_m": 1335,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Драгобрат (старт/фініш)",
+      "type": "start",
+      "elevation_m": 1335,
+      "coordinates": null,
+      "description": "Курорт на початку маршруту; працює цілий рік."
+    },
+    {
+      "name": "Гора Стіг",
+      "type": "peak",
+      "elevation_m": 1704,
+      "coordinates": {
+        "lat": 48.25094,
+        "lon": 24.22399
+      },
+      "description": "Гора поруч із Драгобратом, поряд із гірськолижними трасами."
+    },
+    {
+      "name": "Гора Близниця",
+      "type": "summit",
+      "elevation_m": 1883,
+      "coordinates": {
+        "lat": 48.22247,
+        "lon": 24.23124
+      },
+      "description": "Головна вершина маршруту, відкритий гребінь."
+    }
+  ],
+  "metrics": {
+    "distance_km": 10.6,
+    "elevation_gain_m": 732,
+    "elevation_loss_m": 752,
+    "min_elevation_m": 1335,
+    "max_elevation_m": 1883,
+    "duration_hours": {
+      "min": 4,
+      "max": 5.5
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.55,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3,
+      "technical": 2,
+      "navigation": 2,
+      "objective_hazards": 3,
+      "remoteness": 2
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Зимою Драгобрат гірськолижний курорт; пішохідний маршрут на гребінь потребує зимового досвіду. Не перевірено, чернетка.",
+    "weather_notes": "На відкритому гребені швидка зміна погоди, вітер, туман."
+  },
+  "surface": [
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Дані про маркування не перевірені; частина ділянок проходить поза традиційними стежками й гірськолижними трасами."
+  },
+  "variants": [
+    {
+      "id": "short_7km",
+      "name": "Коротке кільце",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "7,1 км, набір 636 м, висоти 1534–1876 м (karpaty.rocks).",
+      "recommended_direction": null
+    },
+    {
+      "id": "via_stih",
+      "name": "Через Близницю й Стіг",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Основний варіант: 10,6 км, набір 732 м, висоти 1335–1860 м.",
+      "recommended_direction": null
+    },
+    {
+      "id": "via_izvor",
+      "name": "Через озеро Ізвор",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "8,4 км, набір 811 м, висоти 1148–1877 м.",
+      "recommended_direction": null
+    },
+    {
+      "id": "from_yasinia",
+      "name": "З Ясіня через Драгобрат",
+      "marker_color": null,
+      "length_km_one_way": 19.7,
+      "duration_up_hours": null,
+      "character": "Довший одноденний варіант: близько 19,7 км, 8,5 год, різкі висотні перепади (carpaty.net).",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "Через смт Ясіня до курорту Драгобрат. Умови дороги не перевірені.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл на територію",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [
+      {
+        "name": "Драгобрат (готелі й бази)",
+        "type": "resort",
+        "capacity": null,
+        "elevation_m": 1400,
+        "notes": "Турбаза «Драгобрат» на висоті близько 1400 м (carpaty.net); за каталогом проживання на початку маршруту працює цілий рік."
+      }
+    ],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами. Беріть воду з собою.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди на відкритому гребені: туман, дощ, вітер."
+      },
+      {
+        "type": "lightning",
+        "severity": "medium",
+        "description": "Відкриті вершини під час грози небезпечні; вихід краще планувати на ранок."
+      },
+      {
+        "type": "steep_section",
+        "severity": "medium",
+        "description": "Різкі перепади висот і круті ділянки підйому."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Гора Близниця",
+      "type": "summit",
+      "elevation_m": 1883,
+      "coordinates": null,
+      "description": "Висота за джерелами 1872–1883 м."
+    },
+    {
+      "name": "Гора Стіг",
+      "type": "peak",
+      "elevation_m": 1704,
+      "coordinates": null,
+      "description": "Біля гірськолижних трас Драгобрату."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Драгобрат через Близниці й Стіг (karpaty.rocks)",
+      "url": "https://karpaty.rocks/dragobrat-chere-g-blyznycya-g-stig-do-dragobratu",
+      "accessed": "2026-11-19",
+      "used_for": "10,6 км, набір 732 м, висоти"
+    },
+    {
+      "title": "Драгобрат – Близниця – Драгобрат, 7,1 км (karpaty.rocks)",
+      "url": "https://karpaty.rocks/dragobrat-g-blyznycya-dragobrat-0",
+      "accessed": "2026-11-19",
+      "used_for": "коротке кільце, 636 м набору"
+    },
+    {
+      "title": "Драгобрат через Близниці й озеро Ізвор (karpaty.rocks)",
+      "url": "https://karpaty.rocks/dragobrat-cherez-g-blyznycya-oz-izvor-do-dragobrata",
+      "accessed": "2026-11-19",
+      "used_for": "8,4 км, 811 м набору"
+    },
+    {
+      "title": "Драгобрат – Близниця – Драгобрат, 10,1 км (karpaty.rocks)",
+      "url": "https://karpaty.rocks/dragobrat-g-bliznicya-dragobrat",
+      "accessed": "2026-11-19",
+      "used_for": "висота Близниці 1883 м, координати"
+    },
+    {
+      "title": "Драгобрат – Близниця (carpaty.net)",
+      "url": "https://carpaty.net/?page_id=2514",
+      "accessed": "2026-11-19",
+      "used_for": "варіант із Ясіня 19,7 км, 8,5 год"
+    },
+    {
+      "title": "Гори Близниці (karpaty.guide)",
+      "url": "https://karpaty.guide/hory-blyznytsi-svydovets/",
+      "accessed": "2026-11-19",
+      "used_for": "опис Свидовецького хребта, висоти двох Близниць"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час 4–5,5 год обчислено за правилом Нейсміта плюс запас на зупинки, а не взято із джерела",
+      "Висота Близниці у джерелах 1872–1883 м; висота Стіга з треку (1704 м) потребує перевірки",
+      "Перевірити, як дістатися до Драгобрату й чи діють обмеження доступу",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

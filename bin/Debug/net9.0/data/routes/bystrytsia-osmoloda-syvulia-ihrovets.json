@@ -1,0 +1,263 @@
+{
+  "id": "carpathians-bystrytsia-osmoloda-syvulia-ihrovets-001",
+  "slug": "bystrytsia-osmoloda-syvulia-ihrovets",
+  "name": "Бистриця – Сивуля – Ігровець – Осмолода (3 дні)",
+  "short_description": "Триденний горганський хребтовий перехід від Бистриці через Сивулю й Ігровець до Осмолоди.",
+  "description": "За vpohid: 37,8 км, набір 1553 м, 3 дні, «Досвідчений». Старт у Бистриці (737 м), фініш в Осмолоді (717 м). Маршрут: Бистриця – Рущина – Сивуля – Боревка – Ігровець – Висока – Осмолода. Точки: водоспад Салатручіль (855 м), урвище Пекло (1430 м), Негрова (1604 м), Короткан (1679 м), Лопушна (1694 м), Мала Сивуля (1815 м), Сивуля (1836 м), Ігровець (1804 м), Висока (1803 м). Руїни укриттів. Коментар: усе марковано.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Горгани, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Бистриця"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Велика Сивуля",
+    "elevation_m": 1836
+  },
+  "start": {
+    "name": "Бистриця",
+    "elevation_m": 737,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Осмолода",
+    "elevation_m": 717,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Бистриця (старт)",
+      "type": "start",
+      "elevation_m": 737,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Сивуля",
+      "type": "summit",
+      "elevation_m": 1836,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ігровець",
+      "type": "peak",
+      "elevation_m": 1804,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Висока",
+      "type": "peak",
+      "elevation_m": 1803,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Осмолода (фініш)",
+      "type": "finish",
+      "elevation_m": 717,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 37.8,
+    "elevation_gain_m": 1553,
+    "elevation_loss_m": null,
+    "min_elevation_m": 717,
+    "max_elevation_m": 1836,
+    "duration_hours": {
+      "min": 12.0,
+      "max": 15.6
+    },
+    "days": 3,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.67,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4.5,
+      "technical": 3,
+      "navigation": 3,
+      "objective_hazards": 3,
+      "remoteness": 4.5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "rocky_scree",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано; коментар каже, що весь маршрут марковано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Потяг до Надвірної, далі автобус до Бистриці (коментарі).",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "~1550 м набору, 3 дні."
+      },
+      {
+        "type": "water",
+        "severity": "medium",
+        "description": "Вище 1700 м до Піп Івана джерел немає (коментар): запас води."
+      },
+      {
+        "type": "border_zone",
+        "severity": "medium",
+        "description": "Район поблизу кордону: перевірити, чи потрібен дозвіл прикордонної служби."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Сивуля",
+      "type": "summit",
+      "elevation_m": 1836,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ігровець",
+      "type": "peak",
+      "elevation_m": 1804,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Висока",
+      "type": "peak",
+      "elevation_m": 1803,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Урвище Пекло",
+      "type": "poi",
+      "elevation_m": 1430,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Бистриця – Сивуля – Ігровець – Осмолода (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/37/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, вода, транспорт"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Каталог: 38,2 км/1539 м; сторінка: 37,8 км/1553 м — взято сторінку",
+      "Розклади автобусів — коментарі 2024, можуть бути застарілі",
+      "Час — оцінка; джерело: 3 дні",
+      "Перетин з syvulia-osmoloda, stara-huta-bystrytsia-gorgany",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

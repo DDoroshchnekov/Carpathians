@@ -1,0 +1,324 @@
+{
+  "id": "carpathians-polonyna-krasna-001",
+  "slug": "polonyna-krasna-traverse",
+  "name": "Полонина Красна: Красна — Колочава",
+  "short_description": "Дводенний лінійний траверс безлісого хребта Полонина Красна від села Красна через Климову, Гропу й Сигланський (1564 м) до Колочави з виходом на Топас (1548 м).",
+  "description": "Полонина Красна — безлісий гірський масив у Тячівському й частково Міжгірському районах Закарпатської області, частина Полонинського Бескиду та Закарпатського туристичного шляху. Хребет відносно невисокий (найвища вершина Сигланський, 1563–1564 м), але має багато спусків і підйомів. Класичний траверс стартує в селі Красна (близько 480 м) і веде хребтом через Климову, Гропу, Ружу й Сигланський до Колочави; на Топасі (1548 м) стоїть висока металева щогла. Маршрут малолюдний, добре підходить для міжсезоння.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська область",
+    "range": "Полонина Красна (Полонинський Бескид), Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Красна / Колочава"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Сигланський",
+    "elevation_m": 1564
+  },
+  "start": {
+    "name": "Село Красна",
+    "elevation_m": 480,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Село Красна",
+    "elevation_m": 480,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Красна (старт)",
+      "type": "start",
+      "elevation_m": 480,
+      "coordinates": null,
+      "description": "Початок траверса; можна стартувати з Усть-Чорної."
+    },
+    {
+      "name": "Гора Климова",
+      "type": "peak",
+      "elevation_m": 1492,
+      "coordinates": null,
+      "description": "Жителі називають її горою Красна."
+    },
+    {
+      "name": "Гора Сигланський",
+      "type": "summit",
+      "elevation_m": 1564,
+      "coordinates": null,
+      "description": "Найвища гора масиву."
+    },
+    {
+      "name": "Гора Топас",
+      "type": "peak",
+      "elevation_m": 1548,
+      "coordinates": null,
+      "description": "Висока металева щогла на вершині."
+    },
+    {
+      "name": "Колочава (фініш)",
+      "type": "finish",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Село, кінцева точка."
+    }
+  ],
+  "metrics": {
+    "distance_km": 35,
+    "elevation_gain_m": 900,
+    "elevation_loss_m": null,
+    "min_elevation_m": 480,
+    "max_elevation_m": 1564,
+    "duration_hours": {
+      "min": 12,
+      "max": 16
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.55,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 1,
+      "navigation": 2,
+      "objective_hazards": 2,
+      "remoteness": 3
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "winter_accessible": null,
+    "winter_notes": null,
+    "weather_notes": "За Gorgany PRO хребет добре підходить для походу в міжсезоння; безлісий, тому відкритий вітру й погоді."
+  },
+  "surface": [
+    "forest_path",
+    "dirt_road",
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "За Gorgany PRO з Колочави до хребта ведуть основні марковані стежки; для всього траверса маркування не підтверджене."
+  },
+  "variants": [
+    {
+      "id": "krasna_kolochava",
+      "name": "Красна — Колочава (35 км, 2 дні)",
+      "marker_color": null,
+      "length_km_one_way": 35,
+      "duration_up_hours": null,
+      "character": "Основний варіант (karpaty.love, karpatium); середня складність.",
+      "recommended_direction": null
+    },
+    {
+      "id": "kolochava_topas",
+      "name": "Колочава — Присліп — Красна — Топас",
+      "marker_color": null,
+      "length_km_one_way": 16,
+      "duration_up_hours": null,
+      "character": "Одноденний підйом із Колочави: 16 км, перепад висот 988 м (karpaty.info).",
+      "recommended_direction": null
+    },
+    {
+      "id": "ust_chorna_kolochava",
+      "name": "Усть-Чорна — Колочава (3 дні)",
+      "marker_color": null,
+      "length_km_one_way": 34.4,
+      "duration_up_hours": null,
+      "character": "34,4 км, рівень «любитель», 3 дні; вершини Сигланський, Топас, Гропа, Климова, Ружа (vpohid).",
+      "recommended_direction": null
+    },
+    {
+      "id": "long_75",
+      "name": "Полонинський хребет (шлях №15)",
+      "marker_color": null,
+      "length_km_one_way": 75,
+      "duration_up_hours": null,
+      "character": "5 днів, 75 км, перепад висот 1177 м (karpaty.info).",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "До сіл Красна, Усть-Чорна чи Колочава (Закарпатська область); основні точки доступу до хребта.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл на територію",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "За описом karpaty.love біля початку траверса й на хребті є кілька гірських потоків, де можна поповнити воду; стан не перевірений.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "fatigue",
+        "severity": "medium",
+        "description": "Довгий перехід із багатьма спусками й підйомами; початковий набір майже 900 м."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Безлісий хребет: вітер, туман, швидка зміна погоди."
+      },
+      {
+        "type": "steep_section",
+        "severity": "low",
+        "description": "Спуск у деяких місцях доволі стрімкий і кам'янистий."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Гора Топас",
+      "type": "peak",
+      "elevation_m": 1548,
+      "coordinates": null,
+      "description": "Висока металева вежа зв'язку."
+    },
+    {
+      "name": "Гора Сигланський",
+      "type": "summit",
+      "elevation_m": 1564,
+      "coordinates": null,
+      "description": "Найвища вершина масиву."
+    },
+    {
+      "name": "Гора Климова",
+      "type": "peak",
+      "elevation_m": 1492,
+      "coordinates": null,
+      "description": "Місцева назва Красна."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Маршрут полониною Красна (karpaty.love)",
+      "url": "https://karpaty.love/hiking/47-marshrut-polonynoju-krasna.html",
+      "accessed": "2026-11-19",
+      "used_for": "35 км, висота виходу 480 м, найвища 1564 м, 2 дні, середній"
+    },
+    {
+      "title": "Маршрут полониною Красна (karpatium)",
+      "url": "https://karpatium.com.ua/pokhody-karpatamy/marshrut-polonynoiu-krasna",
+      "accessed": "2026-11-19",
+      "used_for": "35 км, 2 дні, середній, Климова 1492 м"
+    },
+    {
+      "title": "Хребет Красна (vpohid)",
+      "url": "https://vpohid.com.ua/routes/v/route/110/",
+      "accessed": "2026-11-19",
+      "used_for": "34,4 км, 3 дні, любитель, вершини маршруту"
+    },
+    {
+      "title": "Колочава: маршрути (karpaty.info)",
+      "url": "https://www.karpaty.info/ua/uk/zk/kh/kolochava/routes/",
+      "accessed": "2026-11-19",
+      "used_for": "16 км, 988 м (Топас); 75 км, 1177 м"
+    },
+    {
+      "title": "Карпатські хребти: Красна (Gorgany PRO)",
+      "url": "https://www.gorgany.com/pro/krasna/",
+      "accessed": "2026-11-19",
+      "used_for": "33 км, набір до ~2000 м; марковані стежки з Колочави"
+    },
+    {
+      "title": "Полонина Красна (hutshub)",
+      "url": "https://hutshub.com/place/polonyna-krasna",
+      "accessed": "2026-11-19",
+      "used_for": "33 км, набір до 900 м, координати"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Набір висоти 900 м з hutshub; інші джерела дають перепад 480 м (karpatium) і суму до ~2000 м (Gorgany PRO): точні цифри з GPX",
+      "Час 12–16 год обчислено за правилом Нейсміта із запасом, джерела дають 2 дні",
+      "Довжина 33–35 км; висота Сигланського 1563,8–1564 м",
+      "Перевірити маркування, воду й добирання",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

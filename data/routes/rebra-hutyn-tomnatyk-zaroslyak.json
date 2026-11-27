@@ -1,0 +1,320 @@
+{
+  "id": "carpathians-rebra-hutyn-tomnatyk-zaroslyak-001",
+  "slug": "rebra-hutyn-tomnatyk-from-zaroslyak",
+  "name": "Ребра та Гутин Томнатик із Заросляка",
+  "short_description": "Одноденне кільце від Заросляка через Шпиці та гребінь Чорногори на два двотисячники, Ребру (2001 м) і Гутин Томнатик (2016 м), з поверненням через озеро Несамовите.",
+  "description": "Маршрут стартує на базі Заросляк (1330 м), піднімається на скельну гору Шпиці (1863 м), далі йде гребенем повз Під Ребрами (1930 м) на Ребру (2001 м) і виходить на Гутин Томнатик (2016 м). Назад кільце веде вниз до озера Несамовите (1750 м) і до Заросляка. Гутин Томнатик не лежить на основній стежці Чорногорою, його досягають від Ребер або від Бребенескула, тому ділянка потребує уважного орієнтування. За описом туристів це непростий одноденний маршрут близько 20 км, який проходить через чотири вершини.",
+
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська та Закарпатська області",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": "Карпатський національний природний парк, Карпатський біосферний заповідник",
+    "nearest_settlement": "Ворохта"
+  },
+
+  "route_type": "loop",
+  "activity": ["hiking"],
+  "target_peak": { "name": "Гутин Томнатик", "elevation_m": 2016 },
+
+  "start": {
+    "name": "Навчально-спортивна база «Заросляк»",
+    "elevation_m": 1330,
+    "coordinates": { "lat": 48.164, "lon": 24.538 }
+  },
+  "finish": {
+    "name": "Навчально-спортивна база «Заросляк»",
+    "elevation_m": 1330,
+    "coordinates": { "lat": 48.164, "lon": 24.538 }
+  },
+  "waypoints": [
+    {
+      "name": "Заросляк (старт/фініш)",
+      "type": "start",
+      "elevation_m": 1330,
+      "coordinates": { "lat": 48.164, "lon": 24.538 },
+      "description": "База з нічлігом, їдальнею та стоянкою."
+    },
+    {
+      "name": "Гора Шпиці",
+      "type": "peak",
+      "elevation_m": 1863,
+      "coordinates": null,
+      "description": "Скельні виступи заввишки 20–50 м; перша велика вершина маршруту."
+    },
+    {
+      "name": "Гора Ребра",
+      "type": "summit",
+      "elevation_m": 2001,
+      "coordinates": null,
+      "description": "Двотисячник на головному гребені."
+    },
+    {
+      "name": "Гора Гутин Томнатик",
+      "type": "summit",
+      "elevation_m": 2016,
+      "coordinates": null,
+      "description": "Двотисячник (джерела дають 2016–2018 м), підхід від Ребер."
+    },
+    {
+      "name": "Озеро Несамовите",
+      "type": "lake",
+      "elevation_m": 1750,
+      "coordinates": null,
+      "description": "Остання велика зупинка перед спуском до Заросляка."
+    }
+  ],
+
+  "metrics": {
+    "distance_km": 20,
+    "elevation_gain_m": 1000,
+    "elevation_loss_m": 1000,
+    "min_elevation_m": 1330,
+    "max_elevation_m": 2016,
+    "duration_hours": { "min": 8, "max": 10 },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.25,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3,
+      "technical": 3,
+      "navigation": 3,
+      "objective_hazards": 4,
+      "remoteness": 3
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+
+  "seasonality": {
+    "recommended_months": [6, 7, 8, 9],
+    "winter_accessible": false,
+    "winter_notes": "Взимку гребінь потребує досвіду й зимового спорядження. За джерелами не перевірено, чернетка.",
+    "weather_notes": "Довгі відкриті ділянки гребеня: грози, вітер, туман. У червні біля Шпиць блискавка травмувала туристку."
+  },
+
+  "surface": ["forest_path", "alpine_meadow", "rocky_scree"],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Частина ділянок без маркування, зокрема підхід до Гутин Томнатика. Потрібен GPX-трек і офлайн-карта."
+  },
+
+  "variants": [
+    {
+      "id": "loop_20km",
+      "name": "Кільце Шпиці — Ребра — Гутин Томнатик — Несамовите",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Основний варіант: близько 20 км, чотири вершини, одноденний непростий похід (за описом туристів).",
+      "recommended_direction": null
+    },
+    {
+      "id": "short_shpytsi",
+      "name": "Коротше кільце через Шпиці й Несамовите",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "За оглядом eurofest: 17 км, набір близько 850 м, 7–9 год, висока складність. Без Гутин Томнатика.",
+      "recommended_direction": null
+    }
+  ],
+
+  "access": {
+    "how_to_get": "До Ворохти, далі до бази Заросляк (від КПП близько 8 км, можна пішки або попуткою).",
+    "public_transport": null,
+    "parking": {
+      "available": true,
+      "fee_note": "Ціну паркування на Заросляку треба перевірити (див. файл маршруту Говерли)."
+    }
+  },
+
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір Карпатського НПП / біосферного заповідника",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення, чи діє на цьому маршруті",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+
+  "infrastructure": {
+    "accommodation": [
+      {
+        "name": "Навчально-спортивна база «Заросляк»",
+        "type": "base",
+        "capacity": 90,
+        "elevation_m": 1330,
+        "notes": "Номери різного рівня комфорту, їдальня."
+      }
+    ],
+    "food": true,
+    "water_sources": "Є джерела під Гутин Томнатиком (на висотах близько 1791–1918 м), стан не перевірений; беріть воду з собою.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+
+  "safety": {
+    "hazards": [
+      {
+        "type": "lightning",
+        "severity": "high",
+        "description": "Відкритий гребінь у грозу небезпечний; 21 червня біля Шпиць блискавка травмувала туристку, гірські рятувальники Заросляка допомогли групі."
+      },
+      {
+        "type": "fatigue",
+        "severity": "medium",
+        "description": "Довгий день із пересіченим рельєфом на гребені; ризик спуску в темряві."
+      },
+      {
+        "type": "scree",
+        "severity": "medium",
+        "description": "Кам'янисті ділянки й скельні виступи на Шпиці та гребені."
+      },
+      {
+        "type": "navigation",
+        "severity": "medium",
+        "description": "Гутин Томнатик не на основній стежці Чорногорою; частина ділянок без маркування."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди, туман, холод, вітер."
+      }
+    ],
+    "emergency_numbers": ["112"],
+    "rescue_service_notes": "На Заросляку працюють гірські рятувальники ДСНС; є застосунок «Порятунок»."
+  },
+
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі на весь день",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+
+  "points_of_interest": [
+    {
+      "name": "Скелі Шпиць",
+      "type": "peak",
+      "elevation_m": 1863,
+      "coordinates": null,
+      "description": "Східні схили оперезані скельними виступами заввишки 20–50 м."
+    },
+    {
+      "name": "Під Ребрами",
+      "type": "peak",
+      "elevation_m": 1930,
+      "coordinates": null,
+      "description": "Проміжна вершина перед Реброю."
+    },
+    {
+      "name": "Озеро Несамовите",
+      "type": "lake",
+      "elevation_m": 1750,
+      "coordinates": null,
+      "description": "Високогірне озеро в цирку під хребтом."
+    }
+  ],
+
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не купайтеся в озері й не забруднюйте воду",
+    "Дотримуйтесь правил парку та заповідника"
+  ],
+
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+
+  "sources": [
+    {
+      "title": "Одноденний похід Заросляк – Шпиці – Ребра – Гутин Томнатик – Несамовите – Заросляк (YouTube)",
+      "url": "https://www.youtube.com/watch?v=-nmEe7Yw9kc",
+      "accessed": "2026-11-15",
+      "used_for": "довжина близько 20 км, склад вершин, висота Ребри 2001 м та Під Ребрами 1930 м"
+    },
+    {
+      "title": "Чорногора: колекція українських двотисячників (Буковель)",
+      "url": "https://bukovel.com/uk/hiking-summer/chornogora-kolektsiia-ukrayinskikh-dvotisiachnikiv",
+      "accessed": "2026-11-15",
+      "used_for": "одноденний похід Заросляк – Гутин Томнатик (2016) + Ребра (2001), висоти вершин"
+    },
+    {
+      "title": "Таємниче серце Чорногори: озеро Несамовите (eurofest.org.ua)",
+      "url": "https://www.eurofest.org.ua/?p=3996",
+      "accessed": "2026-11-15",
+      "used_for": "коротше кільце через Шпиці: 17 км, ~850 м, 7–9 год, висока складність"
+    },
+    {
+      "title": "Гора Гутин Томнатик (karpatium.com.ua)",
+      "url": "https://karpatium.com.ua/hirski-masyvy/hutyn-tomnatyk",
+      "accessed": "2026-11-15",
+      "used_for": "підхід до Гутин Томнатика від Ребер, шлях від КПП до Заросляка"
+    },
+    {
+      "title": "Біля Шпиць у туристку влучила блискавка (zaxid.net)",
+      "url": "https://zaxid.net/bliskavka_vdarila_v_zhinku_v_karpatah_detali_foto_z_mistsya_podiyi_n1639782",
+      "accessed": "2026-11-15",
+      "used_for": "інцидент 21 червня, гірські рятувальники Заросляка"
+    },
+    {
+      "title": "Одноденні маршрути (karpaty.rocks)",
+      "url": "https://karpaty.rocks/odnodenni-marshruty",
+      "accessed": "2026-11-15",
+      "used_for": "вершини на маршрутах із Заросляка, джерела води під Гутин Томнатиком"
+    }
+  ],
+
+  "meta": {
+    "created_at": "2026-11-15",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Набір висоти 1000 м і час 8–10 год — моя оцінка, а не дані із джерела: джерела дають лише 20 км для цього кільця, а для схожих маршрутів 850 м (17 км) і 1453 м (28 км)",
+      "Висоти вершин у джерелах розходяться: Гутин Томнатик 2016–2018 м",
+      "Склад маршруту взято з одного опису туристів; перевірити за GPX",
+      "Перевірити маркування, воду, збір у заповіднику й ціну паркування",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

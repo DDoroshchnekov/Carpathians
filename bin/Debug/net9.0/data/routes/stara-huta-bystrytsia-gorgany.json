@@ -1,0 +1,280 @@
+{
+  "id": "carpathians-stara-huta-bystrytsia-gorgany-001",
+  "slug": "stara-huta-bystrytsia-gorgany",
+  "name": "Горгани: Стара Гута – Бистриця",
+  "short_description": "Дводенний складний перехід від Старої Гути через Високу, Ігровець і Велику Сивулю до Бистриці.",
+  "description": "Лінійний маршрут 41,7 км з набором 1929 м і спуском 1857 м через Середню, Високу, Ігровець, Боревку, Лопушну, Велику Сивулю (1836 м) і Малу Сивулю. Каталог: складний, ~13,5 год ходу, два дні. На першому дні (км 0–19) укриття на карті немає, потрібен намет. Близько 11 км маршруту вище 1500 м. Найкрутіший спуск на км 24–25 (290 м, ~27%).",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Горгани, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Стара Гута"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Велика Сивуля",
+    "elevation_m": 1836
+  },
+  "start": {
+    "name": "Стара Гута",
+    "elevation_m": 662,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Бистриця",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Стара Гута (старт)",
+      "type": "start",
+      "elevation_m": 662,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Висока",
+      "type": "peak",
+      "elevation_m": 1803,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ігровець",
+      "type": "peak",
+      "elevation_m": 1804,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Велика Сивуля",
+      "type": "summit",
+      "elevation_m": 1836,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Мала Сивуля",
+      "type": "peak",
+      "elevation_m": 1815,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Бистриця (фініш)",
+      "type": "finish",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 41.7,
+    "elevation_gain_m": 1929,
+    "elevation_loss_m": null,
+    "min_elevation_m": 662,
+    "max_elevation_m": 1836,
+    "duration_hours": {
+      "min": 13.5,
+      "max": 17.5
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.8,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4.5,
+      "technical": 3,
+      "navigation": 3,
+      "objective_hazards": 3.5,
+      "remoteness": 4.5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "rocky_scree",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": true,
+    "colors": [
+      "red",
+      "blue"
+    ],
+    "notes": "Червоний ≈67%, синій ≈20% маршруту."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Старій Гуті, фініш у Бистриці.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "~1930 м набору, ночівля в наметі."
+      },
+      {
+        "type": "border_zone",
+        "severity": "medium",
+        "description": "За джерелом, у прикордонній зоні може знадобитись дозвіл прикордонної служби; перевірити перед виходом."
+      },
+      {
+        "type": "wildlife",
+        "severity": "medium",
+        "description": "Ведмеді й гадюки."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Велика Сивуля",
+      "type": "summit",
+      "elevation_m": 1836,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Мала Сивуля",
+      "type": "peak",
+      "elevation_m": 1815,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ігровець",
+      "type": "peak",
+      "elevation_m": 1804,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Висока",
+      "type": "peak",
+      "elevation_m": 1803,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Лопушна",
+      "type": "peak",
+      "elevation_m": 1694,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Karpaty.rocks, node/25319",
+      "url": "https://karpaty.rocks/en/node/25319",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, спуск, висоти, час, дні, маркування, попередження"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час 13,5 год із джерела (2 дні по 6–7 год), верхня межа +30%",
+      "Перекривається з наявними ihrovets-… і stara-huta-polianytsia-gorgany",
+      "Транспорт назад зі Бистриці — спланувати (по прямій 18 км від старту)",
+      "Більшість джерел у каталозі неперевірені",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

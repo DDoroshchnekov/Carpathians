@@ -1,0 +1,325 @@
+{
+  "id": "carpathians-syvulia-osmoloda-001",
+  "slug": "syvulia-from-osmoloda",
+  "name": "Велика Сивуля з Осмолоди",
+  "short_description": "Триденне кільце від села Осмолода на Велику Сивулю (1836 м), найвищу вершину Горган, через Високу, Боревку й Лопушну.",
+  "description": "Велика Сивуля (1836 м) найвища вершина Горган, у центральній частині масиву між Рожнятівською та Богородчанською громадами. Маршрут стартує в селі Осмолода (близько 710 м), проходить хребтом через Ігровець, Високу, Боревку й Лопушну до Сивулі й Малої Сивулі та повертається в Осмолоду. Це довгий і віддалений похід з великим набором висоти, частково без маркування. Горгани відомі кам'яними розсипищами (горганами) і густим жерепом.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Горгани, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Осмолода"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Велика Сивуля",
+    "elevation_m": 1836
+  },
+  "start": {
+    "name": "Село Осмолода",
+    "elevation_m": 710,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Село Осмолода",
+    "elevation_m": 710,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Осмолода (старт/фініш)",
+      "type": "start",
+      "elevation_m": 710,
+      "coordinates": null,
+      "description": "Початок маршруту; частина описів стартує від КПП в Осмолоді."
+    },
+    {
+      "name": "Гора Лопушна",
+      "type": "peak",
+      "elevation_m": 1695,
+      "coordinates": null,
+      "description": "Вершина перед Сивулею."
+    },
+    {
+      "name": "Велика Сивуля",
+      "type": "summit",
+      "elevation_m": 1836,
+      "coordinates": null,
+      "description": "Найвища точка Горган."
+    },
+    {
+      "name": "Мала Сивуля",
+      "type": "peak",
+      "elevation_m": 1818,
+      "coordinates": {
+        "lat": 48.54522,
+        "lon": 24.12919
+      },
+      "description": "Сусідня вершина відразу за Великою Сивулею."
+    }
+  ],
+  "metrics": {
+    "distance_km": 44.1,
+    "elevation_gain_m": 2360,
+    "elevation_loss_m": 2371,
+    "min_elevation_m": 710,
+    "max_elevation_m": 1836,
+    "duration_hours": {
+      "min": 15,
+      "max": 19
+    },
+    "days": 3,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.7,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 3,
+      "navigation": 4,
+      "objective_hazards": 3,
+      "remoteness": 5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Зимові походи на Сивулю роблять із наметами на снігу; потрібен досвід. Не перевірено, чернетка.",
+    "weather_notes": "Дводенні й триденні походи; погода в Горганах швидко змінюється."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree",
+    "dwarf_pine"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Джерела розходяться: одні вказують синє, чорне й червоне маркування від КПП Осмолоди, інші називають маршрут без маркування."
+  },
+  "variants": [
+    {
+      "id": "loop_44",
+      "name": "Кільце через Високу, Боревку, Лопушну",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Основний варіант: 44,1 км, набір 2360 м, 3 дні (karpaty.rocks).",
+      "recommended_direction": null
+    },
+    {
+      "id": "direct_21",
+      "name": "Пряма стежка з Осмолоди",
+      "marker_color": "blue",
+      "length_km_one_way": 21,
+      "duration_up_hours": {
+        "min": 8,
+        "max": 8
+      },
+      "character": "Орієнтовно 21 км і близько 8 год, перепад висот 1126 м; маркування синє → чорне → червоне. Джерела не уточнюють, чи це в один бік.",
+      "recommended_direction": null
+    },
+    {
+      "id": "from_stara_huta",
+      "name": "Зі Старої Гути через полонину Рущина",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Близько 32 км, 3 дні; повернення через перевал Боревка.",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "Потягом чи автобусом до Калуша, далі маршруткою від автостанції №2 до Осмолоди (karpaty.guide).",
+    "public_transport": "Калуш, далі маршрутка до Осмолоди; розклад не перевірений.",
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл на територію",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "navigation",
+        "severity": "high",
+        "description": "Частина маршруту без маркування, є ділянки з жерепом; потрібен GPX і досвід орієнтування."
+      },
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "Три дні, 44 км і понад 2300 м набору."
+      },
+      {
+        "type": "dwarf_pine",
+        "severity": "medium",
+        "description": "Від Кінця Горгану до старого кордону близько 300 м доводиться продиратися крізь жереп; у дощ це дуже важко (vpohid)."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди на хребті, туман, дощ."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX",
+    "Намет, спальний мішок і газовий пальник (притулків на маршруті за одним з описів немає)"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Велика Сивуля",
+      "type": "summit",
+      "elevation_m": 1836,
+      "coordinates": null,
+      "description": "Найвища вершина Горган."
+    },
+    {
+      "name": "Мала Сивуля",
+      "type": "peak",
+      "elevation_m": 1818,
+      "coordinates": null,
+      "description": "Поруч із Великою Сивулею."
+    },
+    {
+      "name": "Полонина Боревка",
+      "type": "polonyna",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Перевал і полонина на маршруті."
+    },
+    {
+      "name": "Урочище Пекло",
+      "type": "valley",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "На варіанті через Горган (vpohid)."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Осмолода через Високу, Боревку, Лопушну, Сивулю (karpaty.rocks)",
+      "url": "https://karpaty.rocks/s-osmoloda-cherez-g-vysoka-g-borevka-g-lopushna-g-syvulya-do-s-osmoloda",
+      "accessed": "2026-11-19",
+      "used_for": "44,1 км, набір 2360 м, висоти"
+    },
+    {
+      "title": "Велика Сивуля через Боревку, Ігровець (karpaty.rocks)",
+      "url": "https://karpaty.rocks/g-velyka-syvulya-cherez-g-borevka-g-igrovec-g-vysoka-g-serednya-do-s-osmoloda",
+      "accessed": "2026-11-19",
+      "used_for": "без маркування (частково), 27,8 км варіант"
+    },
+    {
+      "title": "Гора Велика Сивуля (karpatium.com.ua)",
+      "url": "https://karpatium.com.ua/hirski-masyvy/hora-velyka-syvulia",
+      "accessed": "2026-11-19",
+      "used_for": "21 км, 8 год, маркування від КПП, 32 км зі Старої Гути"
+    },
+    {
+      "title": "Пішохідні маршрути Ґорґанами (rzhrada.if.ua)",
+      "url": "https://rzhrada.if.ua/pishohidni-marshruty-czentralnymy-gorganamy/",
+      "accessed": "2026-11-19",
+      "used_for": "21 км, ~8 год, перепад 1126 м"
+    },
+    {
+      "title": "На Сивулю через Горган (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/58/",
+      "accessed": "2026-11-19",
+      "used_for": "34,5 км, 3 дні, жереп"
+    },
+    {
+      "title": "Гора Велика Сивуля (karpaty.guide)",
+      "url": "https://karpaty.guide/hora-velyka-syvulya/",
+      "accessed": "2026-11-19",
+      "used_for": "добирання, 44 км, 2360 м"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час 15–19 год обчислено за правилом Нейсміта плюс запас на зупинки, а не взято із джерела",
+      "Уточнити, чи 21 км прямого маршруту це в один бік",
+      "Висоти в джерелах розходяться (Сивуля 1836, найвища точка треку 1790 м)",
+      "Перевірити маркування й наявність ночівель на маршруті",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

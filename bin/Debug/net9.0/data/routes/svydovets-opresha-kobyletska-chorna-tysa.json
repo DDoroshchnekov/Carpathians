@@ -1,0 +1,272 @@
+{
+  "id": "carpathians-svydovets-opresha-kobyletska-chorna-tysa-001",
+  "slug": "svydovets-opresha-kobyletska-chorna-tysa",
+  "name": "В полоні Свидовця: Кобилецька Поляна – Чорна Тиса (через Опрешу)",
+  "short_description": "Чотириденний низькопрохідний перехід внутрішнім хребтом Свидовця з півдня на північ.",
+  "description": "За vpohid: 50,8 км, набір 1886 м, ~4 дні, «Досвідчений». Старт у Кобилецькій Поляні (401 м), фініш у Чорній Тисі (715 м). Не марковано, але стежки й дороги помітні. Точки: Плешка (1214 м), Опреша (1481 м), Матияска (1594 м), Унгаряска (1707 м), Трояска (1702 м), озеро Апшинець (1487 м), Герешаска (1762 м), Догяска (1761 м), озеро Догяска (1586 м), Ворожеска (1731 м), озеро Ворожеска (1478 м), Великий Котел (1771 м). Біля Трояски — притулок. Громадський транспорт складний.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська область",
+    "range": "Свидовець, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Кобилецька Поляна"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Герешаска",
+    "elevation_m": 1762
+  },
+  "start": {
+    "name": "Кобилецька Поляна",
+    "elevation_m": 401,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Чорна Тиса",
+    "elevation_m": 715,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Кобилецька Поляна (старт)",
+      "type": "start",
+      "elevation_m": 401,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Опреша",
+      "type": "peak",
+      "elevation_m": 1481,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Трояска",
+      "type": "peak",
+      "elevation_m": 1702,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Герешаска",
+      "type": "summit",
+      "elevation_m": 1762,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Великий Котел",
+      "type": "peak",
+      "elevation_m": 1771,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Чорна Тиса (фініш)",
+      "type": "finish",
+      "elevation_m": 715,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 50.8,
+    "elevation_gain_m": 1886,
+    "elevation_loss_m": null,
+    "min_elevation_m": 401,
+    "max_elevation_m": 1771,
+    "duration_hours": {
+      "min": 15.8,
+      "max": 20.6
+    },
+    "days": 4,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.85,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 5,
+      "technical": 2.5,
+      "navigation": 3.5,
+      "objective_hazards": 3,
+      "remoteness": 5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "dirt_road"
+  ],
+  "waymarking": {
+    "marked": false,
+    "colors": [],
+    "notes": "Не марковано, але стежки й дороги помітні."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Кобилецькій Поляні, фініш у Чорній Тисі.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "~51 км за 4 дні, автономність."
+      },
+      {
+        "type": "border_zone",
+        "severity": "medium",
+        "description": "Район поблизу кордону: перевірити, чи потрібен дозвіл прикордонної служби."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Великий Котел",
+      "type": "peak",
+      "elevation_m": 1771,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Герешаска",
+      "type": "peak",
+      "elevation_m": 1762,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Догяска",
+      "type": "peak",
+      "elevation_m": 1761,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро Апшинець",
+      "type": "lake",
+      "elevation_m": 1487,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро Ворожеска",
+      "type": "lake",
+      "elevation_m": 1478,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "В полоні Свидівця. З півдня на північ через Опрешу (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/87/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, вода, притулок"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Каталог: 51,1 км/1849 м; сторінка: 50,8 км/1886 м — взято сторінку",
+      "Найближчий населений пункт із транспортом — Великий Бичків (~10 км від старту)",
+      "Можна пройти у зворотний бік",
+      "Час — оцінка; джерело: ~4 дні",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

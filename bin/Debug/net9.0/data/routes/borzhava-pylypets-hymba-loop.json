@@ -1,0 +1,271 @@
+{
+  "id": "carpathians-borzhava-pylypets-hymba-loop-001",
+  "slug": "borzhava-pylypets-hymba-loop",
+  "name": "Боржава: Пилипець – Великий Верх – Гимба (коло)",
+  "short_description": "Одноденне коло з Пилипця через Ряпецьку, Великий Верх і Гимбу з водоспадами Шипіт і Пилипчик.",
+  "description": "Петля 17,3 км із набором 1010 м, орієнтовно 8 годин. Старт і фініш у Пилипці (687 м) через Ряпецьку (1210 м) до Великого Верху (1598 м) і Гимби. По дорозі водоспади Шипіт і Пилипчик, джерело й озеро на полонині. Коментарі описують останні ~300 м підйому до Гимби як дуже стрімкі.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська область",
+    "range": "Полонинський хребет (Боржава), Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Пилипець"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Великий Верх",
+    "elevation_m": 1598
+  },
+  "start": {
+    "name": "Пилипець",
+    "elevation_m": 687,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Пилипець",
+    "elevation_m": 687,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Пилипець (старт/фініш)",
+      "type": "start",
+      "elevation_m": 687,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Дерев'яний міст",
+      "type": "bridge",
+      "elevation_m": 802,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Шипіт",
+      "type": "waterfall",
+      "elevation_m": 852,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ряпецка",
+      "type": "pass",
+      "elevation_m": 1210,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Мала Гимба",
+      "type": "peak",
+      "elevation_m": 1416,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Великий Верх",
+      "type": "summit",
+      "elevation_m": 1598,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 17.3,
+    "elevation_gain_m": 1010,
+    "elevation_loss_m": null,
+    "min_elevation_m": 687,
+    "max_elevation_m": 1598,
+    "duration_hours": {
+      "min": 8,
+      "max": 10
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.7,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3.5,
+      "technical": 2,
+      "navigation": 2.5,
+      "objective_hazards": 2.5,
+      "remoteness": 2.5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Маркування в джерелі не вказане."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Пилипці (поруч Воловець, Сасівка).",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "Довгий день із ~1000 м набору."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      },
+      {
+        "type": "steep",
+        "severity": "medium",
+        "description": "Останні ~300 м підйому до Гимби дуже круті (за коментарем)."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Водоспад Шипіт",
+      "type": "waterfall",
+      "elevation_m": 852,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Пилипчик",
+      "type": "waterfall",
+      "elevation_m": 995,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Гарне сильне джерело",
+      "type": "spring",
+      "elevation_m": 1325,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро на полонині Боржава",
+      "type": "lake",
+      "elevation_m": 1411,
+      "coordinates": null,
+      "description": "Коментар сумнівається, чи озеро ще є."
+    },
+    {
+      "name": "Великий Верх",
+      "type": "summit",
+      "elevation_m": 1598,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Прогулянка по Боржаві (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/47/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, час, набір, точки й висоти, вода"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Не плутати з наявним borzhava-velykyi-verkh-pylypets (інший маршрут)",
+      "Час 8 год — із джерела; верхня межа +30%",
+      "Мін/макс висоти — за точками (802…1598 м), мін. висота старту 687 м",
+      "Озеро на полонині: коментар каже, що озера немає",
+      "Час із джерела; +30% верхня межа",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

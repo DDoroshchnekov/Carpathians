@@ -1,0 +1,295 @@
+{
+  "id": "carpathians-pikuy-bilasovytsia-001",
+  "slug": "pikuy-from-bilasovytsia",
+  "name": "Пікуй із Біласовиці",
+  "short_description": "Одноденне кільце від села Біласовиця на Пікуй (1408 м), найвищу вершину Львівщини на межі зі Закарпаттям, з панорамами Боржави й Бескидів.",
+  "description": "Пікуй (1408 м, за іншими даними 1405 м) найвища вершина Львівської області й Верховинського (Вододільного) хребта, розташована на межі Львівської та Закарпатської областей. Найкоротший шлях стартує із закарпатського боку, з села Біласовиця (близько 600 м): кільце близько 9 км з набором близько 780 м. Верхня межа лісу тут проходить приблизно на 1200–1250 м, вище починається субальпійська рослинність. Останній відрізок до вершини крутіший і кам'янистіший, після дощу місцями слизький. Пікуй доступний також зі Щербовця, Верхнього Гусного та Либохори, а дводенний маршрут проходить усім Вододільним хребтом.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська та Львівська області",
+    "range": "Верховинський (Вододільний) хребет, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Біласовиця"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Пікуй",
+    "elevation_m": 1408
+  },
+  "start": {
+    "name": "Село Біласовиця",
+    "elevation_m": 595,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Село Біласовиця",
+    "elevation_m": 595,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Біласовиця (старт/фініш)",
+      "type": "start",
+      "elevation_m": 595,
+      "coordinates": null,
+      "description": "Початок найкоротшого маршруту з закарпатського боку."
+    },
+    {
+      "name": "Вершина Пікуя",
+      "type": "summit",
+      "elevation_m": 1408,
+      "coordinates": null,
+      "description": "Найвища точка Львівщини; панорами Боржави, Бескидів і полонини Руна."
+    }
+  ],
+  "metrics": {
+    "distance_km": 8.9,
+    "elevation_gain_m": 780,
+    "elevation_loss_m": 780,
+    "min_elevation_m": 595,
+    "max_elevation_m": 1408,
+    "duration_hours": {
+      "min": 4,
+      "max": 5.5
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.2,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3,
+      "technical": 2,
+      "navigation": 1,
+      "objective_hazards": 2,
+      "remoteness": 2
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": null,
+    "winter_notes": null,
+    "weather_notes": "Краще йти в ясну погоду заради краєвидів; після дощу стежка місцями слизька."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Для варіанта з Верхнього Гусного джерело позначає маршрут як маркований; для Біласовиці маркування не підтверджене."
+  },
+  "variants": [
+    {
+      "id": "bilasovytsia",
+      "name": "Кільце з Біласовиці",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Основний варіант: 8,9 км, набір близько 780 м (karpaty.rocks).",
+      "recommended_direction": null
+    },
+    {
+      "id": "verkhnie_husne",
+      "name": "З Верхнього Гусного",
+      "marker_color": null,
+      "length_km_one_way": 5.8,
+      "duration_up_hours": {
+        "min": 2.5,
+        "max": 2.5
+      },
+      "character": "Маркований легкий маршрут №5020: 5,8 км, набір 638 м, висоти 749–1396 м.",
+      "recommended_direction": null
+    },
+    {
+      "id": "shcherbovets",
+      "name": "Зі Щербовця",
+      "marker_color": null,
+      "length_km_one_way": 4.5,
+      "duration_up_hours": null,
+      "character": "Близько 4,5 км в один бік від кінця села, куди доїздить авто.",
+      "recommended_direction": null
+    },
+    {
+      "id": "ridge",
+      "name": "Вододільним хребтом із Ужоцького перевалу",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Дводенний маршрут 33–38 км, набір ~1200 м, до Біласовиці; частина Закарпатського туристичного шляху (червоне маркування).",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "До села Біласовиця із закарпатського боку; на Пікуй також ведуть маршрути зі Щербовця, Верхнього Гусного й Либохори.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл на територію",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "За каталогом karpaty.rocks на горі є вода й колиба; стан не перевірений.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "steep_section",
+        "severity": "medium",
+        "description": "Останній відрізок перед вершиною крутіший і кам'янистий; після дощу стежка місцями слизька."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Відкриті ділянки на хребті: швидка зміна погоди."
+      },
+      {
+        "type": "fatigue",
+        "severity": "low",
+        "description": "Набір близько 780 м за короткий день; для початківців вистачає базової форми."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Вершина Пікуя",
+      "type": "summit",
+      "elevation_m": 1408,
+      "coordinates": null,
+      "description": "Найвища точка Львівщини."
+    },
+    {
+      "name": "Ужоцький перевал",
+      "type": "pass",
+      "elevation_m": 852,
+      "coordinates": null,
+      "description": "Початок дводенного маршруту Вододільним хребтом; місце перших боїв Українських січових стрільців."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Гора Пікуй (karpaty.rocks)",
+      "url": "https://karpaty.rocks/gora-pikuy-0",
+      "accessed": "2026-11-19",
+      "used_for": "кільце з Біласовиці 8,9 км, набір ~780 м, Щербовець, маршрут з Верхнього Гусного"
+    },
+    {
+      "title": "Біласовиця — Пікуй (karpaty.rocks)",
+      "url": "https://karpaty.rocks/s-bilasovicya-g-pikuy-0",
+      "accessed": "2026-11-19",
+      "used_for": "5,3 км в один бік, набір 811 м, висоти 595–1329 м"
+    },
+    {
+      "title": "Що відомо про найвищу гору Львівщини (24tv)",
+      "url": "https://travel.24tv.ua/shho-vidomo-pro-nayvishhu-goru-lvivskiy-oblasti-pikuy_n2918130",
+      "accessed": "2026-11-19",
+      "used_for": "висота 1408 м, 4–6 год, 13–15 км"
+    },
+    {
+      "title": "Похід на Пікуй (timetotravel)",
+      "url": "https://timetotravel.in.ua/tour/pokhid-na-pikuy/",
+      "accessed": "2026-11-19",
+      "used_for": "16 км туди й назад, ~800 м, підйом 3–3,5 год, спуск 2–2,5 год"
+    },
+    {
+      "title": "На гору Пікуй: Ужоцький перевал — Біласовиця (Вікімандри)",
+      "url": "https://uk.wikivoyage.org/wiki/%D0%9D%D0%B0_%D0%B3%D0%BE%D1%80%D1%83_%D0%9F%D1%96%D0%BA%D1%83%D0%B9",
+      "accessed": "2026-11-19",
+      "used_for": "дводенний маршрут 33 км, червоне маркування"
+    },
+    {
+      "title": "Гора Пікуй та Вододільний хребет (alp.com.ua)",
+      "url": "https://alp.com.ua/hora-pikui-ta-vododilnyi-khrebet-marshruty-karta-ta-porady-dlia-skhodzhennia-blog/",
+      "accessed": "2026-11-19",
+      "used_for": "маршрут через весь хребет 38 км, ~1200 м"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час 4–5,5 год обчислено за правилом Нейсміта із запасом, а не взято із джерела: інші описи дають 4–6 год для 13–16 км",
+      "Висота вершини 1405–1408 м",
+      "Перевірити маркування маршруту з Біласовиці й наявність колиби та води на горі",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

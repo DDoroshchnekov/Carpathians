@@ -1,0 +1,312 @@
+{
+  "id": "carpathians-vysokyi-verkh-slavske-001",
+  "slug": "vysokyi-verkh-from-slavske",
+  "name": "Високий Верх і Писана Криниця зі Славського",
+  "short_description": "Одноденний радіальний підйом від Славського через джерело Писана Криниця на Високий Верх (1243 м), де сходяться три області. Є крісельний підйомник.",
+  "description": "Високий Верх (1242,8 м) найвища вершина навколо Славського, де сходяться кордони Львівської, Івано-Франківської та Закарпатської областей. Маршрут стартує біля церкви в центрі Славського, проходить повз джерело Писана Криниця, пов'язане з легендою про Довбуша, і виходить на полонину Високий Верх. На вершині є музей-криївка й ресторан. Спуститися можна тим самим шляхом або крісельним підйомником до готелю «Захар Беркут».",
+  "region": {
+    "country": "Україна",
+    "oblast": "Львівська область",
+    "range": "Сколівські Бескиди, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Славське"
+  },
+  "route_type": "radial",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Високий Верх",
+    "elevation_m": 1243
+  },
+  "start": {
+    "name": "Селище Славське (біля церкви)",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Селище Славське (біля церкви)",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Славське (старт/фініш)",
+      "type": "start",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Біля церкви в центрі селища."
+    },
+    {
+      "name": "Писана Криниця",
+      "type": "spring",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Гідрологічна пам'ятка, джерело на схилі."
+    },
+    {
+      "name": "Гора Високий Верх",
+      "type": "summit",
+      "elevation_m": 1243,
+      "coordinates": null,
+      "description": "Місце, де сходяться три області."
+    }
+  ],
+  "metrics": {
+    "distance_km": 18.5,
+    "elevation_gain_m": 600,
+    "elevation_loss_m": 600,
+    "min_elevation_m": null,
+    "max_elevation_m": 1243,
+    "duration_hours": {
+      "min": 6,
+      "max": 8
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "easy",
+    "overall_score": 1.8,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3,
+      "technical": 2,
+      "navigation": 1,
+      "objective_hazards": 1,
+      "remoteness": 1
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "winter_accessible": null,
+    "winter_notes": null,
+    "weather_notes": "Сезонність за джерелами не перевірена."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "dirt_road"
+  ],
+  "waymarking": {
+    "marked": true,
+    "colors": [],
+    "notes": "Офіційний маркований маршрут №5011 «На межі трьох областей»; колір маркування не уточнено."
+  },
+  "variants": [
+    {
+      "id": "pisana_krynytsia",
+      "name": "Через Писану Криницю",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Основний варіант: 18,5 км, перепад 600 м, 1 день (sport-co, karpatium).",
+      "recommended_direction": null
+    },
+    {
+      "id": "loop_21",
+      "name": "Через Ярошище, Писану Криницю, Зворець, Волосянку",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "21 км, перепад 672 м, 7–8 год (karpatium).",
+      "recommended_direction": null
+    },
+    {
+      "id": "route_5011",
+      "name": "Маршрут №5011 до урочища Обнога",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "25 км, перепад 640 м, середня складність (slavska-gromada); у karpatium оцінка вища, 8–10 год.",
+      "recommended_direction": null
+    },
+    {
+      "id": "short_14",
+      "name": "Через Маринців Верх",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "14 км, набір 650 м (feel-tour).",
+      "recommended_direction": null
+    },
+    {
+      "id": "lift",
+      "name": "Крісельний підйомник",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Піднімає до вершини приблизно за 30–40 хв; спуск тим же підйомником до готелю «Захар Беркут».",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "До Славського залізницею зі Львова або Києва чи маршруткою Львів — Славське.",
+    "public_transport": "Потяг або маршрутка Львів — Славське; розклад не перевірений.",
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл на територію",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": true,
+    "water_sources": "Є джерело Писана Криниця (за 1,5 км від вершини).",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "fatigue",
+        "severity": "low",
+        "description": "Довгий день (18,5 км), але набір помірний."
+      },
+      {
+        "type": "weather",
+        "severity": "low",
+        "description": "Відкрита полонина на вершині."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Писана Криниця",
+      "type": "spring",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Джерело, з яким пов'язана легенда про Довбуша."
+    },
+    {
+      "name": "Музей-криївка на вершині",
+      "type": "museum",
+      "elevation_m": 1243,
+      "coordinates": null,
+      "description": "Музей і ярмарок домашніх страв на вершині."
+    },
+    {
+      "name": "Гірськолижний комплекс «Захар Беркут»",
+      "type": "resort",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Нижня станція підйомника."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Писана криниця — Високий Верх (sport-co)",
+      "url": "https://sport-co.com.ua/pisana-krinitsya-h-visokij-verkh-2896.htm",
+      "accessed": "2026-11-19",
+      "used_for": "18,5 км, перепад 600 м, повернення тим самим шляхом"
+    },
+    {
+      "title": "Високий Верх біля Славського (karpatium)",
+      "url": "https://karpatium.com.ua/hirski-masyvy/vysokyi-verkh-bilia-smt-slavske",
+      "accessed": "2026-11-19",
+      "used_for": "21 км, 672 м, 7–8 год; 28 км, 2 дні"
+    },
+    {
+      "title": "Шість пішохідних маршрутів Славська (pravda.if.ua)",
+      "url": "https://pravda.if.ua/shist-pishohidnyh-marshrutiv-slavska/",
+      "accessed": "2026-11-19",
+      "used_for": "набір 550 м, підйомник, маршрут 5001"
+    },
+    {
+      "title": "Високий Верх (hutshub)",
+      "url": "https://hutshub.com/place/hora-vysokyi-verkh",
+      "accessed": "2026-11-19",
+      "used_for": "висота 1242 м, 4 год піший підйом, музей-криївка"
+    },
+    {
+      "title": "Маршрут «На межі трьох областей» (slavska-gromada)",
+      "url": "https://slavska-gromada.gov.ua/g-visokij-verh-mezha-3oh-oblastej-12-24-05-02-06-2020/",
+      "accessed": "2026-11-19",
+      "used_for": "маршрут №5011, 25 км, перепад 640 м, середня складність"
+    },
+    {
+      "title": "Похід на Високий Верх та Писану Криницю (feel-tour)",
+      "url": "https://feel-tour.in.ua/index.php/hikes/301-pokhid-na-vysokyi-verkh-ta-pysanu-krynytsiu-dovbusha",
+      "accessed": "2026-11-19",
+      "used_for": "14 км, набір 650 м"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час 6–8 год я порахував за правилом Нейсміта із запасом і зіставив з іншими описами (4 год підйому, 7–8 год для 21 км); не з одного джерела",
+      "Довжина варіантів 14–25 км; висота вершини 1242,8–1243 м",
+      "Висоту старту в Славському взяти з GPX",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

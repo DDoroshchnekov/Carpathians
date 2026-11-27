@@ -1,0 +1,350 @@
+{
+  "id": "carpathians-chornohora-ridge-turkul-hoverla-petros-001",
+  "slug": "chornohora-ridge-zaroslyak-turkul-hoverla-petros-yasinia",
+  "name": "Чорногірський гребінь: Заросляк — Туркул — Говерла — Петрос — Ясіня",
+  "short_description": "Дводенний–триденний лінійний траверс гребенем Чорногори від Заросляка через озеро Несамовите, Туркул, Данціж і Говерлу до Петроса та села Ясіня.",
+  "description": "Класичний гребеневий перехід Чорногорою: від бази Заросляк (1330 м) через озеро Несамовите, гору Туркул (1933 м), Данціж (1855 м), Пожижевську (1822 м) і Брескул (1911 м) на Говерлу (2061 м), потім на Петрос (2020 м) і вниз до Ясіня (близько 630 м). Маршрут близько 33 км із набором понад 1800 м, зазвичай із ночівлею біля Несамовитого. Ця схема поєднує головні вершини гребеня в одному переході.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська та Закарпатська області",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": "Карпатський національний природний парк",
+    "nearest_settlement": "Ворохта / Ясіня"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Говерла",
+    "elevation_m": 2061
+  },
+  "start": {
+    "name": "Навчально-спортивна база «Заросляк»",
+    "elevation_m": 1330,
+    "coordinates": {
+      "lat": 48.164,
+      "lon": 24.538
+    }
+  },
+  "finish": {
+    "name": "Навчально-спортивна база «Заросляк»",
+    "elevation_m": 1330,
+    "coordinates": {
+      "lat": 48.164,
+      "lon": 24.538
+    }
+  },
+  "waypoints": [
+    {
+      "name": "Заросляк (старт)",
+      "type": "start",
+      "elevation_m": 1330,
+      "coordinates": {
+        "lat": 48.164,
+        "lon": 24.538
+      },
+      "description": "Початок переходу."
+    },
+    {
+      "name": "Озеро Несамовите",
+      "type": "lake",
+      "elevation_m": 1750,
+      "coordinates": null,
+      "description": "Типове місце ночівлі."
+    },
+    {
+      "name": "Гора Туркул",
+      "type": "peak",
+      "elevation_m": 1933,
+      "coordinates": {
+        "lat": 48.12379,
+        "lon": 24.5301
+      },
+      "description": "Гребінь Чорногори."
+    },
+    {
+      "name": "Гора Говерла",
+      "type": "summit",
+      "elevation_m": 2061,
+      "coordinates": {
+        "lat": 48.16019,
+        "lon": 24.5001
+      },
+      "description": "Найвища точка України."
+    },
+    {
+      "name": "Гора Петрос",
+      "type": "peak",
+      "elevation_m": 2020,
+      "coordinates": {
+        "lat": 48.17186,
+        "lon": 24.42114
+      },
+      "description": "Двотисячник."
+    },
+    {
+      "name": "Ясіня (фініш)",
+      "type": "finish",
+      "elevation_m": 630,
+      "coordinates": null,
+      "description": "Кінцева точка переходу."
+    }
+  ],
+  "metrics": {
+    "distance_km": 32.8,
+    "elevation_gain_m": 1864,
+    "elevation_loss_m": null,
+    "min_elevation_m": 630,
+    "max_elevation_m": 2061,
+    "duration_hours": {
+      "min": 13,
+      "max": 16
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.7,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 3,
+      "navigation": 3,
+      "objective_hazards": 4,
+      "remoteness": 4
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Зимою гребінь потребує досвіду й зимового спорядження. Не перевірено, чернетка.",
+    "weather_notes": "Довгі відкриті ділянки гребеня: грози, вітер, туман, швидка зміна погоди."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Частина ділянок маркована, але дані про маркування вздовж гребеня не перевірені; потрібен GPX."
+  },
+  "variants": [
+    {
+      "id": "zaroslyak_yasinia",
+      "name": "Заросляк — Несамовите — Туркул — Говерла — Петрос — Ясіня",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Основний варіант: 32,8 км, набір 1864 м, висоти 630–2037 м (karpaty.rocks).",
+      "recommended_direction": null
+    },
+    {
+      "id": "luhy",
+      "name": "З Луг: Туркул — Говерла",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "50 км, набір 2230 м, 2–3 дні (Gorgany PRO).",
+      "recommended_direction": null
+    },
+    {
+      "id": "lazeshchyna",
+      "name": "З Лазещини: Туркул — Бребенескул",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "35 км, набір 1885 м, 2 дні; відвідує Несамовите й Бребенескул (Gorgany PRO).",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "До Ворохти й бази Заросляк; фініш у Ясіня потребує окремого повернення.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл на територію",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [
+      {
+        "name": "Навчально-спортивна база «Заросляк»",
+        "type": "base",
+        "capacity": 90,
+        "elevation_m": 1330,
+        "notes": "Номери різного рівня комфорту, їдальня."
+      }
+    ],
+    "food": true,
+    "water_sources": "Не підтверджено джерелами.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "lightning",
+        "severity": "high",
+        "description": "Відкритий гребінь у грозу небезпечний; поблизу Шпиць влітку блискавка вже травмувала туристку."
+      },
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "Два дні, понад 1800 м набору; ризик спуску в темряві."
+      },
+      {
+        "type": "weather",
+        "severity": "high",
+        "description": "Швидка зміна погоди, туман, холод, вітер на відкритому гребені."
+      },
+      {
+        "type": "navigation",
+        "severity": "medium",
+        "description": "Різні відгалуження й ділянки без підтвердженого маркування."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Озеро Несамовите",
+      "type": "lake",
+      "elevation_m": 1750,
+      "coordinates": null,
+      "description": "Одне з найвисокогірніших озер Карпат."
+    },
+    {
+      "name": "Гора Туркул",
+      "type": "peak",
+      "elevation_m": 1933,
+      "coordinates": null,
+      "description": "Трикутна вершина зі сходами вивітрювання."
+    },
+    {
+      "name": "Данціж, Пожижевська, Брескул",
+      "type": "peak",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Данціж 1855 м, Пожижевська 1822 м, Брескул 1911 м."
+    },
+    {
+      "name": "Гора Петрос",
+      "type": "peak",
+      "elevation_m": 2020,
+      "coordinates": null,
+      "description": "Кінцева вершина перед спуском до Ясіня."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Заросляк — Несамовите — Туркул — Говерла — Петрос — Ясіня (karpaty.rocks)",
+      "url": "https://karpaty.rocks/turbaza-zaroslyak-cherez-oz-nesamovite-g-turkul-g-goverla-g-petros-do-s-yasinya",
+      "accessed": "2026-11-19",
+      "used_for": "32,8 км, набір 1864 м, висоти 630–2037 м"
+    },
+    {
+      "title": "Лазещина, Петрос, Говерла, Дземброня, Смотрич, Піп Іван (karpaty.rocks)",
+      "url": "https://karpaty.rocks/s-lazeshchyna-g-petros-g-goverla-g-dzembronya-g-smotrych-g-pip-ivan-chornogirskyy-do-s-shybene",
+      "accessed": "2026-11-19",
+      "used_for": "висота й координати Туркула 1933 м"
+    },
+    {
+      "title": "Чорногора: 7 маршрутів із Луг (Gorgany PRO)",
+      "url": "https://www.gorgany.com/pro/tchornohora-7-marshrutiv-dlya-mandrivky-iz-sela-luhy/",
+      "accessed": "2026-11-19",
+      "used_for": "варіанти Туркул — Говерла, 50 км"
+    },
+    {
+      "title": "Чорногірський хребет: топові локації (Шамбала)",
+      "url": "https://shambala.com.ua/blog/chornohirskyi-khrebet-topovi-lokatsii-ta-marshruty/",
+      "accessed": "2026-11-19",
+      "used_for": "висоти Туркула, Данціжа, Пожижевської, Брескула"
+    },
+    {
+      "title": "Біля Шпиць у туристку влучила блискавка (zaxid.net)",
+      "url": "https://zaxid.net/bliskavka_vdarila_v_zhinku_v_karpatah_detali_foto_z_mistsya_podiyi_n1639782",
+      "accessed": "2026-11-19",
+      "used_for": "інцидент 21 червня"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Час 13–16 год обчислено за правилом Нейсміта (≈11 год) із запасом, а не взято із джерела",
+      "У каталозі це єдиний трек, довжина й набір не перевірені другим джерелом",
+      "Втрату висоти й точні висоти проміжних вершин взяти з GPX",
+      "Перевірити, чи не діють обмеження в прикордонних ділянках, та збір КНПП",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

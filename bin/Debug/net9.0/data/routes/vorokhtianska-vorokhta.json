@@ -1,0 +1,257 @@
+{
+  "id": "carpathians-vorokhtianska-vorokhta-001",
+  "slug": "vorokhtianska-vorokhta",
+  "name": "Гора Ворохтянська з Ворохти",
+  "short_description": "Одноденне коло з Ворохти на Ворохтянську (1325 м) через Ріжу й Діл — місцями без мітки, багато завалів.",
+  "description": "За vpohid: 16,2 км, набір 742 м, ~8 год. Старт і фініш у Ворохті. Точки: Ребровач (1222 м), Діл (1280 м), Ріжа (1277 м), Ворохтянська (1325 м), хрест (1269 м), гойдалки, оглядові точки, віадук «Каретний». Маркування від Ворохти до Ріжі, ділянка Ріжа – Діл без міток, заросла й із завалами. Складність може бути вищою за заявлену.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Покутсько-Буковинські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Ворохта"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Ворохтянська",
+    "elevation_m": 1325
+  },
+  "start": {
+    "name": "Ворохта",
+    "elevation_m": 745,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Ворохта",
+    "elevation_m": 759,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Ворохта (старт/фініш)",
+      "type": "start",
+      "elevation_m": 745,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ребровач",
+      "type": "peak",
+      "elevation_m": 1222,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ріжа",
+      "type": "peak",
+      "elevation_m": 1277,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Діл",
+      "type": "peak",
+      "elevation_m": 1280,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ворохтянська",
+      "type": "summit",
+      "elevation_m": 1325,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 16.2,
+    "elevation_gain_m": 742,
+    "elevation_loss_m": null,
+    "min_elevation_m": 745,
+    "max_elevation_m": 1325,
+    "duration_hours": {
+      "min": 8,
+      "max": 10.4
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.65,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3,
+      "technical": 2,
+      "navigation": 3.5,
+      "objective_hazards": 2.5,
+      "remoteness": 2.5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": true,
+    "colors": [],
+    "notes": "Марковано від Ворохти до Ріжі; ділянка Ріжа – Діл без міток."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Ворохті.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "navigation",
+        "severity": "high",
+        "description": "Між Ріжою і Діл стежка заросла, з завалами: без навігатора не йти."
+      },
+      {
+        "type": "slippery",
+        "severity": "medium",
+        "description": "Крутий підйом перед Ребровачем слизький після дощу."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Ворохтянська",
+      "type": "summit",
+      "elevation_m": 1325,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Діл",
+      "type": "peak",
+      "elevation_m": 1280,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ріжа",
+      "type": "peak",
+      "elevation_m": 1277,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ребровач",
+      "type": "peak",
+      "elevation_m": 1222,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Гора Ворохтянська з Ворохти (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/92/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, час, набір, висоти точок, маркування, небезпеки"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Коментарі суперечать за складністю (від легкого до складного)",
+      "Туристична схованка може бути зачинена",
+      "Мін/макс висоти — за точками",
+      "Час 8 год із джерела; +30% верхня межа",
+      "Час із джерела (~8 год)",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "id": "carpathians-yasinia-hoverla-vorokhta-001",
+  "slug": "yasinia-petros-hoverla-vorokhta",
+  "name": "Ясіня — Петрос — Говерла — Ворохта",
+  "short_description": "Дводенний лінійний перехід Чорногорою від Ясіня долиною Лопушанки на Петрос і Говерлу, а далі повз Заросляк до Ворохти: 46 км і 1400 м перепаду.",
+  "description": "Маршрут починається в селищі Ясіня, проходить долиною річки Лопушанка на гору Петрос (2020 м), далі вздовж Чорногірського хребта до Говерли (2061 м), потім повз спортивну базу Заросляк (можна відпочити) спускається до Ворохти. На маршруті Історико-краєзнавчий музей і дерев'яна церква Вознесіння Господнього (1824) в Ясіні, віадуки XIX століття й церква XVIII століття у Ворохті. Загальна довжина 46 км.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська та Івано-Франківська області",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": "Карпатський національний природний парк",
+    "nearest_settlement": "Ясіня / Ворохта"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Говерла",
+    "elevation_m": 2061
+  },
+  "start": {
+    "name": "Селище Ясіня",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Селище Ясіня",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Ясіня (старт)",
+      "type": "start",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Історико-краєзнавчий музей і церква 1824 р."
+    },
+    {
+      "name": "Гора Петрос",
+      "type": "peak",
+      "elevation_m": 2020,
+      "coordinates": {
+        "lat": 48.17186,
+        "lon": 24.42114
+      },
+      "description": "Двотисячник."
+    },
+    {
+      "name": "Гора Говерла",
+      "type": "summit",
+      "elevation_m": 2061,
+      "coordinates": {
+        "lat": 48.16019,
+        "lon": 24.5001
+      },
+      "description": "Найвища точка України."
+    },
+    {
+      "name": "Заросляк",
+      "type": "base",
+      "elevation_m": 1330,
+      "coordinates": {
+        "lat": 48.164,
+        "lon": 24.538
+      },
+      "description": "Можна відпочити й заночувати."
+    },
+    {
+      "name": "Ворохта (фініш)",
+      "type": "finish",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Віадуки XIX ст., церква XVIII ст."
+    }
+  ],
+  "metrics": {
+    "distance_km": 46,
+    "elevation_gain_m": 1401,
+    "elevation_loss_m": null,
+    "min_elevation_m": null,
+    "max_elevation_m": 2061,
+    "duration_hours": {
+      "min": 15,
+      "max": 18
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.25,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 2,
+      "navigation": 3,
+      "objective_hazards": 3,
+      "remoteness": 4
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": null,
+    "winter_notes": null,
+    "weather_notes": "Відкритий гребінь: вітер, туман, грози."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Дані про маркування не підтверджені."
+  },
+  "variants": [
+    {
+      "id": "yasinia_vorokhta",
+      "name": "Ясіня — Петрос — Говерла — Ворохта",
+      "marker_color": null,
+      "length_km_one_way": 46,
+      "duration_up_hours": null,
+      "character": "46 км, перепад висот 1401 м, 2 дні (karpaty.info).",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "До селища Ясіня (Закарпатська область); фініш у Ворохті (залізнична станція).",
+    "public_transport": "Потяги до Ворохти й автобуси до Ясіня; розклад не перевірений.",
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір Карпатського НПП та екологічний збір на Говерлу",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [
+      {
+        "name": "Навчально-спортивна база «Заросляк»",
+        "type": "base",
+        "capacity": 90,
+        "elevation_m": 1330,
+        "notes": "Можливий нічліг на спуску."
+      }
+    ],
+    "food": true,
+    "water_sources": "Не підтверджено джерелами.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "lightning",
+        "severity": "high",
+        "description": "Відкритий гребінь у грозу небезпечний."
+      },
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "Два дні, 46 км і понад 1400 м перепаду."
+      },
+      {
+        "type": "weather",
+        "severity": "high",
+        "description": "Швидка зміна погоди, туман, вітер на гребені."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Дерев'яна церква Вознесіння Господнього (1824)",
+      "type": "church",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "В Ясіні."
+    },
+    {
+      "name": "Гора Петрос",
+      "type": "peak",
+      "elevation_m": 2020,
+      "coordinates": null,
+      "description": "Двотисячник."
+    },
+    {
+      "name": "Віадуки в Ворохті",
+      "type": "bridge",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "XIX століття."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Ворохта: маршрути (karpaty.info)",
+      "url": "https://www.karpaty.info/ua/uk/if/nd/vorokhta/routes/",
+      "accessed": "2026-11-19",
+      "used_for": "46 км, перепад висот 1401 м, 2 дні"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Єдине джерело; перепад висот це різниця висот, а не сумарний набір, перевірити за GPX",
+      "Час 15–18 год обчислено за правилом Нейсміта із запасом, а не взято із джерела",
+      "Маршрут частково повторює «Чорногірський гребінь» у протилежному напрямку: перевірити, чи варто об'єднати",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "id": "carpathians-rebra-shpytsi-bystrets-hadzhyna-001",
+  "slug": "rebra-shpytsi-bystrets-hadzhyna",
+  "name": "Ребра й Шпиці з Бистреця через полонину Гаджина",
+  "short_description": "Дводенне коло з Бистреця на Шпиці й Ребру (2001 м) із поверненням повз Велику Мариш.",
+  "description": "За vpohid: 31,8 км, 2 дні, «Любитель». Старт і фініш у Бистреці. Точки: Шпиці, Ребра, Гомул, Велика Мариш, Ружа Важковата, Косарище; водоспади Гаджина, дзеркало Шпиць, сироварні, хрест УПА. Гірська хатина «Білий слон Гаджина» (1100 м). Коментарі (2024–2026) кажуть, що потрібен дозвіл: блокпост перед поворотом до Бистреця.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Бистрець"
+  },
+  "route_type": "loop",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Ребра",
+    "elevation_m": 2001
+  },
+  "start": {
+    "name": "Бистрець",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Бистрець",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Бистрець (старт/фініш)",
+      "type": "start",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Гаджина (полонина)",
+      "type": "meadow",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": "Хатина «Білий слон Гаджина» (1100 м)."
+    },
+    {
+      "name": "Шпиці",
+      "type": "peak",
+      "elevation_m": 1863,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Ребра",
+      "type": "summit",
+      "elevation_m": 2001,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Велика Мариш",
+      "type": "peak",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 31.8,
+    "elevation_gain_m": 1310,
+    "elevation_loss_m": null,
+    "min_elevation_m": null,
+    "max_elevation_m": 2001,
+    "duration_hours": {
+      "min": 10.1,
+      "max": 13.2
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.62,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4.5,
+      "technical": 2.5,
+      "navigation": 3,
+      "objective_hazards": 3.5,
+      "remoteness": 4
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Лише підпис фото згадує зелену мітку біля повороту на Шпиці."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Автомобілем до кінця Бистреця; громадський транспорт від станції не описаний.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "border_zone",
+        "severity": "high",
+        "description": "Прикордонна зона: перед виходом з'ясувати вимоги до дозволу (за коментарями на джерелі вимоги змінювались)."
+      },
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "~32 км за 2 дні."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Ребра",
+      "type": "summit",
+      "elevation_m": 2001,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Шпиці",
+      "type": "peak",
+      "elevation_m": 1863,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспади Гаджина",
+      "type": "waterfall",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Хатина «Білий слон Гаджина»",
+      "type": "hut",
+      "elevation_m": 1100,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Ребра та Шпиці з с. Бистрець через пол. Гаджина (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/70/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, дні, вершини, хатина, коментарі про дозвіл"
+    },
+    {
+      "title": "Каталог vpohid.com.ua",
+      "url": "https://vpohid.com.ua/routes/",
+      "accessed": "2026-11-27",
+      "used_for": "набір 1310 м (зі списку)"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "КРИТИЧНО: дозвіл/блокпост — коментарі (2024–2026) непідтверджені, уточнити у 31-го прикордонного загону",
+      "Набір зі списку; висоти вершин із наших інших файлів",
+      "Ночівля: за описом на Гаджині (близько до старту, коментар)",
+      "Час — оцінка; джерело: 2 дні",
+      "Парковка біля Бистреця: ~100 грн на добу (коментар)",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

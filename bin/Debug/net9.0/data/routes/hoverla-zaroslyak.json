@@ -1,0 +1,322 @@
+{
+  "id": "carpathians-hoverla-zaroslyak-001",
+  "slug": "hoverla-from-zaroslyak",
+  "name": "Говерла з бази «Заросляк»",
+  "short_description": "Класичне одноденне радіальне сходження на найвищу вершину України (2061 м) від бази Заросляк: зеленою стежкою вгору, синьою вниз.",
+  "description": "Маршрут стартує на навчально-спортивній базі «Заросляк» (1330 м) поблизу Ворохти, у межах Карпатського національного природного парку, і веде на вершину Говерли — найвищу точку України. Є два маркованих варіанти підйому: зелений (довший і пологіший) та синій (коротший і крутіший). Для першого сходження зазвичай радять піднятися зеленою стежкою, а спуститися синьою. Нижня частина маршруту проходить лісом, далі стежка виходить на відкриті субальпійські луки та кам'янисті осипи, де відчутно зростає вплив вітру й погоди. На вершині встановлено великий хрест і тризуб.",
+
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Чорногірський хребет, Українські Карпати",
+    "protected_area": "Карпатський національний природний парк",
+    "nearest_settlement": "Ворохта"
+  },
+
+  "route_type": "radial",
+  "activity": ["hiking"],
+  "target_peak": { "name": "Говерла", "elevation_m": 2061 },
+
+  "start": {
+    "name": "Навчально-спортивна база «Заросляк»",
+    "elevation_m": 1330,
+    "coordinates": { "lat": 48.164, "lon": 24.538 }
+  },
+  "finish": {
+    "name": "Навчально-спортивна база «Заросляк»",
+    "elevation_m": 1330,
+    "coordinates": { "lat": 48.164, "lon": 24.538 }
+  },
+  "waypoints": [
+    {
+      "name": "Заросляк (старт/фініш)",
+      "type": "start",
+      "elevation_m": 1330,
+      "coordinates": { "lat": 48.164, "lon": 24.538 },
+      "description": "База з нічлігом, їдальнею та стоянкою. Звідси розходяться зелена та синя стежки."
+    },
+    {
+      "name": "Вершина Говерли",
+      "type": "summit",
+      "elevation_m": 2061,
+      "coordinates": { "lat": 48.1603, "lon": 24.5 },
+      "description": "Найвища точка України. Великий хрест і тризуб. Відкритий простір, сильний вітер, швидка зміна погоди."
+    }
+  ],
+
+  "metrics": {
+    "distance_km": 8.0,
+    "elevation_gain_m": 731,
+    "elevation_loss_m": 731,
+    "min_elevation_m": 1330,
+    "max_elevation_m": 2061,
+    "duration_hours": { "min": 5, "max": 6 },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.55,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 3,
+      "technical": 2,
+      "navigation": 2,
+      "objective_hazards": 3,
+      "remoteness": 2
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+
+  "seasonality": {
+    "recommended_months": [7, 8, 9],
+    "winter_accessible": false,
+    "winter_notes": "Взимку сходження потребує досвіду та зимового спорядження; ризики снігу, льоду та лавин. Для новачків не рекомендується.",
+    "weather_notes": "На вершині прохолодно навіть влітку; сніг може лежати до червня; можливі сильні пориви вітру, туман, раптові грози. Вихід краще планувати на ранок."
+  },
+
+  "surface": ["forest_path", "alpine_meadow", "rocky_scree"],
+  "waymarking": {
+    "marked": true,
+    "colors": ["green", "blue"],
+    "notes": "Обидві стежки марковані. У тумані видимість маркування падає — стежте за позначками й не збочуйте зі стежки."
+  },
+
+  "variants": [
+    {
+      "id": "green",
+      "name": "Зелена стежка",
+      "marker_color": "green",
+      "length_km_one_way": 4.3,
+      "duration_up_hours": { "min": 2.5, "max": 3.5 },
+      "character": "Довша та пологіша; менше навантажує коліна; рекомендована для першого сходження.",
+      "recommended_direction": "up"
+    },
+    {
+      "id": "blue",
+      "name": "Синя стежка",
+      "marker_color": "blue",
+      "length_km_one_way": 3.7,
+      "duration_up_hours": { "min": 2, "max": 3 },
+      "character": "Коротша та крутіша; кам'янисті уступи; зазвичай більше людей.",
+      "recommended_direction": "down"
+    }
+  ],
+
+  "access": {
+    "how_to_get": "До Ворохти (Івано-Франківська область), далі гірською дорогою до бази Заросляк. Останній відрізок дороги з поганим покриттям.",
+    "public_transport": null,
+    "parking": {
+      "available": true,
+      "fee_note": "За даними публікації 2026 р.: легковий автомобіль — 100 грн/добу (потребує перевірки перед публікацією)."
+    }
+  },
+
+  "fees_and_permits": {
+    "permit_required": true,
+    "items": [
+      {
+        "name": "Екологічний збір (Говерла)",
+        "amount": 100,
+        "currency": "UAH",
+        "applies_to": "дорослі; діти — 50 грн",
+        "verified_at": null,
+        "needs_verification": true
+      },
+      {
+        "name": "Паркування, легковий автомобіль",
+        "amount": 100,
+        "currency": "UAH",
+        "applies_to": "за добу",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+
+  "infrastructure": {
+    "accommodation": [
+      {
+        "name": "Навчально-спортивна база «Заросляк»",
+        "type": "base",
+        "capacity": 90,
+        "elevation_m": 1330,
+        "notes": "Номери різного рівня комфорту, їдальня, гаряча вода."
+      }
+    ],
+    "food": true,
+    "water_sources": "Не підтверджено джерелами. Беріть воду з собою (мінімум 1,5–2 л на людину).",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+
+  "safety": {
+    "hazards": [
+      {
+        "type": "weather",
+        "severity": "high",
+        "description": "Швидка зміна погоди на відкритих ділянках: туман, дощ, холод, вітер."
+      },
+      {
+        "type": "lightning",
+        "severity": "high",
+        "description": "Вершина — відкрита висока точка. У разі грози негайно спускайтеся; вранішній вихід зменшує ризик."
+      },
+      {
+        "type": "wind",
+        "severity": "medium",
+        "description": "Сильні пориви вітру на гребені та вершині, навіть влітку."
+      },
+      {
+        "type": "snow_ice",
+        "severity": "medium",
+        "description": "Сніг може лежати до червня; на початку осені можливі снігопади."
+      },
+      {
+        "type": "scree",
+        "severity": "low",
+        "description": "Кам'янисті ділянки (особливо на синій стежці) — ризик підвернути ногу."
+      },
+      {
+        "type": "fatigue",
+        "severity": "medium",
+        "description": "Недооцінка маршруту непідготовленими туристами, спуск за пізнього часу."
+      },
+      {
+        "type": "overcrowding",
+        "severity": "low",
+        "description": "У сезон на стежках багато людей — ризик каміння з-під ніг на крутих ділянках."
+      }
+    ],
+    "emergency_numbers": ["112"],
+    "rescue_service_notes": null
+  },
+
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка (навіть влітку)",
+    "Шапка та рукавиці",
+    "Вода та перекус",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці (за бажанням)",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон та офлайн-карта / GPX"
+  ],
+
+  "points_of_interest": [
+    {
+      "name": "Хрест і тризуб на вершині",
+      "type": "monument",
+      "elevation_m": 2061,
+      "coordinates": { "lat": 48.1603, "lon": 24.5 },
+      "description": "Символи на найвищій точці України."
+    }
+  ],
+
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь правил Карпатського національного природного парку"
+  ],
+
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+
+  "sources": [
+    {
+      "title": "Підйом на Говерлу самостійно (довжина, час, набір висоти зеленої/синьої стежок)",
+      "url": "https://nfront.org.ua/pidjom-na-goverlu-samostijno/",
+      "accessed": "2026-11-14",
+      "used_for": "довжина та час варіантів, рекомендація «зелена вгору, синя вниз»"
+    },
+    {
+      "title": "Говерла: синя стежка (nfront.org.ua)",
+      "url": "https://nfront.org.ua/?p=31360",
+      "accessed": "2026-11-14",
+      "used_for": "порівняння стежок, орієнтовний час кільця"
+    },
+    {
+      "title": "Zaroslyak — Outdoor Ukraine",
+      "url": "https://outdoorukraine.com/en/3050",
+      "accessed": "2026-11-14",
+      "used_for": "висота бази 1330 м, місткість 90 осіб, шлях від Ворохти"
+    },
+    {
+      "title": "Zarosliak — Wikipedia (дзеркало)",
+      "url": "https://wiki.riteme.site/wiki/Zarosliak",
+      "accessed": "2026-11-14",
+      "used_for": "координати бази, висота"
+    },
+    {
+      "title": "Говерла: де знаходиться у Чорногорі",
+      "url": "https://netfreedom.org.ua/hoverla-de-znakhodytsia-u-chornohori-ukrainskykh-karpat/",
+      "accessed": "2026-11-14",
+      "used_for": "координати вершини, висота"
+    },
+    {
+      "title": "Карпатський національний природний парк: ціни, маршрути та місця",
+      "url": "https://vikna.tv/styl-zhyttya/podorozhi/karpatskyj-natsionalnyj-pryrodnyj-park-tsina-kvytkiv-ta-shho-podyvytysya/",
+      "accessed": "2026-11-14",
+      "used_for": "вартість паркування"
+    },
+    {
+      "title": "Мандри до Карпат: Говерла (тур)",
+      "url": "https://visitukraine.today/uk/tours/search/mandry-do-karpat-goverla",
+      "accessed": "2026-11-14",
+      "used_for": "екологічний збір (потребує перевірки)"
+    },
+    {
+      "title": "Говерла: клімат та екологія (eurofest.org.ua)",
+      "url": "https://www.eurofest.org.ua/?p=4484",
+      "accessed": "2026-11-14",
+      "used_for": "кліматичні умови, вітер, сніг, ризик блискавок"
+    },
+    {
+      "title": "Радіо Свобода: про складність Говерли для непідготовлених",
+      "url": "https://www.radiosvoboda.org/a/1756220.html",
+      "accessed": "2026-11-14",
+      "used_for": "ризики недооцінки маршруту"
+    }
+  ],
+
+  "meta": {
+    "created_at": "2026-11-14",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Додати GPX-трек (зелена і синя стежки) і побудувати профіль висот",
+      "Перевірити екологічний збір та тарифи паркування на офіційному сайті КНПП",
+      "Уточнити набір висоти (джерела: 731–761 м) за GPX",
+      "Уточнити час спуску та загальний час для варіанта «зелена вгору – синя вниз»",
+      "Перевірити наявність води, туалетів і мобільного зв'язку на маршруті",
+      "Перевірити актуальні обмеження доступу та запис/e-квиток для Говерли",
+      "Оцінки складності (expert_draft) обґрунтувати методикою в дипломі"
+    ]
+  }
+}

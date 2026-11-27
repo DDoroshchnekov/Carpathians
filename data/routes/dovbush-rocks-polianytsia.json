@@ -1,0 +1,234 @@
+{
+  "id": "carpathians-dovbush-rocks-polianytsia-001",
+  "slug": "dovbush-rocks-polianytsia",
+  "name": "Скелі Довбуша: печерний комплекс (Поляниця)",
+  "short_description": "Легка одноденна прогулянка з Поляниці до скель Довбуша й печерного комплексу біля Бубнища.",
+  "description": "За vpohid: 9,2 км, набір 229 м, ~3 год, «Початківець», Бескиди. Старт у Поляниці (449 м), скелі Довбуша на висоті ≈655 м у регіональному парку «Поляницький». Точки: Поляницький водоспад (450 м; скоріше пороги), Погар (676 м), Соколова (685 м), водоспад Під скелями (473 м). Біля скель є місця для наметів.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Бескиди, Українські Карпати",
+    "protected_area": "Регіональний ландшафтний парк «Поляницький»",
+    "nearest_settlement": "Поляниця"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Скелі Довбуша",
+    "elevation_m": 655
+  },
+  "start": {
+    "name": "Поляниця",
+    "elevation_m": 449,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Скелі Довбуша (Бубнище)",
+    "elevation_m": 470,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Поляниця (старт)",
+      "type": "start",
+      "elevation_m": 449,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Погар",
+      "type": "peak",
+      "elevation_m": 676,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Скелі Довбуша",
+      "type": "summit",
+      "elevation_m": 655,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Під скелями",
+      "type": "waterfall",
+      "elevation_m": 473,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 9.2,
+    "elevation_gain_m": 229,
+    "elevation_loss_m": null,
+    "min_elevation_m": 449,
+    "max_elevation_m": 685,
+    "duration_hours": {
+      "min": 3,
+      "max": 3.9
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "easy",
+    "overall_score": 1.38,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 1.5,
+      "technical": 1,
+      "navigation": 2,
+      "objective_hazards": 1.5,
+      "remoteness": 1
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Поляниці.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Скелі Довбуша",
+      "type": "poi",
+      "elevation_m": 655,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Поляницький водоспад",
+      "type": "waterfall",
+      "elevation_m": 450,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Під скелями",
+      "type": "waterfall",
+      "elevation_m": 473,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Скелі Довбуша — печерний комплекс (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/113/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Висота фінішу 470 м проти скель 655 м: джерело не пояснює",
+      "Час 3 год із джерела",
+      "Не плутати зі «Скелі Довбуша» в Яремчі (інший маршрут)",
+      "Час із джерела (~3 год)",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "id": "carpathians-chyvchyn-shybene-001",
+  "slug": "chyvchyn-from-shybene",
+  "name": "Чивчин із Шибеного через Буркут",
+  "short_description": "Дводенний–чотириденний радіальний похід від села Шибене на Чивчин (1766 м), найвищу вершину Чивчинських гір, через покинуте село Буркут. Маршрут біля кордону з Румунією.",
+  "description": "Чивчин (1766 м, за іншими даними 1769 м) найвища вершина Чивчинського масиву, який лежить на межі України й Румунії та геологічно є продовженням Мармароського масиву. Найкоротший і технічно найпростіший маршрут стартує в Шибеному (близько 857 м), проходить покинуте село Буркут (польський курорт), потім через Прелучний, Боршутин і Велику Будичевську виходить на Чивчин. В один бік 21–24 км. Чивчин самотня вершина, з якої відкриваються панорами Чорногори, Мармароша й Румунських Альп. Це віддалений район без мобільного зв'язку, тому потрібен досвід.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Чивчинські гори (Мармароський масив), Українські Карпати",
+    "protected_area": "Карпатський біосферний заповідник",
+    "nearest_settlement": "Шибене / Буркут"
+  },
+  "route_type": "radial",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Чивчин",
+    "elevation_m": 1766
+  },
+  "start": {
+    "name": "Село Шибене",
+    "elevation_m": 857,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Село Шибене",
+    "elevation_m": 857,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Шибене (старт/фініш)",
+      "type": "start",
+      "elevation_m": 857,
+      "coordinates": null,
+      "description": "Початок маршруту."
+    },
+    {
+      "name": "Буркут",
+      "type": "settlement",
+      "elevation_m": 900,
+      "coordinates": null,
+      "description": "Покинуте село, колишній польський бальнеологічний курорт."
+    },
+    {
+      "name": "Вершина Чивчина",
+      "type": "summit",
+      "elevation_m": 1766,
+      "coordinates": null,
+      "description": "Самотня вершина; панорами Чорногори, Мармароша й Румунських Альп."
+    }
+  ],
+  "metrics": {
+    "distance_km": 44,
+    "elevation_gain_m": 909,
+    "elevation_loss_m": 909,
+    "min_elevation_m": 857,
+    "max_elevation_m": 1766,
+    "duration_hours": {
+      "min": 14,
+      "max": 18
+    },
+    "days": 3,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.5,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 2,
+      "navigation": 4,
+      "objective_hazards": 3,
+      "remoteness": 5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": null,
+    "winter_notes": null,
+    "weather_notes": "Сезон походів триває з кінця травня до вересня, коли повністю сходить сніг й погода відносно стабільна (shambala)."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow",
+    "rocky_scree",
+    "dwarf_pine"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Дані про маркування не підтверджені; район віддалений, потрібен GPX."
+  },
+  "variants": [
+    {
+      "id": "shybene_burkut",
+      "name": "Шибене — Буркут — Прелучний — Боршутин — Велика Будичевська — Чивчин",
+      "marker_color": null,
+      "length_km_one_way": 23,
+      "duration_up_hours": null,
+      "character": "Основний варіант: найкоротший і технічно найпростіший, 21–24 км в один бік (shambala); загальна довжина туди й назад ~44 км за alp.com.ua.",
+      "recommended_direction": null
+    },
+    {
+      "id": "burkut",
+      "name": "Старт із Буркута",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Буркут (900 м) вважають найвигіднішим пунктом виходу в Чивчини (karpaty.com.ua).",
+      "recommended_direction": null
+    },
+    {
+      "id": "pamir_chyvchyny",
+      "name": "Із Памірем: Шипіт — Гнатася — Чивчин",
+      "marker_color": null,
+      "length_km_one_way": null,
+      "duration_up_hours": null,
+      "character": "Фрагмент авторського туру «Карпатський Памір»: день 3 14–15 км, набір ~650–770 м.",
+      "recommended_direction": null
+    },
+    {
+      "id": "long_110",
+      "name": "Чивчини + Памір (9 днів)",
+      "marker_color": null,
+      "length_km_one_way": 110,
+      "duration_up_hours": null,
+      "character": "Довгий похід 110 км, тяжкий (Carpathians Outdoors).",
+      "recommended_direction": null
+    }
+  ],
+  "access": {
+    "how_to_get": "До села Шибене в Верховинському районі (від Верховини). Можливі й інші старти, зокрема Буркут.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Збір або дозвіл на територію",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [
+      {
+        "name": "Колиба на полонині Мількова",
+        "type": "shelter",
+        "capacity": null,
+        "elevation_m": 1445,
+        "notes": "За каталогом karpaty.rocks; не перевірено."
+      }
+    ],
+    "food": null,
+    "water_sources": "За каталогом джерела під Чивчином на висотах 1437 і 1565 м; не перевірено.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "border_zone",
+        "severity": "medium",
+        "description": "Чивчини розташовані на українсько-румунському кордоні. За старою статтею (Західний кур'єр, понад 6 років) потрібні документи й дозвіл від прикордонників. Актуальні вимоги треба перевірити в загоні."
+      },
+      {
+        "type": "remoteness",
+        "severity": "high",
+        "description": "Дуже віддалений район без мобільного зв'язку."
+      },
+      {
+        "type": "navigation",
+        "severity": "medium",
+        "description": "Малоходжені маршрути, ділянки жерепу."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Відкриті хребти; значна частина маршруту проходить гребенем."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Шапка та рукавиці",
+    "Достатній запас води та їжі",
+    "Сонцезахисні окуляри та крем",
+    "Трекінгові палиці",
+    "Налобний ліхтар",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Покинуте село Буркут",
+      "type": "settlement",
+      "elevation_m": 900,
+      "coordinates": null,
+      "description": "Колишній польський бальнеологічний курорт."
+    },
+    {
+      "name": "Гора Чивчин",
+      "type": "summit",
+      "elevation_m": 1766,
+      "coordinates": null,
+      "description": "Є виходи порфіритів — найдавніших вулканічних порід Карпат."
+    },
+    {
+      "name": "Гора Гнатася",
+      "type": "peak",
+      "elevation_m": 1766,
+      "coordinates": null,
+      "description": "Найпівденніша вершина Українських Карпат."
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не шуміть, не турбуйте тварин",
+    "Дотримуйтесь місцевих правил територій, якими проходить маршрут"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Гора Чивчин (karpaty.rocks)",
+      "url": "https://karpaty.rocks/gora-chyvchyn",
+      "accessed": "2026-11-19",
+      "used_for": "висота 1766 м, колиба, джерела"
+    },
+    {
+      "title": "Чивчинські гори: як організувати похід (shambala)",
+      "url": "https://shambala.com.ua/blog/chyvchynski-hory-yak-orhanizuvaty-pokhid-u-naividdalenishi-kutochky-ukrainskykh-karpat/",
+      "accessed": "2026-11-19",
+      "used_for": "21–24 км в один бік, сезон"
+    },
+    {
+      "title": "Чивчинські гори: маршрут (alp.com.ua)",
+      "url": "https://alp.com.ua/chyvchynski-hory-marshrut-karta-ta-sekrety-pokhodu-blog/",
+      "accessed": "2026-11-19",
+      "used_for": "44 км, 2–4 дні, досвідчений, біосферний заповідник"
+    },
+    {
+      "title": "Чивчинські гори (Вікіпедія)",
+      "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B8%D0%B2%D1%87%D0%B8%D0%BD%D0%B8",
+      "accessed": "2026-11-19",
+      "used_for": "висоти вершин масиву"
+    },
+    {
+      "title": "Чивчинські гори (Західний кур'єр)",
+      "url": "https://kuryer.if.ua/chyvchynski-gory-shmatochok-meksyky-v-karpatah/",
+      "accessed": "2026-11-19",
+      "used_for": "прикордонна зона, старий опис"
+    },
+    {
+      "title": "Українські Карпати: Чивчинські гори (karpaty.com.ua)",
+      "url": "https://www.karpaty.com.ua/?chapter=2&item=19",
+      "accessed": "2026-11-19",
+      "used_for": "висоти Буркута (900 м) й Шибеного (857 м)"
+    },
+    {
+      "title": "Карпатський Памір: Чорногора — Чивчини (author-tour)",
+      "url": "https://author-tour.com.ua/ua/tour/opisanie/avtorskiy-tour-pohod-v-gory-karpatskij-pamir-chivchinskie-gory",
+      "accessed": "2026-11-19",
+      "used_for": "14 км і 770 м набору в день 3"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-19",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "КРИТИЧНО: перевірити в прикордонному загоні, чи потрібен дозвіл і чи доступ відкритий; джерело про прикордонну зону старе",
+      "Набір висоти 909 м це лише різниця висот між Шибеним і вершиною в один бік, а не сумарний набір; точні цифри з GPX",
+      "Час 14–18 год обчислено за правилом Нейсміта із запасом, джерела дають 2–4 дні",
+      "Висота Чивчина 1766–1769 м",
+      "Додати GPX-трек і за ним уточнити довжину, набір висоти й час",
+      "Перевірити збір або дозвіл, воду, зв'язок та актуальні обмеження доступу",
+      "Оцінки складності (expert_draft) і межі рівнів (easy/moderate/hard) узгодити зі схемою та методикою в дипломі"
+    ]
+  }
+}

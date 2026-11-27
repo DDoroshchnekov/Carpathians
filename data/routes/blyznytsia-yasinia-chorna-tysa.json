@@ -1,0 +1,269 @@
+{
+  "id": "carpathians-blyznytsia-yasinia-chorna-tysa-001",
+  "slug": "blyznytsia-yasinia-chorna-tysa",
+  "name": "Свидовець: Близниця з Ясіні до Чорної Тиси",
+  "short_description": "Дводенний (краще триденний) перехід Свидовцем від Ясіні через Близницю, Стіг і озера Івор та Ворожеска до Чорної Тиси.",
+  "description": "За vpohid: 33 км, ~2 дні (коментар радить 3), «Любитель». Старт у Ясіні, фініш у селі Чорна Тиса. Точки: Велика Близниця, Близниця, Жандарм, Великий Котел, Стіг; озера Івор і Ворожеска, сніжник, бункер. Маркування майже немає, вказівники лише на вершинах. Складний спуск до Ворожеска, ведмежі сліди (2024). Дозволу прикордонників, за коментарем, не потрібно — не підтверджено.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська область",
+    "range": "Свидовець, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Ясіня"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Близниця",
+    "elevation_m": 1883
+  },
+  "start": {
+    "name": "Ясіня",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Чорна Тиса",
+    "elevation_m": null,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Ясіня (старт)",
+      "type": "start",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Близниця",
+      "type": "summit",
+      "elevation_m": 1883,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Стіг",
+      "type": "peak",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро Ворожеска",
+      "type": "lake",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Чорна Тиса (фініш)",
+      "type": "finish",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 33.0,
+    "elevation_gain_m": 1410,
+    "elevation_loss_m": null,
+    "min_elevation_m": null,
+    "max_elevation_m": 1883,
+    "duration_hours": {
+      "min": 10.6,
+      "max": 13.8
+    },
+    "days": 2,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.4,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 2.5,
+      "navigation": 3.5,
+      "objective_hazards": 3,
+      "remoteness": 4
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "rocky_scree",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": false,
+    "colors": [],
+    "notes": "Майже немає; вказівники лише на вершинах (коментар 2024)."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Ясіні, фініш у Чорній Тисі; від Ясіні до Драгобрату ~10 км.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "steep",
+        "severity": "high",
+        "description": "Стрімкий складний спуск до озера Ворожеска; зарості на спуску."
+      },
+      {
+        "type": "wildlife",
+        "severity": "medium",
+        "description": "Сліди ведмедів (2024)."
+      },
+      {
+        "type": "border_zone",
+        "severity": "medium",
+        "description": "Район поблизу кордону: перевірити, чи потрібен дозвіл прикордонної служби."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Близниця",
+      "type": "summit",
+      "elevation_m": 1883,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро Івор",
+      "type": "lake",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Озеро Ворожеска",
+      "type": "lake",
+      "elevation_m": null,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Великий Котел",
+      "type": "peak",
+      "elevation_m": 1771,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Масив Свидівець, гора Близниця з Ясіня (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/59/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, дні, пункти, вода, небезпеки"
+    },
+    {
+      "title": "Каталог vpohid.com.ua",
+      "url": "https://vpohid.com.ua/routes/",
+      "accessed": "2026-11-27",
+      "used_for": "набір 1410 м (зі списку)"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Набір 1410 м — зі списку, сторінка не вказує",
+      "Висота Близниці 1883 м — з karpaty.rocks (інший файл)",
+      "Прикордонна зона: коментар каже, що дозвіл не потрібен — уточнити",
+      "Час — оцінка; джерело: 2 дні (коментар радить 3)",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

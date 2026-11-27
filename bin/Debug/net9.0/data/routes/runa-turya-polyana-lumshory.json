@@ -1,0 +1,242 @@
+{
+  "id": "carpathians-runa-turya-polyana-lumshory-001",
+  "slug": "runa-turya-polyana-lumshory",
+  "name": "Полонина Руна: Тур'я Поляна – Лумшори",
+  "short_description": "Лінійний перехід Боржавою з Тур'ї Поляни через Руну (1480 м) до Лумшор, один день або два спокійних.",
+  "description": "За vpohid: 28,1 км, набір 1130 м, «Любитель», один день (спокійно — 2 дні). Старт у Тур'ї Поляні (325 м), фініш у Лумшорах (443 м). Точки: водоспад Воєводин (861 м), Руна-Плай (1227 м), водоспад Холодний Душ (1231 м), Руна (1480 м), руїни військового об'єкта (1471 м). Коментар (квітень 2024): стежка втрачається в густому лісі під Руною.",
+  "region": {
+    "country": "Україна",
+    "oblast": "Закарпатська область",
+    "range": "Полонинський хребет (Боржава), Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Тур'я Поляна"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Полонина Руна",
+    "elevation_m": 1480
+  },
+  "start": {
+    "name": "Тур'я Поляна",
+    "elevation_m": 325,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Лумшори",
+    "elevation_m": 443,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Тур'я Поляна (старт)",
+      "type": "start",
+      "elevation_m": 325,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Руна-Плай",
+      "type": "peak",
+      "elevation_m": 1227,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Полонина Руна",
+      "type": "summit",
+      "elevation_m": 1480,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Лумшори (фініш)",
+      "type": "finish",
+      "elevation_m": 443,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 28.1,
+    "elevation_gain_m": 1130,
+    "elevation_loss_m": null,
+    "min_elevation_m": 325,
+    "max_elevation_m": 1480,
+    "duration_hours": {
+      "min": 8.9,
+      "max": 11.6
+    },
+    "days": 1,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.02,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4,
+      "technical": 2,
+      "navigation": 3.5,
+      "objective_hazards": 2.5,
+      "remoteness": 3
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Тур'ї Поляні, фініш у Лумшорах.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "navigation",
+        "severity": "high",
+        "description": "Втрата стежки в густому лісі під Руною (коментар 2024); звіти суперечать."
+      },
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "~28 км і ~1100 м набору."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Полонина Руна",
+      "type": "summit",
+      "elevation_m": 1480,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Холодний Душ",
+      "type": "waterfall",
+      "elevation_m": 1231,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Водоспад Воєводин",
+      "type": "waterfall",
+      "elevation_m": 861,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Полонина Руна. З села Тур'я Поляна в село Лумшори (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/120/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, небезпеки"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Не плутати з runa-pashkivtsi-lumshory (інший старт, 23,6 км)",
+      "Час — оцінка; джерело: день або 2 дні",
+      "Перевірити заповідні обмеження",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}

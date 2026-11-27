@@ -1,0 +1,251 @@
+{
+  "id": "carpathians-hryniava-mountains-shybene-perkalaba-001",
+  "slug": "hryniava-mountains-shybene-perkalaba",
+  "name": "Гринявські гори: Шибене – Перкалаба (3 дні)",
+  "short_description": "Триденний складний перехід Гринявськими горами від Шибеного через Пнів'є до Перкалаби.",
+  "description": "За vpohid: 42,3 км, набір 1188 м, ~3 дні, «Досвідчений». Старт у Шибеному (851 м), фініш у Перкалабі (948 м). Порядок: Шибене – Погребина – Баба Людова – Пнів'є – Прилучна – Перкалаба. Висоти: Галя Михайлова (1605 м), Масний Присліп (1581 м), Баба Людова (1581 м), Таріниця (1553 м), Гаїччина (1572 м), Дуконя (1512 м), Пнів'є (1586 м), Яворова (1499 м), Прилучна (1646 м), початок Білого Черемоша (947 м).",
+  "region": {
+    "country": "Україна",
+    "oblast": "Івано-Франківська область",
+    "range": "Чивчинсько-Гринявські гори, Українські Карпати",
+    "protected_area": null,
+    "nearest_settlement": "Шибене"
+  },
+  "route_type": "linear",
+  "activity": [
+    "hiking"
+  ],
+  "target_peak": {
+    "name": "Прилучна",
+    "elevation_m": 1646
+  },
+  "start": {
+    "name": "Шибене",
+    "elevation_m": 851,
+    "coordinates": null
+  },
+  "finish": {
+    "name": "Перкалаба",
+    "elevation_m": 948,
+    "coordinates": null
+  },
+  "waypoints": [
+    {
+      "name": "Шибене (старт)",
+      "type": "start",
+      "elevation_m": 851,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Баба Людова",
+      "type": "peak",
+      "elevation_m": 1581,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Пнів'є",
+      "type": "peak",
+      "elevation_m": 1586,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Прилучна",
+      "type": "summit",
+      "elevation_m": 1646,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Перкалаба (фініш)",
+      "type": "finish",
+      "elevation_m": 948,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "metrics": {
+    "distance_km": 42.3,
+    "elevation_gain_m": 1188,
+    "elevation_loss_m": null,
+    "min_elevation_m": 851,
+    "max_elevation_m": 1646,
+    "duration_hours": {
+      "min": 12.6,
+      "max": 16.3
+    },
+    "days": 3,
+    "avg_gradient_percent": null
+  },
+  "difficulty": {
+    "overall_level": "hard",
+    "overall_score": 3.7,
+    "ukrainian_category": null,
+    "scores": {
+      "physical": 4.5,
+      "technical": 2,
+      "navigation": 4,
+      "objective_hazards": 3.5,
+      "remoteness": 4.5
+    },
+    "weights": {
+      "physical": 0.3,
+      "technical": 0.2,
+      "navigation": 0.1,
+      "objective_hazards": 0.25,
+      "remoteness": 0.15
+    },
+    "method": "expert_draft"
+  },
+  "seasonality": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false,
+    "winter_notes": "Не перевірено джерелами, чернетка.",
+    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow"
+  ],
+  "waymarking": {
+    "marked": null,
+    "colors": [],
+    "notes": "Не вказано."
+  },
+  "variants": [],
+  "access": {
+    "how_to_get": "Старт у Шибеному, фініш у Перкалабі.",
+    "public_transport": null,
+    "parking": {
+      "available": null,
+      "fee_note": null
+    }
+  },
+  "fees_and_permits": {
+    "permit_required": null,
+    "items": [
+      {
+        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
+        "amount": null,
+        "currency": "UAH",
+        "applies_to": "потребує уточнення",
+        "verified_at": null,
+        "needs_verification": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "accommodation": [],
+    "food": null,
+    "water_sources": "Не підтверджено джерелами, беріть запас води.",
+    "mobile_coverage": null,
+    "toilets": null
+  },
+  "safety": {
+    "hazards": [
+      {
+        "type": "border_zone",
+        "severity": "high",
+        "description": "Район біля кордону з Румунією (див. probiynivka-pniv-ie): дозвіл прикордонників."
+      },
+      {
+        "type": "fatigue",
+        "severity": "high",
+        "description": "42 км за 3 дні."
+      },
+      {
+        "type": "weather",
+        "severity": "medium",
+        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
+      }
+    ],
+    "emergency_numbers": [
+      "112"
+    ],
+    "rescue_service_notes": null
+  },
+  "gear": [
+    "Трекінгове взуття з протектором",
+    "Дощовик / вітровка",
+    "Тепла кофта або флісова куртка",
+    "Запас води та їжі",
+    "Трекінгові палиці",
+    "Аптечка",
+    "Заряджений телефон, павербанк і офлайн-карта / GPX"
+  ],
+  "points_of_interest": [
+    {
+      "name": "Прилучна",
+      "type": "summit",
+      "elevation_m": 1646,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Галя Михайлова",
+      "type": "peak",
+      "elevation_m": 1605,
+      "coordinates": null,
+      "description": ""
+    },
+    {
+      "name": "Пнів'є",
+      "type": "peak",
+      "elevation_m": 1586,
+      "coordinates": null,
+      "description": ""
+    }
+  ],
+  "ecology_rules": [
+    "Забирайте з собою все сміття",
+    "Не залишайте маркованих стежок",
+    "Не розводьте вогонь поза дозволеними місцями",
+    "Не турбуйте тварин"
+  ],
+  "geometry": {
+    "gpx_file": null,
+    "geojson": null,
+    "elevation_profile": null
+  },
+  "community": {
+    "rating_avg": null,
+    "rating_count": 0,
+    "criteria_avg": {
+      "scenery": null,
+      "trail_condition": null,
+      "crowdedness": null,
+      "safety_feeling": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Гринявські гори (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/125/",
+      "accessed": "2026-11-27",
+      "used_for": "довжина, набір, висоти точок, порядок"
+    }
+  ],
+  "meta": {
+    "created_at": "2026-11-27",
+    "updated_at": null,
+    "data_status": "draft",
+    "todo": [
+      "Вода, хатини, небезпеки на сторінці не описані",
+      "Назва масиву — за навігаційним ланцюжком сторінки (Чивчинські гори)",
+      "Прикордонна зона: за сусіднім маршрутом vpohid, не за цією сторінкою",
+      "Час — оцінка; джерело: 3 дні",
+      "Перетин із probiynivka-pniv-ie",
+      "Час у годинах — моя оцінка за правилом Нейсміта (км/4 + набір/600 год), діапазон +30% на зупинки; перевірити за GPX/звітами",
+      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
+      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
+      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
+    ]
+  }
+}
