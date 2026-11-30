@@ -1,0 +1,503 @@
+{
+"arshytsia-myslivka-osmoloda": {
+"match": "peak",
+"ids": [
+6291518,
+6291519
+]
+},
+"blyznytsia-from-drahobrat": {
+"match": "peak",
+"ids": [
+2970399,
+13274750
+]
+},
+"blyznytsia-kvasy": {
+"match": "peak",
+"ids": [
+2970399,
+13274750
+]
+},
+"blyznytsia-yasinia-chorna-tysa": {
+"match": "peak",
+"ids": [
+2970399,
+13274750
+]
+},
+"borzhava-pylypets-hymba-loop": {
+"match": "peak",
+"ids": [
+2970399,
+5666980
+]
+},
+"borzhava-traverse-volovets-pylypets": {
+"match": "peak",
+"ids": [
+2970399,
+5666980
+]
+},
+"brebeneskul-hutyn-tomnatyk-rebra-from-zaroslyak": {
+"match": "peak",
+"ids": [
+2970399
+]
+},
+"chornohora-ridge-zaroslyak-turkul-hoverla-petros-yasinia": {
+"match": "peak",
+"ids": [
+2970399,
+10330801,
+10330810
+]
+},
+"chornohora-traverse-kvasy-dzembronia": {
+"match": "peak",
+"ids": [
+2970399,
+10330801,
+10330810
+]
+},
+"dovha-ozirne-bukovel-loop": {
+"match": "peak",
+"ids": [
+18912178,
+6610577
+]
+},
+"gorgan-ilemskyi-myslivka": {
+"match": "peak",
+"ids": [
+6291518,
+6291519
+]
+},
+"gorgany-osmoloda-myslivka": {
+"match": "peak",
+"ids": [
+3075772
+]
+},
+"hoverla-from-kozmeshchyk": {
+"match": "peak",
+"ids": [
+2970399,
+10330801,
+10330810
+]
+},
+"hrehit-kosmach-bukovets": {
+"match": "start",
+"ids": [
+16121211
+]
+},
+"hrehit-verkhovyna-tatariv": {
+"match": "peak",
+"ids": [
+11964001,
+16121211,
+16404253
+]
+},
+"hrofa-from-osmoloda": {
+"match": "peak",
+"ids": [
+3075772,
+7622203
+]
+},
+"ihrovets-vysoka-stara-huta-linear": {
+"match": "peak",
+"ids": [
+3075772
+]
+},
+"ihrovets-vysoka-stara-huta-loop": {
+"match": "peak",
+"ids": [
+3075772
+]
+},
+"khomiak-tatariv": {
+"match": "peak",
+"ids": [
+3075772
+]
+},
+"klyuch-skole-loop": {
+"match": "peak",
+"ids": [
+10984299
+]
+},
+"kosmach-shepit": {
+"match": "peak",
+"ids": [
+10330912,
+10330884
+]
+},
+"kostrych-bystrets": {
+"match": "peak",
+"ids": [
+3075772
+]
+},
+"kostrych-kryvopillia-pass": {
+"match": "peak",
+"ids": [
+3075772
+]
+},
+"kostrych-whole-ridge-vorokhta": {
+"match": "peak",
+"ids": [
+3075772
+]
+},
+"kostrycha-via-vesnarka": {
+"match": "peak",
+"ids": [
+3075772
+]
+},
+"krasnyk-dzembronia-skupova": {
+"match": "peak",
+"ids": [
+7237660
+]
+},
+"krynta-skupova-zelene": {
+"match": "start",
+"ids": [
+7237660
+]
+},
+"kukul-from-lazeshchyna": {
+"match": "peak",
+"ids": [
+9437532,
+9446555
+]
+},
+"kukul-ridge-crossing-vorokhta": {
+"match": "start",
+"ids": [
+9446555
+]
+},
+"kukul-vorokhta-voronenko": {
+"match": "start",
+"ids": [
+9446555
+]
+},
+"kuzmynets-vysoka-gorgany": {
+"match": "peak",
+"ids": [
+6250048,
+3075772
+]
+},
+"lazeshchyna-kukul-hoverla-vorokhta": {
+"match": "peak",
+"ids": [
+2970399,
+10330801,
+10330810
+]
+},
+"lisniv-ridge-khorde-mykulychyn-vorokhta": {
+"match": "peak",
+"ids": [
+10330912
+]
+},
+"lopata-from-skole": {
+"match": "peak",
+"ids": [
+4868853,
+12794040
+]
+},
+"ludova-skupova-yavirnyk": {
+"match": "peak",
+"ids": [
+7237660
+]
+},
+"lysyna-kosmatska-kosmach": {
+"match": "start",
+"ids": [
+10330941
+]
+},
+"lysyna-rotylo-kosmach": {
+"match": "peak",
+"ids": [
+10330912,
+10330884
+]
+},
+"mykulychyn-tatariv-yahidna-lisniv": {
+"match": "peak",
+"ids": [
+3075772,
+11035511
+]
+},
+"parashka-from-skole": {
+"match": "peak",
+"ids": [
+8180448,
+12798888,
+12798141,
+19701264
+]
+},
+"parashka-hurkalo-skole-korchyn": {
+"match": "peak",
+"ids": [
+8180448,
+12798888,
+12798141,
+19701264
+]
+},
+"petros-bohdan-hoverla-village": {
+"match": "peak",
+"ids": [
+2970399,
+8613349
+]
+},
+"petros-from-kvasy": {
+"match": "peak",
+"ids": [
+2970399,
+8613349
+]
+},
+"petros-lazeshchyna": {
+"match": "start",
+"ids": [
+8613349
+]
+},
+"pikuy-from-bilasovytsia": {
+"match": "peak",
+"ids": [
+6411323,
+8032140,
+19887412,
+2970399,
+19843920
+]
+},
+"pip-ivan-from-dzembronia": {
+"match": "peak",
+"ids": [
+2970399,
+10355026
+]
+},
+"pip-ivan-marmaroskyi-from-dilove": {
+"match": "peak",
+"ids": [
+2970399
+]
+},
+"pip-ivan-shybene": {
+"match": "start",
+"ids": [
+10355026
+]
+},
+"pishkonia-negrovets-synevyr-kolochava": {
+"match": "peak",
+"ids": [
+2970399,
+3771087
+]
+},
+"polonyna-krasna-traverse": {
+"match": "peak",
+"ids": [
+2970399
+]
+},
+"pozhyzhevska-nesamovyte-zaroslyak": {
+"match": "peak",
+"ids": [
+2970399
+]
+},
+"rebra-shpytsi-bystrets-hadzhyna": {
+"match": "peak",
+"ids": [
+2970399
+]
+},
+"rotylo-khorde-volova-kryvopillia": {
+"match": "start",
+"ids": [
+10330884
+]
+},
+"shpytsi-from-zaroslyak": {
+"match": "peak",
+"ids": [
+10330834
+]
+},
+"shpytsi-nesamovyte-marysheska": {
+"match": "peak",
+"ids": [
+10330834
+]
+},
+"skupova-zelene-verkhovyna": {
+"match": "peak",
+"ids": [
+7237660
+]
+},
+"smotrych-vukhatyi-kamin-from-dzembronia": {
+"match": "peak",
+"ids": [
+10355006
+]
+},
+"stara-huta-bilyn-gorgany-svydovets": {
+"match": "peak",
+"ids": [
+2970399,
+13274750
+]
+},
+"stiy-pylypets": {
+"match": "peak",
+"ids": [
+5666980
+]
+},
+"strymba-from-kolochava": {
+"match": "peak",
+"ids": [
+3047245
+]
+},
+"svydovets-drahobrat-troyaska-chorna-tysa": {
+"match": "peak",
+"ids": [
+6575336,
+2970399
+]
+},
+"svydovets-gorgany-blyznytsia-bratkivska": {
+"match": "peak",
+"ids": [
+2970399,
+13274750
+]
+},
+"svydovets-gorgany-kvasy-bystrytsia": {
+"match": "peak",
+"ids": [
+2970399,
+13274750
+]
+},
+"svydovets-rakhiv-kvasy-blyznytsia": {
+"match": "peak",
+"ids": [
+2970399,
+13274750
+]
+},
+"svydovets-whole-kvasy-krasna": {
+"match": "peak",
+"ids": [
+2970399,
+13274750
+]
+},
+"syniak-bukovel-out-and-back": {
+"match": "start",
+"ids": [
+6564702
+]
+},
+"syniak-bukovel-tatariv": {
+"match": "start",
+"ids": [
+6564702
+]
+},
+"syniak-malyi-horhan-from-polianytsia": {
+"match": "peak",
+"ids": [
+3075772,
+6564702
+]
+},
+"syniak-ridge-bukovel-polianytsia": {
+"match": "start",
+"ids": [
+6564702
+]
+},
+"ust-chorna-lopukhiv": {
+"match": "peak",
+"ids": [
+2970399
+]
+},
+"velykyi-verkh-from-pylypets": {
+"match": "peak",
+"ids": [
+2970399,
+5666980
+]
+},
+"vesnarka-pip-ivan-brebeneskul": {
+"match": "peak",
+"ids": [
+2970399,
+10355026
+]
+},
+"vsia-borzhava-volovets-mizhhiria": {
+"match": "start",
+"ids": [
+5666980
+]
+},
+"vysokyi-verkh-from-slavske": {
+"match": "peak",
+"ids": [
+10989076,
+19767340
+]
+},
+"yasinia-petros-hoverla-vorokhta": {
+"match": "peak",
+"ids": [
+2970399,
+10330801,
+10330810
+]
+},
+"yayko-perehinske-moloda-osmoloda": {
+"match": "peak",
+"ids": [
+3075772
+]
+}
+}

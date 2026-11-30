@@ -1,0 +1,115 @@
+{
+ "id": "carpathians-arshytsia-myslivka-osmoloda-001",
+ "slug": "arshytsia-myslivka-osmoloda",
+ "name": "Хребет Аршиця: Мислівка – Осмолода",
+ "summary": "Дводенний (2–3 дні) складний траверс хребта Аршиця від Мислівки до Осмолоди через Горган-Ілемський.",
+ "description": "Старт у Мислівці, фініш в Осмолоді. Маршрут іде схилом, а не гребенем. Густі зарості на хребті ускладнюють рух.",
+ "region": {
+  "oblast": "Івано-Франківська область",
+  "range": "Горгани, Українські Карпати",
+  "nearest_settlement": "Мислівка"
+ },
+ "route_type": "linear",
+ "target_peak": {
+  "name": "Горган-Ілемський",
+  "elevation_m": 1587
+ },
+ "start": {
+  "name": "Мислівка"
+ },
+ "finish": {
+  "name": "Осмолода"
+ },
+ "waypoints": [
+  {
+   "name": "Мислівка (старт)",
+   "type": "start"
+  },
+  {
+   "name": "Великий Пустошак",
+   "type": "peak",
+   "elevation_m": 1423
+  },
+  {
+   "name": "Горган-Ілемський",
+   "type": "summit",
+   "elevation_m": 1587
+  },
+  {
+   "name": "Озеро Росохан",
+   "type": "lake"
+  },
+  {
+   "name": "Осмолода (фініш)",
+   "type": "finish"
+  }
+ ],
+ "metrics": {
+  "distance_km": 36.1,
+  "elevation_gain_m": 1181,
+  "max_elevation_m": 1587,
+  "days": 2,
+  "duration_hours": {
+   "min": 11.0,
+   "max": 14.3
+  }
+ },
+ "difficulty": {
+  "overall_level": "hard",
+  "overall_score": 3.73,
+  "scores": {
+   "physical": 4.5,
+   "technical": 3,
+   "navigation": 3.5,
+   "objective_hazards": 3,
+   "remoteness": 4.5
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "forest_path",
+  "rocky_scree"
+ ],
+ "hazards": [
+  {
+   "type": "navigation",
+   "severity": "high",
+   "description": "Густі зарості на хребті, важко рухатись."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Озеро Росохан",
+   "type": "lake"
+  },
+  {
+   "name": "Водоспад Яйківський",
+   "type": "waterfall"
+  },
+  {
+   "name": "Водоспад Мшана",
+   "type": "waterfall",
+   "elevation_m": 800
+  }
+ ],
+ "sources": [
+  {
+   "title": "Хребет Аршиця. Мислівка – Осмолода (vpohid.com.ua)",
+   "url": "https://vpohid.com.ua/routes/v/route/108/",
+   "used_for": "довжина, дні, складність, пункти, вода"
+  },
+  {
+   "title": "Каталог vpohid.com.ua",
+   "url": "https://vpohid.com.ua/routes/",
+   "used_for": "набір 1181 м (зі списку)"
+  }
+ ]
+}
