@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net9.0": {
       "Microsoft.Data.Sqlite.Core/9.0.0": {
@@ -1113,20 +1113,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Денис\\.nuget\\packages\\": {}
+    "C:\\Users\\хз\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Денис\\OneDrive\\Desktop\\carpathian-routes\\carpathian-routes.csproj",
+      "projectUniqueName": "C:\\Users\\хз\\Desktop\\Carpathians-main\\Carpathians-main\\carpathian-routes.csproj",
       "projectName": "carpathian-routes",
-      "projectPath": "C:\\Users\\Денис\\OneDrive\\Desktop\\carpathian-routes\\carpathian-routes.csproj",
-      "packagesPath": "C:\\Users\\Денис\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Денис\\OneDrive\\Desktop\\carpathian-routes\\obj\\",
+      "projectPath": "C:\\Users\\хз\\Desktop\\Carpathians-main\\Carpathians-main\\carpathian-routes.csproj",
+      "packagesPath": "C:\\Users\\хз\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\хз\\Desktop\\Carpathians-main\\Carpathians-main\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Денис\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\хз\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -1136,6 +1135,7 @@
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "projectReferences": {}
         }
@@ -1150,10 +1150,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net9.0": {
+        "framework": "net9.0",
         "targetAlias": "net9.0",
         "dependencies": {
           "Microsoft.EntityFrameworkCore.Sqlite": {
@@ -1180,7 +1181,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

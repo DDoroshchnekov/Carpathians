@@ -1,0 +1,173 @@
+{
+ "id": "carpathians-borzhava-traverse-001",
+ "slug": "borzhava-traverse-volovets-pylypets",
+ "name": "Траверс Боржави: Воловець — Великий Верх — Пилипець",
+ "summary": "Дводенний лінійний траверс полонини Боржава від залізничної станції Воловець через Великий Верх до Пилипця, з можливістю вийти на найвищу гору Стій (1681 м).",
+ "description": "Боржава це масив «м'яких гір» із широкими полонинами. Класичний траверс стартує на залізничній станції Воловець, проходить через гору Плай і Великий Верх (1598 м) та спускається до села Пилипець, повз водоспад Шипіт. Досвідчені туристи можуть додати гору Стій (1681 м), найвищу точку Боржави, відхилившись від Великого Верха. Підйоми довгі, але технічно прості, це один із найпопулярніших маршрутів Закарпаття, особливо восени.",
+ "region": {
+  "oblast": "Закарпатська область",
+  "range": "Полонина Боржава, Українські Карпати",
+  "nearest_settlement": "Пилипець"
+ },
+ "route_type": "linear",
+ "target_peak": {
+  "name": "Великий Верх",
+  "elevation_m": 1598
+ },
+ "start": {
+  "name": "Залізнична станція Воловець"
+ },
+ "finish": {
+  "name": "Село Пилипець"
+ },
+ "waypoints": [
+  {
+   "name": "Воловець (старт)",
+   "type": "start"
+  },
+  {
+   "name": "Гора Великий Верх",
+   "type": "summit",
+   "elevation_m": 1598
+  },
+  {
+   "name": "Гора Стій",
+   "type": "peak",
+   "elevation_m": 1681
+  },
+  {
+   "name": "Пилипець (фініш)",
+   "type": "finish"
+  }
+ ],
+ "metrics": {
+  "distance_km": 25,
+  "elevation_gain_m": 1500,
+  "max_elevation_m": 1598,
+  "days": 2,
+  "duration_hours": {
+   "min": 9,
+   "max": 11
+  }
+ },
+ "difficulty": {
+  "overall_level": "moderate",
+  "overall_score": 2.55,
+  "scores": {
+   "physical": 4,
+   "technical": 1,
+   "navigation": 2,
+   "objective_hazards": 2,
+   "remoteness": 3
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "surface": [
+  "forest_path",
+  "alpine_meadow",
+  "dirt_road"
+ ],
+ "waymarking": {
+  "notes": "Дані про маркування не перевірені."
+ },
+ "variants": [
+  {
+   "id": "traverse",
+   "name": "Траверс Воловець — Пилипець",
+   "length_km_one_way": 25,
+   "character": "Основний варіант: близько 25 км, набір близько 1500 м, 2 дні (alp.com.ua). За іншим джерелом 23 км і близько 7 год без Стою (24tv)."
+  },
+  {
+   "id": "pylypets_loop",
+   "name": "Кільце з Пилипця: Ряпецька — Великий Верх — Гимба",
+   "length_km_one_way": 17.3,
+   "character": "17,3 км, 8 год, рівень любительський (alp.com.ua); із крісельним підйомником біля 12 км."
+  },
+  {
+   "id": "to_stiy",
+   "name": "З Пилипця на Стій",
+   "length_km_one_way": 16,
+   "duration_up_hours": {
+    "min": 5,
+    "max": 5
+   },
+   "character": "16 км і близько 5 год в один бік через Гимбу, Ряпецьку й Великий Верх (hutshub)."
+  },
+  {
+   "id": "long",
+   "name": "Воловець — Стій — Міжгір'я",
+   "length_km_one_way": 50,
+   "character": "Довгий хребетний маршрут 2–3 дні."
+  }
+ ],
+ "access": {
+  "how_to_get": "До залізничної станції Воловець або до села Пилипець. З Пилипця на Гимбу піднімає крісельний підйомник Borzhava mountain club (karpatium).",
+  "public_transport": "Потяг до станції Воловець; розклад не перевірений."
+ },
+ "infrastructure": {
+  "water_sources": "Не підтверджено джерелами."
+ },
+ "hazards": [
+  {
+   "type": "weather",
+   "severity": "medium",
+   "description": "Відкриті полонини: швидка зміна погоди, вітер, туман."
+  },
+  {
+   "type": "overcrowding",
+   "severity": "low",
+   "description": "У сезон і особливо восени на популярних ділянках буває людно."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Водоспад Шипіт",
+   "type": "waterfall"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Боржава: маршрути й корисна інформація (alp.com.ua)",
+   "url": "https://alp.com.ua/polonyna-borzhava-marshruty-ta-korysna-informatsiia-blog/",
+   "used_for": "кільце 17,3 км, 8 год"
+  },
+  {
+   "title": "Гірські маршрути Карпат: Боржава (alp.com.ua)",
+   "url": "https://alp.com.ua/hirski-marshruty-karpat-naikrashchi-napriamky-dlia-pokhodiv-blog/",
+   "used_for": "траверс близько 25 км, 2 дні, близько 1500 м"
+  },
+  {
+   "title": "Як піднятися на полонину Боржава (24tv)",
+   "url": "https://travel.24tv.ua/borzhava-marshrut-yak-pidnyatisya-poloninu-voseni_n3154924",
+   "used_for": "Воловець — Пилипець 23 км, близько 7 год, підйомник, Стій"
+  },
+  {
+   "title": "Гора Великий Верх (karpatium.com.ua)",
+   "url": "https://karpatium.com.ua/hirski-masyvy/velykyi-verkh-borzhava",
+   "used_for": "підйомник, маршрут 13 км, багатоденний 36 км"
+  },
+  {
+   "title": "Гора Стій (hutshub)",
+   "url": "https://hutshub.com/place/hora-stii",
+   "used_for": "16 км і близько 5 год з Пилипця"
+  },
+  {
+   "title": "Полонина Боржава (karpaty.guide)",
+   "url": "https://karpaty.guide/polonyna-borzhava/",
+   "used_for": "довжина масиву, вершини, класичний маршрут"
+  },
+  {
+   "title": "Гора Стій: похід Боржавою (zakarpatoblarch.org.ua)",
+   "url": "https://zakarpatoblarch.org.ua/hora-stij-pokhid-borzhavoiu-dlia-novachkiv-i-dosvidchenykh-turystiv/",
+   "used_for": "висота 1681 м, стартові точки"
+  }
+ ]
+}

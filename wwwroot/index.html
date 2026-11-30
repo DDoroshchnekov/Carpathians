@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Карпатські маршрути</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#111a15; --panel:#1a261f; --line:#2c3d33; --text:#e6efe8; --muted:#97aa9d;
@@ -50,7 +53,7 @@ h2{font-size:1.1rem;margin-bottom:12px}
 .hero-home{background:linear-gradient(135deg,#23402f 0%,#1a261f 60%,#14201a 100%);border:1px solid var(--line);border-radius:14px;padding:34px 26px;margin-bottom:22px}
 .hero-home h1{font-size:2.1rem;letter-spacing:-.02em;margin-bottom:10px}
 .hero-home p{max-width:640px;color:var(--muted);margin:0 0 22px}
-.cta{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cta{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
 @media(max-width:700px){.cta{grid-template-columns:1fr}.hero-home h1{font-size:1.6rem}}
 .cta a{display:block;text-decoration:none;color:var(--text);background:#0f1913;border:1px solid var(--line);border-radius:12px;padding:18px 20px;transition:border-color .15s,transform .15s}
 .cta a:hover{border-color:var(--moss);transform:translateY(-2px)}
@@ -66,6 +69,21 @@ h2{font-size:1.1rem;margin-bottom:12px}
 .tile small{color:var(--muted);font-size:.85rem;white-space:nowrap}
 .tile.lv-easy b{color:var(--moss)}.tile.lv-moderate b{color:var(--amber)}.tile.lv-hard b{color:var(--rust)}
 .more{display:block;margin:18px auto 0}
+#mapbox{height:calc(100vh - 230px);min-height:420px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.maptools{display:flex;gap:8px 16px;flex-wrap:wrap;margin:0 0 10px;font-size:.9rem}
+.maptools label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.maptools i{display:inline-block;width:12px;height:12px}
+.maplibregl-popup-content{color:#10201a;font:inherit;font-size:.9rem}
+.maplibregl-popup-content a{color:#14563A;font-weight:700}
+.wx{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:12px}
+.wx>div{background:#0f1913;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.9rem}
+.wx b{display:block;font-size:1.05rem}
+.wx-now{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline}
+.wx-now .t{font-size:2rem;font-weight:700}
+a.card.pk-card{display:block}
+.pk{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pk .h{font-size:1.15rem;font-weight:700;color:var(--moss);white-space:nowrap}
+.pk-sub{color:var(--muted);font-size:.9rem;margin-top:6px}
 
 /* detail */
 .back{display:inline-block;margin-bottom:14px}
@@ -120,6 +138,88 @@ svg text{fill:var(--muted);font-size:11px;font-family:var(--font)}
 .tinput{background:#0f1913;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font:inherit;min-width:220px}
 .link{word-break:break-all}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== Тема «Похід»: хвойний ліс, ізолінії, силуети хребтів ===== */
+:root{
+  --bg:#0d1511; --panel:#16221b; --line:#2a3b30; --text:#eaf0e6; --muted:#9bb0a1;
+  --moss:#8fd694; --amber:#f0b95a; --rust:#e5835f; --sky:#8cc0e3; --snow:#f5f7f2;
+  --font:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --display:"Oswald","Arial Narrow",sans-serif;
+  --ridge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 160' preserveAspectRatio='none'%3E%3Cpath d='M0 160V95l70-40 60 28 90-62 80 52 70-30 110 70 90-48 100 58 80-36 120 64 90-50 110 54 130-42V160H0z' fill='%23101a14' fill-opacity='.9'/%3E%3Cpath d='M0 160v-40l90-34 80 30 100-44 90 46 110-38 110 52 100-30 120 44 90-28 110 40 100-26l100 6V160H0z' fill='%230a110d'/%3E%3C/svg%3E");
+  --topo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520' fill='none' stroke='%238fd694' stroke-opacity='.07' stroke-width='1.2'%3E%3Cpath d='M-20 120c80-60 150 20 230-20s120-90 200-50 100 80 150 40'/%3E%3Cpath d='M-20 160c80-60 150 20 230-20s120-90 200-50 100 80 150 40'/%3E%3Cpath d='M-20 200c80-60 150 20 230-20s120-90 200-50 100 80 150 40'/%3E%3Ccircle cx='320' cy='380' r='30'/%3E%3Ccircle cx='320' cy='380' r='55'/%3E%3Ccircle cx='320' cy='380' r='82'/%3E%3Ccircle cx='320' cy='380' r='112'/%3E%3Ccircle cx='90' cy='400' r='22'/%3E%3Ccircle cx='90' cy='400' r='44'/%3E%3Ccircle cx='90' cy='400' r='68'/%3E%3C/svg%3E");
+}
+body{
+  font-family:var(--font);font-size:17px;line-height:1.6;
+  background:var(--topo),radial-gradient(1200px 600px at 80% -10%,#1c3326 0%,transparent 60%),var(--bg);
+  background-attachment:fixed;
+}
+h1,h2,h3,.brand,.metric b,.stats b,.wx-now .t,.pk .h,.cta b,.tile b{font-family:var(--display);font-weight:600;letter-spacing:.015em}
+h2{font-size:1.25rem;text-transform:uppercase;letter-spacing:.06em;color:var(--snow)}
+h2::before{content:"";display:inline-block;width:0;height:0;margin-right:10px;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:11px solid var(--amber);vertical-align:-1px}
+a{color:var(--moss);text-underline-offset:3px}
+
+/* шапка з логотипом-горою */
+.brand{font-size:1.7rem;display:flex;align-items:center;gap:12px;flex-wrap:wrap;text-transform:uppercase}
+.brand::before{content:"";flex:none;width:40px;height:40px;background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='36' cy='12' r='5' fill='%23f0b95a'/%3E%3Cpath d='M2 42 18 14l8 13 5-8 15 23z' fill='%238fd694'/%3E%3Cpath d='m18 14 5 8-4 3-3-4-3 4z' fill='%23f5f7f2'/%3E%3C/svg%3E") center/contain no-repeat}
+.brand small{flex-basis:100%;margin-left:52px;margin-top:-8px;font-family:var(--font);text-transform:none;font-size:.9rem}
+.nav a{margin-left:16px;font-weight:600}
+
+/* головна: герой із силуетами хребтів */
+.hero-home,.hero{position:relative;overflow:hidden;border:1px solid #2f4637;border-radius:18px;
+  background:linear-gradient(180deg,#27442f 0%,#1a3024 55%,#13211a 100%)}
+.hero-home{padding:44px 30px 120px}
+.hero-home::after,.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:110px;background:var(--ridge) bottom/100% 100% no-repeat;pointer-events:none}
+.hero::after{height:60px;opacity:.9}
+.hero{padding-bottom:70px}
+.hero-home::before{content:"";position:absolute;right:48px;top:34px;width:74px;height:74px;border-radius:50%;
+  background:radial-gradient(circle,#ffe3a1 0%,#f0b95a 45%,rgba(240,185,90,0) 72%);opacity:.85}
+.hero-home>*,.hero>*{position:relative;z-index:1}
+.hero-home h1{font-size:2.9rem;text-transform:uppercase;letter-spacing:.03em;line-height:1.05;color:var(--snow)}
+.hero-home p{color:#bfd0c3;font-size:1.05rem}
+.hero h1{font-size:2.1rem;color:var(--snow)}
+.cta{margin-bottom:-6px}
+.cta a{background:rgba(9,16,12,.72);backdrop-filter:blur(3px);border:1px solid #35503f;border-radius:14px;position:relative;overflow:hidden}
+.cta a::after{content:"→";position:absolute;right:16px;top:14px;color:var(--amber);font-size:1.2rem;transition:transform .15s}
+.cta a:hover{border-color:var(--amber);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.cta a:hover::after{transform:translateX(4px)}
+.cta b{font-size:1.2rem;text-transform:uppercase;letter-spacing:.05em;color:var(--snow)}
+
+/* картки та панелі */
+.panel,.card,.tile,.pick{background:linear-gradient(180deg,#19281f,#14201a);border-color:var(--line)}
+.panel{border-radius:14px}
+.card{border-radius:14px;border-left:4px solid var(--line);transition:border-color .15s,transform .15s,box-shadow .15s}
+.card:hover{border-color:var(--amber);transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.card h3{font-size:1.2rem;letter-spacing:.02em}
+.card .nums b{font-family:var(--display);font-size:1.2rem;font-weight:500;color:var(--snow)}
+.bar{height:5px;background:#223229}
+.bar i{background:linear-gradient(90deg,var(--moss),var(--amber))}
+.badge{text-transform:uppercase;letter-spacing:.06em;font-size:.72rem}
+.stats{margin:22px 0 10px;gap:34px}
+.stats b{font-size:2.3rem;font-weight:700;color:var(--amber);line-height:1.1}
+.tile{border-radius:12px}
+.tile:hover,.pick:hover{border-color:var(--amber)}
+.tile b{font-size:1.05rem;letter-spacing:.03em}
+.tag{background:#0b130f;border-radius:99px;padding:3px 12px}
+.metric b{font-size:1.9rem;color:var(--snow)}
+.metric span{text-transform:uppercase;letter-spacing:.07em;font-size:.72rem}
+th{text-transform:uppercase;letter-spacing:.06em;font-size:.75rem}
+
+/* кнопки та поля */
+.btn{background:linear-gradient(180deg,#a3e3a6,#7fcb86);color:#07170c;border-radius:10px;font-family:var(--display);font-weight:600;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 2px 0 #4f9a58}
+.btn:hover:not(:disabled){filter:brightness(1.06)}
+.btn2,button:not(.btn):not(.tile):not(.mapboxgl-ctrl button){font-family:var(--font)}
+.btn2{border-radius:10px;color:var(--text)}
+.btn2:hover{border-color:var(--amber)}
+.filters input,.filters select,.tinput,.opts select{background:#0b130f;border-radius:10px}
+.filters input:focus,.tinput:focus{outline:2px solid var(--amber);outline-offset:1px}
+.back{font-weight:600;text-decoration:none}
+.back:hover{text-decoration:underline}
+.warn{background:#2c2410;border-color:#6b5a1e;border-radius:10px}
+.stars button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#201803}
+#mapbox,#ed-map{border-color:#35503f;box-shadow:0 12px 34px rgba(0,0,0,.4)}
+.wrap{max-width:1100px}
+@media(max-width:700px){.hero-home{padding:30px 18px 100px}.hero-home h1{font-size:2rem}.hero-home::before{width:52px;height:52px;right:18px;top:18px}.brand{font-size:1.35rem}}
 </style>
 </head>
 <body>
@@ -191,7 +291,9 @@ async function showHome(){
   allRoutes.forEach(r => massifs[r.massif] = (massifs[r.massif] || 0) + 1);
   const mList = Object.entries(massifs).sort((a,b) => (a[0].startsWith("Інші") - b[0].startsWith("Інші")) || b[1]-a[1]);
   const lvCount = lv => allRoutes.filter(r => r.overallLevel === lv).length;
-  const feat = FEATURED.map(sl => allRoutes.find(r => r.slug === sl)).filter(Boolean).slice(0,6);
+  const feat = FEATURED.map(sl => allRoutes.find(r => r.slug === sl)).filter(Boolean);
+  allRoutes.forEach(r => { if (feat.length < 6 && !feat.includes(r)) feat.push(r); });   // якщо вибраних мало, добираємо з решти
+  feat.splice(6);
 
   app.innerHTML = `
     <div class="top"><div class="brand">Карпатські маршрути<small>Планування та оцінювання походів Українськими Карпатами</small></div></div>
@@ -200,6 +302,9 @@ async function showHome(){
       <p>Оберіть готовий маршрут із відомою довжиною, набором висоти та оцінкою складності або складіть власний: вкажіть вершини, які хочете пройти, і система побудує маршрут сама.</p>
       <div class="cta">
         <a href="#routes"><b>Готові маршрути</b><span>Каталог маршрутів з описом, небезпеками й оцінками складності та відвідувачів</span></a>
+        <a href="#peaks"><b>Вершини</b><span>Каталог вершин від 400 м: висота, масив, найближче село</span></a>
+        <a href="#map"><b>Карта</b><span>Вершини, джерела, хатини й водоспади на карті з рельєфом</span></a>
+        <a href="#places"><b>Місця</b><span>Джерела, хижі, водоспади, перевали, парковки, таборування</span></a>
         <a href="#planner"><b>Скласти свій маршрут</b><span>Оберіть вершини, а маршрут, час і дні прокладуться автоматично</span></a>
       </div>
     </div>
@@ -218,6 +323,564 @@ async function showHome(){
   app.querySelectorAll("[data-l]").forEach(b => b.addEventListener("click", () => goCatalog({ level:b.dataset.l })));
 }
 
+/* ---------- Погода (Open-Meteo через наш сервер, кеш 30 хв) ---------- */
+const WMO = {0:"Ясно",1:"Переважно ясно",2:"Мінлива хмарність",3:"Хмарно",45:"Туман",48:"Паморозний туман",
+  51:"Слабка мряка",53:"Мряка",55:"Сильна мряка",56:"Паморозна мряка",57:"Паморозна мряка",61:"Слабкий дощ",63:"Дощ",65:"Сильний дощ",
+  66:"Крижаний дощ",67:"Крижаний дощ",71:"Слабкий сніг",73:"Сніг",75:"Сильний сніг",77:"Снігові зерна",
+  80:"Короткочасні зливи",81:"Зливи",82:"Сильні зливи",85:"Снігопад",86:"Сильний снігопад",95:"Гроза",96:"Гроза з градом",99:"Гроза з градом"};
+const fmtT = v => (v > 0 ? "+" : "") + Math.round(v) + "°";
+async function renderWeather(boxId, lat, lon, elev){
+  const box = document.getElementById(boxId);
+  if (!box) return;
+  if (lat == null || lon == null){
+    box.innerHTML = `<span class="muted">Прогноз з'явиться, коли для цього об'єкта буде додано координати.</span>`;
+    return;
+  }
+  box.innerHTML = `<span class="muted">Завантаження прогнозу…</span>`;
+  try {
+    const q = `lat=${lat}&lon=${lon}` + (elev != null ? `&elev=${elev}` : "");
+    const w = await api("/api/weather?" + q);
+    const c = w.current, d = w.daily;
+    const days = d.time.map((t,i) => {
+      const dt = new Date(t + "T12:00:00");
+      return `<div><span class="muted">${dt.toLocaleDateString("uk-UA",{weekday:"short",day:"numeric",month:"short"})}</span>
+        <b>${fmtT(d.temperature_2m_max[i])} / ${fmtT(d.temperature_2m_min[i])}</b>
+        ${esc(WMO[d.weather_code[i]] || "—")}<br><span class="muted">опади ${num(d.precipitation_sum[i])} мм · вітер до ${num(Math.round(d.wind_gusts_10m_max[i]))} м/с</span></div>`;
+    }).join("");
+    box.innerHTML = `<div class="wx-now"><span class="t">${fmtT(c.temperature_2m)}</span>
+      <span>${esc(WMO[c.weather_code] || "—")}, відчувається як ${fmtT(c.apparent_temperature)}</span>
+      <span class="muted">вітер ${num(c.wind_speed_10m)} м/с, пориви ${num(c.wind_gusts_10m)} м/с</span></div>
+      <div class="wx">${days}</div>
+      <p class="muted" style="margin:10px 0 0;font-size:.82rem">Open-Meteo, оновлюється автоматично кожні ~30 хв${elev != null ? `; розрахунок для висоти ${Math.round(elev)} м` : ""}. Прогноз у горах приблизний: перед виходом перевіряйте його в кількох джерелах.</p>`;
+  } catch(e){
+    box.innerHTML = `<span class="muted">Не вдалося отримати прогноз зараз (${esc(e.message)}). Спробуйте пізніше.</span>`;
+  }
+}
+
+/* ---------- Сторінка вершини ---------- */
+/* ---------- Міні-карта на сторінках вершини й місця ---------- */
+const LEVEL_COLOR = { easy:"#2e8b57", moderate:"#e0a526", hard:"#c0392b" };
+const trackColor = ["match",["get","level"],"easy",LEVEL_COLOR.easy,"moderate",LEVEL_COLOR.moderate,"hard",LEVEL_COLOR.hard,"#555"];
+function trackBounds(features){
+  const b = new maplibregl.LngLatBounds();
+  features.forEach(f => f.geometry.coordinates.forEach(seg => seg.forEach(p => b.extend(p))));
+  return b;
+}
+function addTrackLayers(map, data, beforeId){
+  map.addSource("tracks", { type:"geojson", data });
+  map.addLayer({ id:"tracks-casing", type:"line", source:"tracks", layout:{ "line-cap":"round", "line-join":"round", visibility: "visible" },
+    paint:{ "line-color":"#fff", "line-width":["interpolate",["linear"],["zoom"],7,3,13,8] } }, beforeId);
+  map.addLayer({ id:"tracks-line", type:"line", source:"tracks", layout:{ "line-cap":"round", "line-join":"round" },
+    paint:{ "line-color":trackColor, "line-width":["interpolate",["linear"],["zoom"],7,1.6,13,4.5] } }, beforeId);
+}
+async function mountTrackMap(boxId, feature){
+  const box = document.getElementById(boxId);
+  if (!box) return;
+  try { await loadMapLib(); } catch(e){ box.innerHTML = `<p class="muted" style="padding:12px">Карта недоступна (${esc(e.message)}).</p>`; return; }
+  if (!document.getElementById(boxId)) return;
+  box.innerHTML = "";
+  const map = mapInstance = new maplibregl.Map({ container: boxId, style: "https://tiles.openfreemap.org/styles/liberty", bounds: trackBounds([feature]), fitBoundsOptions:{ padding:40 } });
+  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
+  map.on("load", () => {
+    map.resize();
+    map.addSource("dem", { type:"raster-dem", encoding:"terrarium", tileSize:256, maxzoom:14,
+      tiles:["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"] });
+    map.addLayer({ id:"hillshade", type:"hillshade", source:"dem", paint:{ "hillshade-exaggeration":0.35 } });
+    addTrackLayers(map, { type:"FeatureCollection", features:[feature] });
+    map.fitBounds(trackBounds([feature]), { padding:40, animate:false });
+  });
+}
+const TRAIL_COLOR = ["match",["get","colour"],"yellow","#d9a400","green","#2e8b57","blue","#2f5fd0","red","#d03a2f","orange","#e8741c","purple","#8a3fb0","black","#333","#6b7a86"];
+async function mountTrailsMap(boxId, features){
+  const box = document.getElementById(boxId);
+  if (!box) return;
+  try { await loadMapLib(); } catch(e){ box.innerHTML = `<p class="muted" style="padding:12px">Карта недоступна (${esc(e.message)}).</p>`; return; }
+  if (!document.getElementById(boxId)) return;
+  box.innerHTML = "";
+  const map = mapInstance = new maplibregl.Map({ container: boxId, style: "https://tiles.openfreemap.org/styles/liberty", bounds: trackBounds(features), fitBoundsOptions:{ padding:40 } });
+  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
+  map.on("load", () => {
+    map.resize();
+    map.addSource("dem", { type:"raster-dem", encoding:"terrarium", tileSize:256, maxzoom:14,
+      tiles:["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"] });
+    map.addLayer({ id:"hillshade", type:"hillshade", source:"dem", paint:{ "hillshade-exaggeration":0.35 } });
+    map.addSource("t", { type:"geojson", data:{ type:"FeatureCollection", features } });
+    map.addLayer({ id:"t-casing", type:"line", source:"t", layout:{ "line-cap":"round" }, paint:{ "line-color":"#fff", "line-width":6 } });
+    map.addLayer({ id:"t-line", type:"line", source:"t", layout:{ "line-cap":"round" }, paint:{ "line-color":TRAIL_COLOR, "line-width":3.5 } });
+    map.fitBounds(trackBounds(features), { padding:40, animate:false });
+  });
+}
+async function loadRouteTrack(slug){
+  const box = document.getElementById("rtrack");
+  if (!box) return;
+  try {
+    const f = await api("/api/tracks/" + encodeURIComponent(slug));
+    if (!document.getElementById("rtrack")) return;
+    box.innerHTML = `<div class="panel"><h2>Маршрут на карті</h2>
+      <div id="trackmap" style="height:420px;border-radius:10px;overflow:hidden"></div>
+      <p class="muted" style="margin:8px 0 0">Довжина за треком: ${num(f.properties.trackKm)} км. <a href="#map">Усі маршрути на карті →</a></p></div>`;
+    mountTrackMap("trackmap", f);
+    return;
+  } catch(e){ /* власного треку ще немає */ }
+  try {
+    const [links, all] = await Promise.all([api("/api/route-trails"), api("/api/trails")]);
+    const ids = new Set((links[slug]?.ids) || []);
+    const feats = all.features.filter(x => ids.has(x.properties.id));
+    if (!feats.length || !document.getElementById("rtrack")) return;
+    const exact = links[slug].match === "start";
+    box.innerHTML = `<div class="panel"><h2>Марковані стежки до вершини</h2>
+      <div id="trackmap" style="height:420px;border-radius:10px;overflow:hidden"></div>
+      <ul class="plain" style="margin:10px 0 0">${feats.map(x => `<li>${esc(x.properties.name || "Маркована стежка")} <span class="muted">${x.properties.km ? num(x.properties.km) + " км" : ""}</span></li>`).join("")}</ul>
+      <p class="muted" style="margin:8px 0 0">Це марковані стежки з OpenStreetMap, що проходять біля вершини${exact ? " і починаються в потрібному селі" : ""}. Точний трек самого маршруту ще не додано, тож лінія може не збігатися з описаним шляхом. <a href="#map">Усі стежки на карті →</a></p></div>`;
+    mountTrailsMap("trackmap", feats);
+  } catch(e){ /* немає даних про стежки */ }
+}
+
+async function mountMiniMap(boxId, center, peak, places){
+  const box = document.getElementById(boxId);
+  if (!box) return;
+  try { await loadMapLib(); } catch(e){ box.innerHTML = `<p class="muted" style="padding:12px">Карта недоступна (${esc(e.message)}).</p>`; return; }
+  if (!document.getElementById(boxId)) return;     // користувач вже пішов зі сторінки
+  box.innerHTML = "";
+  const map = mapInstance = new maplibregl.Map({ container: boxId, style: "https://tiles.openfreemap.org/styles/liberty",
+    center: [center.lon, center.lat], zoom: 13 });
+  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
+  map.on("load", () => {
+    map.resize();
+    Object.keys(KIND_COLOR).forEach(k => map.addImage("k-" + k, makeIcon(KIND_SHAPE[k], KIND_COLOR[k], 28), { pixelRatio:2 }));
+    map.addImage("k-peak", makeIcon("triangle", PEAK_COLOR, 36), { pixelRatio:2 });
+    map.addSource("dem", { type:"raster-dem", encoding:"terrarium", tileSize:256, maxzoom:14,
+      tiles:["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"] });
+    map.addLayer({ id:"hillshade", type:"hillshade", source:"dem", paint:{ "hillshade-exaggeration":0.35 } });
+    map.addSource("near", { type:"geojson", data:{ type:"FeatureCollection", features:places.map(x => ({ type:"Feature",
+      properties:{ slug:x.slug, kind:x.kind, name:x.name || KIND1[x.kind] || x.kind },
+      geometry:{ type:"Point", coordinates:[x.lon, x.lat] } })) } });
+    map.addLayer({ id:"near-icon", type:"symbol", source:"near", layout:{ "icon-image":["concat","k-",["get","kind"]], "icon-size":.9, "icon-allow-overlap":true } });
+    map.addLayer({ id:"near-label", type:"symbol", source:"near", minzoom:12,
+      layout:{ "text-field":["get","name"], "text-font":["Noto Sans Regular"], "text-size":11, "text-offset":[0,.9], "text-anchor":"top" },
+      paint:{ "text-color":"#233", "text-halo-color":"#fff", "text-halo-width":1.4 } });
+    if (peak){
+      map.addSource("me", { type:"geojson", data:{ type:"Feature", properties:{ label:peak.label }, geometry:{ type:"Point", coordinates:[center.lon, center.lat] } } });
+      map.addLayer({ id:"me-icon", type:"symbol", source:"me", layout:{ "icon-image":"k-peak", "icon-size":1.3, "icon-allow-overlap":true, "icon-anchor":"bottom" } });
+      map.addLayer({ id:"me-label", type:"symbol", source:"me",
+        layout:{ "text-field":["get","label"], "text-font":["Noto Sans Regular"], "text-size":13, "text-offset":[0,.3], "text-anchor":"top" },
+        paint:{ "text-color":"#5a1510", "text-halo-color":"#fff", "text-halo-width":1.8 } });
+    }
+    map.on("click", "near-icon", e => {
+      const f = e.features[0].properties;
+      new maplibregl.Popup().setLngLat(e.features[0].geometry.coordinates)
+        .setHTML(`<b>${esc(f.name)}</b><br>${esc(KIND1[f.kind] || f.kind)}<br><a href="#place/${encodeURIComponent(f.slug)}">Відкрити сторінку →</a>`).addTo(map);
+    });
+    map.on("mouseenter", "near-icon", () => map.getCanvas().style.cursor = "pointer");
+    map.on("mouseleave", "near-icon", () => map.getCanvas().style.cursor = "");
+  });
+}
+
+function nearbyBlock(items){
+  if (items === undefined) return `<span class="err">Сервер ще не віддає місця поруч: замініть Program.cs новою версією й перезапустіть dotnet run.</span>`;
+  const named = items.filter(x => x.confirmed), unnamed = items.filter(x => !x.confirmed);
+  const groups = {};
+  named.forEach(x => (groups[x.kind] = groups[x.kind] || []).push(x));
+  const html = Object.keys(KINDS).filter(k => groups[k]).map(k => `<div style="margin:0 0 10px"><b>${esc(KINDS[k])}</b> <span class="muted">(${groups[k].length})</span>
+    <ul class="plain" style="margin:4px 0 0">${groups[k].slice(0, 8).map(x => `<li><a href="#place/${encodeURIComponent(x.slug)}">${esc(x.name)}</a> <span class="muted">· ${num(x.distanceKm)} км</span></li>`).join("")}
+    ${groups[k].length > 8 ? `<li class="muted">…і ще ${groups[k].length - 8}</li>` : ""}</ul></div>`).join("");
+  const cnt = {};
+  unnamed.forEach(x => cnt[x.kind] = (cnt[x.kind] || 0) + 1);
+  const un = Object.keys(KINDS).filter(k => cnt[k]).map(k => {
+    const near = unnamed.filter(x => x.kind === k)[0];
+    return `<li><b>${esc(KINDS[k])}</b>: ${cnt[k]} <span class="muted">· найближче ${num(near.distanceKm)} км</span> <a href="#place/${encodeURIComponent(near.slug)}">відкрити</a></li>`;
+  }).join("");
+  return (html || `<span class="muted">Місць із назвою поруч немає.</span>`) +
+    (un ? `<div style="margin-top:12px"><b>Без назви</b> <span class="muted">(не підтверджені, позначені на карті)</span><ul class="plain" style="margin:4px 0 0">${un}</ul></div>` : "");
+}
+
+function peakExtra(p){
+  const x = p.extra || {}, rows = [];
+  if (x.name_en) rows.push(`<b>Англійською:</b> ${esc(x.name_en)}`);
+  if (x.alt_names && x.alt_names.length) rows.push(`<b>Інші назви:</b> ${esc(x.alt_names.join(", "))}`);
+  if (x.prominence_m) rows.push(`<b>Відносна висота:</b> ${x.prominence_m} м`);
+  if (x.summit_cross) rows.push(`На вершині є хрест`);
+  const links = [];
+  if (x.wikipedia) links.push(`<a href="${esc(x.wikipedia)}" target="_blank" rel="noopener">Вікіпедія</a>`);
+  if (x.wikidata) links.push(`<a href="https://www.wikidata.org/wiki/${esc(x.wikidata)}" target="_blank" rel="noopener">Wikidata</a>`);
+  if (links.length) rows.push(links.join(" · "));
+  return rows.length ? `<ul class="plain" style="margin-top:12px">${rows.map(r => `<li>${r}</li>`).join("")}</ul>` : "";
+}
+async function showPeak(slug){
+  let p;
+  try { p = await api("/api/peaks/" + encodeURIComponent(slug)); }
+  catch(e){ app.innerHTML = `<a class="back" href="#peaks">← Усі вершини</a><p class="err">Вершину не знайдено (${esc(e.message)}).</p>`; return; }
+  document.title = p.name + " — Карпатські маршрути";
+  app.innerHTML = `
+    <a class="back" href="#peaks">← Усі вершини</a>
+    <div class="hero">
+      <h1>${esc(p.name)}</h1>
+      <div class="tags"><span class="tag">${p.elevationM} м</span><span class="tag">${esc(p.massif)}</span>
+        ${p.nearestSettlement ? `<span class="tag">${esc(p.nearestSettlement)}</span>` : ""}</div>
+    </div>
+    <div class="panel"><h2>Про вершину</h2>
+      <div class="metrics">
+        <div class="metric"><b>${p.elevationM} м</b><span>Висота</span></div>
+        <div class="metric"><b>${esc(p.massif)}</b><span>Масив</span></div>
+        <div class="metric"><b>${esc(p.nearestSettlement || "—")}</b><span>Найближче село</span></div>
+        <div class="metric"><b>${p.routes.length}</b><span>Маршрутів у каталозі</span></div>
+      </div>
+      ${p.note ? `<p style="margin:12px 0 0">${esc(p.note)}</p>` : ""}
+      ${peakExtra(p)}
+      <p class="muted" style="margin:12px 0 0;font-size:.85rem">Дані чернеткові.</p>
+    </div>
+    <div class="panel"><h2>На карті</h2>
+      ${p.lat == null ? `<span class="muted">Положення цієї вершини на карті ще не визначено.</span>` : `<div class="minimap-wrap"><div id="minimap" style="height:340px;border-radius:10px;overflow:hidden"><p class="muted" style="padding:12px">Завантаження карти…</p></div>
+        <p style="margin:8px 0 0"><a href="#map/${p.lat.toFixed(5)}/${p.lon.toFixed(5)}/13">Відкрити на великій карті →</a> <span class="muted">· тут карту можна рухати й масштабувати колесом миші</span></p></div>`}
+    </div>
+    <div class="panel"><h2>Погода</h2><div id="wx"></div></div>
+    <div class="panel"><h2>Поруч (до 4 км)</h2>
+      ${p.lat == null ? `<span class="muted">Місця поруч з'являться, коли для вершини буде визначено положення.</span>` : nearbyBlock(p.nearbyPlaces)}
+    </div>
+    <div class="panel"><h2>Маршрути на цю вершину</h2>
+      ${p.routes.length ? `<div class="cards">${p.routes.map(routeCard).join("")}</div>` : `<span class="muted">У каталозі поки немає маршрутів на цю вершину.</span>`}
+    </div>`;
+  renderWeather("wx", p.lat, p.lon, p.elevationM);
+  if (p.lat != null) mountMiniMap("minimap", { lat:p.lat, lon:p.lon }, { label:"▲ " + p.name + " " + p.elevationM + " м" }, p.nearbyPlaces || []);
+}
+
+/* ---------- Карта (MapLibre GL JS + OpenFreeMap) ---------- */
+let mapInstance = null;
+function loadMapLib(){
+  if (window.maplibregl) return Promise.resolve();
+  return new Promise((ok, fail) => {
+    const css = document.createElement("link");
+    css.rel = "stylesheet"; css.href = "https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css";
+    document.head.appendChild(css);
+    const js = document.createElement("script");
+    js.src = "https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js";
+    js.onload = ok; js.onerror = () => fail(new Error("не вдалося завантажити бібліотеку карти"));
+    document.head.appendChild(js);
+  });
+}
+const KIND_COLOR = { spring:"#3aa0e0", drinking_water:"#1d6fb8", hut:"#c9803a", shelter:"#a67c52", pass:"#8a63c7",
+  waterfall:"#2fc4c4", viewpoint:"#e0689a", lake:"#1f78d1", camp_site:"#6fb552", picnic_site:"#9acd5a", parking:"#7d8794" };
+const SHAPES = {
+  triangle:[[.5,0],[1,1],[0,1]], diamond:[[.5,0],[1,.5],[.5,1],[0,.5]], square:[[0,0],[1,0],[1,1],[0,1]],
+  house:[[.5,0],[1,.42],[1,1],[0,1],[0,.42]], drop:[[.5,0],[.88,.5],[.78,.88],[.5,1],[.22,.88],[.12,.5]],
+  star:[[.5,0],[.62,.38],[1,.38],[.69,.62],[.81,1],[.5,.77],[.19,1],[.31,.62],[0,.38],[.38,.38]]
+};
+const KIND_SHAPE = { spring:"circle", drinking_water:"circle", hut:"house", shelter:"house", pass:"diamond", waterfall:"drop",
+  lake:"circle", viewpoint:"star", camp_site:"square", picnic_site:"square", parking:"square", peak:"triangle" };
+const PEAK_COLOR = "#b3342a";
+// Озера, куди найчастіше ходять туристи: видно з малого масштабу, значок більший
+const POPULAR_LAKES = ["lake-100617627", "lake-135382851", "lake-141183495", "lake-184277040", "lake-184277044", "lake-208944240", "lake-344608638", "lake-3066362", "lake-5951607", "lake-14712117"];
+const PEAK_ROUTE_COLOR = "#e0a526";
+function shapeCss(shape){
+  if (shape === "circle") return "border-radius:50%";
+  return "clip-path:polygon(" + SHAPES[shape].map(([x,y]) => `${x*100}% ${y*100}%`).join(",") + ")";
+}
+function makeIcon(shape, color, px){
+  const c = document.createElement("canvas"); c.width = c.height = px;
+  const g = c.getContext("2d"), pad = 3, w = px - pad * 2;
+  g.beginPath();
+  if (shape === "circle") g.arc(px/2, px/2, w/2, 0, Math.PI*2);
+  else SHAPES[shape].forEach(([x,y],i) => { const X = pad + x*w, Y = pad + y*w; i ? g.lineTo(X,Y) : g.moveTo(X,Y); });
+  g.closePath();
+  g.fillStyle = color; g.fill();
+  g.lineWidth = 2; g.strokeStyle = "#fff"; g.lineJoin = "round"; g.stroke();
+  return g.getImageData(0, 0, px, px);
+}
+const MAP_DEFAULT_ON = ["lake", "hut","shelter","pass","waterfall","viewpoint","drinking_water","parking"];
+
+async function showMap(view){
+  document.title = "Карта — Карпатські маршрути";
+  app.innerHTML = `
+    <div class="top">
+      <div class="brand">Карта<small>Вершини й місця Українських Карпат</small></div>
+      <span class="nav"><a href="#">Головна</a><a href="#peaks">Вершини</a><a href="#places">Місця</a><a href="#routes">Маршрути</a></span>
+    </div>
+    <div class="maptools" id="maptools"></div>
+    <div id="mapbox"><p class="muted" style="padding:16px">Завантаження карти…</p></div>`;
+  let data;
+  try { [data] = await Promise.all([api("/api/map"), loadMapLib()]); }
+  catch(e){ document.getElementById("mapbox").innerHTML = `<p class="err" style="padding:16px">Не вдалося завантажити карту (${esc(e.message)}).</p>`; return; }
+
+  document.getElementById("mapbox").innerHTML = "";
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem("mapState") || "{}") || {}; } catch(e){ saved = {}; }
+  const map = mapInstance = new maplibregl.Map({
+    container: "mapbox",
+    style: "https://tiles.openfreemap.org/styles/liberty",
+    center: view ? [view.lon, view.lat] : (saved.center || [24.5, 48.3]), zoom: view ? view.zoom : (saved.zoom || 8.3),
+    maxBounds: [[21.5, 47.6], [26.8, 49.9]]
+  });
+  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
+
+  const kindsOn = new Set(Array.isArray(saved.kinds) ? saved.kinds : MAP_DEFAULT_ON);
+  if (!saved.lakesSeen) kindsOn.add("lake");   // нова категорія: один раз вмикаємо її тим, у кого вже збережений стан
+  let showAll = !!saved.showAll;
+  let showRoutes = saved.routes !== false;
+  let showTracks = saved.tracks !== false;
+  let showTrails = saved.trails !== false;
+  let showStarts = saved.starts !== false;
+  const saveState = () => { try { const c = map.getCenter(); localStorage.setItem("mapState", JSON.stringify({ center:[c.lng, c.lat], zoom:map.getZoom(), kinds:[...kindsOn], showAll, routes:showRoutes, tracks:showTracks, trails:showTrails, starts:showStarts, lakesSeen:true })); } catch(e){} };
+  const visible = f => kindsOn.has(f.properties.kind) && (showAll || f.properties.ok !== false);
+  const tools = document.getElementById("maptools");
+  tools.innerHTML = `<label><input type="checkbox" id="maptracks"${showTracks ? " checked" : ""}><i style="background:${LEVEL_COLOR.moderate};width:18px;height:4px;border-radius:2px"></i>Маршрути<span id="tracksn" class="muted"></span></label><label><input type="checkbox" id="mapstarts"${showStarts ? " checked" : ""}><i style="background:#27358f;${shapeCss("square")}"></i>Старти маршрутів</label><label><input type="checkbox" id="maptrails"${showTrails ? " checked" : ""}><i style="background:#2f5fd0;width:18px;height:3px;border-radius:2px"></i>Марковані стежки</label><label><input type="checkbox" id="maproutes"${showRoutes ? " checked" : ""}><i style="background:${PEAK_ROUTE_COLOR};${shapeCss("triangle")}"></i>Вершини з маршрутами</label><label><input type="checkbox" id="mapall"${showAll ? " checked" : ""}><i style="background:#999;border-radius:50%"></i>Непідтверджені (без назви)</label>` + Object.keys(KINDS).map(k => `<label><input type="checkbox" data-k="${k}"${kindsOn.has(k) ? " checked" : ""}><i style="background:${KIND_COLOR[k]};${shapeCss(KIND_SHAPE[k])}"></i>${esc(KINDS[k])}</label>`).join("");
+  tools.querySelectorAll("input").forEach(i => i.addEventListener("change", () => {
+    if (i.id === "maptracks"){ showTracks = i.checked; ["tracks-casing","tracks-line"].forEach(l => map.getLayer(l) && map.setLayoutProperty(l, "visibility", showTracks ? "visible" : "none")); saveState(); return; }
+    if (i.id === "mapstarts"){ showStarts = i.checked; ["starts-icon","starts-label"].forEach(l => map.getLayer(l) && map.setLayoutProperty(l, "visibility", showStarts ? "visible" : "none")); saveState(); return; }
+    if (i.id === "maptrails"){ showTrails = i.checked; map.getLayer("trails-line") && map.setLayoutProperty("trails-line", "visibility", showTrails ? "visible" : "none"); saveState(); return; }
+    if (i.id === "maproutes"){ showRoutes = i.checked; map.getLayer("peaks-routes") && map.setLayoutProperty("peaks-routes", "visibility", showRoutes ? "visible" : "none"); saveState(); return; }
+    if (i.id === "mapall") showAll = i.checked;
+    else i.checked ? kindsOn.add(i.dataset.k) : kindsOn.delete(i.dataset.k);
+    const filtered = { type:"FeatureCollection", features:data.places.features.filter(visible) };
+    map.getSource("places").setData(filtered);
+    saveState();
+  }));
+
+  map.on("moveend", saveState);
+  map.on("load", () => {
+    map.resize();
+    Object.keys(KIND_COLOR).forEach(k => map.addImage("k-" + k, makeIcon(KIND_SHAPE[k], KIND_COLOR[k], 28), { pixelRatio:2 }));
+    map.addImage("k-peak", makeIcon("triangle", PEAK_COLOR, 36), { pixelRatio:2 });
+    map.addImage("k-start", makeIcon("square", "#27358f", 30), { pixelRatio:2 });
+    map.addImage("k-peak-route", makeIcon("triangle", PEAK_ROUTE_COLOR, 44), { pixelRatio:2 });
+    map.addSource("dem", { type:"raster-dem", encoding:"terrarium", tileSize:256, maxzoom:14,
+      tiles:["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"] });
+    map.addLayer({ id:"hillshade", type:"hillshade", source:"dem", paint:{ "hillshade-exaggeration":0.35 } });
+
+    addTrackLayers(map, { type:"FeatureCollection", features:[] });
+    ["tracks-casing","tracks-line"].forEach(id => map.setLayoutProperty(id, "visibility", showTracks ? "visible" : "none"));
+    api("/api/tracks").then(fc => {
+      map.getSource("tracks").setData(fc);
+      const n = document.getElementById("tracksn");
+      if (n) n.textContent = fc.features.length ? ` (${fc.features.length})` : " — треків ще немає";
+    }).catch(() => {});
+    map.on("click", "tracks-line", e => {
+      const p = e.features[0].properties;
+      new maplibregl.Popup().setLngLat(e.lngLat).setHTML(`<b>${esc(p.name)}</b><br>${esc(LEVELS[p.level] || "")} · ${num(p.trackKm)} км<br><a href="#${encodeURIComponent(p.slug)}">Відкрити маршрут →</a>`).addTo(map);
+    });
+    map.on("mouseenter", "tracks-line", () => map.getCanvas().style.cursor = "pointer");
+    map.on("mouseleave", "tracks-line", () => map.getCanvas().style.cursor = "");
+
+    map.addSource("trails", { type:"geojson", data:{ type:"FeatureCollection", features:[] } });
+    map.addLayer({ id:"trails-line", type:"line", source:"trails", layout:{ "line-cap":"round", "line-join":"round", visibility: showTrails ? "visible" : "none" },
+      paint:{ "line-color":["match",["get","colour"],"yellow","#d9a400","green","#2e8b57","blue","#2f5fd0","red","#d03a2f","orange","#e8741c","purple","#8a3fb0","black","#333","#6b7a86"],
+        "line-width":["interpolate",["linear"],["zoom"],7,1,13,3], "line-opacity":.85 } }, "tracks-casing");
+    api("/api/trails").then(fc => map.getSource("trails").setData(fc)).catch(() => {});
+    map.on("click", "trails-line", e => {
+      const p = e.features[0].properties;
+      new maplibregl.Popup().setLngLat(e.lngLat).setHTML(`<b>${esc(p.name && p.name !== "null" ? p.name : "Маркована стежка")}</b><br>Маркована стежка (OpenStreetMap)${p.km ? " · " + esc(p.km) + " км" : ""}`).addTo(map);
+    });
+    map.on("mouseenter", "trails-line", () => map.getCanvas().style.cursor = "pointer");
+    map.on("mouseleave", "trails-line", () => map.getCanvas().style.cursor = "");
+
+    map.addSource("places", { type:"geojson",       data:{ type:"FeatureCollection", features:data.places.features.filter(visible) } });
+    map.addLayer({ id:"places-icon", type:"symbol", source:"places", 
+      layout:{ "icon-image":["concat","k-",["get","kind"]], "icon-size":["interpolate",["linear"],["zoom"],8,.5,12,.75,15,1], "icon-padding":2 } });
+    map.addLayer({ id:"places-label", type:"symbol", source:"places", minzoom:12, filter:["has","name"],
+      layout:{ "text-field":["get","name"], "text-font":["Noto Sans Regular"], "text-size":11, "text-offset":[0,.9], "text-anchor":"top" },
+      paint:{ "text-color":"#233", "text-halo-color":"#fff", "text-halo-width":1.4 } });
+
+    const popF = ["all",["==",["get","kind"],"lake"],["in",["get","slug"],["literal",POPULAR_LAKES]]];
+    map.addLayer({ id:"lakes-pop-icon", type:"symbol", source:"places", filter:popF, minzoom:8,
+      layout:{ "icon-image":"k-lake", "icon-size":["interpolate",["linear"],["zoom"],8,.9,13,1.5], "icon-allow-overlap":true } });
+    map.addLayer({ id:"lakes-pop-label", type:"symbol", source:"places", filter:popF, minzoom:9.5,
+      layout:{ "text-field":["get","name"], "text-font":["Noto Sans Regular"], "text-size":13, "text-offset":[0,1.1], "text-anchor":"top" },
+      paint:{ "text-color":"#0d4a8f", "text-halo-color":"#fff", "text-halo-width":1.8 } });
+
+    map.addSource("starts", { type:"geojson", data:{ type:"FeatureCollection", features:[] } });
+    map.addLayer({ id:"starts-icon", type:"symbol", source:"starts", minzoom:8,
+      layout:{ visibility: showStarts ? "visible" : "none", "icon-image":"k-start", "icon-size":["interpolate",["linear"],["zoom"],8,.7,13,1.1], "icon-allow-overlap":true } });
+    map.addLayer({ id:"starts-label", type:"symbol", source:"starts", minzoom:10,
+      layout:{ visibility: showStarts ? "visible" : "none", "text-field":["concat","Старт: ",["get","name"]," (",["to-string",["get","n"]],")"], "text-font":["Noto Sans Regular"], "text-size":11, "text-offset":[0,1], "text-anchor":"top" },
+      paint:{ "text-color":"#27358f", "text-halo-color":"#fff", "text-halo-width":1.6 } });
+    Promise.all([api("/api/route-starts"), api("/api/routes")]).then(([st, routes]) => {
+      const names = Object.fromEntries(routes.map(r => [r.slug, r.name]));
+      const groups = {};
+      Object.entries(st).forEach(([slug, v]) => {
+        if (!names[slug]) return;
+        const key = v.lat + "," + v.lon;
+        (groups[key] = groups[key] || { name:v.name, lat:v.lat, lon:v.lon, list:[] }).list.push({ slug, name:names[slug] });
+      });
+      map.getSource("starts").setData({ type:"FeatureCollection", features:Object.values(groups).map(g => ({ type:"Feature",
+        properties:{ name:g.name, n:g.list.length, list:JSON.stringify(g.list) }, geometry:{ type:"Point", coordinates:[g.lon, g.lat] } })) });
+    }).catch(() => {});
+    map.on("click", "starts-icon", e => {
+      const p = e.features[0].properties, list = JSON.parse(p.list);
+      new maplibregl.Popup().setLngLat(e.features[0].geometry.coordinates).setHTML(`<b>Старт: ${esc(p.name)}</b><br>Маршрутів: ${list.length}<br>`
+        + list.slice(0, 12).map(r => `<a href="#${encodeURIComponent(r.slug)}">${esc(r.name)}</a>`).join("<br>") + (list.length > 12 ? `<br>…ще ${list.length - 12}` : "")).addTo(map);
+    });
+    map.on("mouseenter", "starts-icon", () => map.getCanvas().style.cursor = "pointer");
+    map.on("mouseleave", "starts-icon", () => map.getCanvas().style.cursor = "");
+
+    map.addSource("peaks", { type:"geojson", data:data.peaks });
+    // Розмір значка залежить від висоти вершини, а дрібніші вершини з'являються лише при збільшенні карти
+    const eleSize = (lo, hi) => ["interpolate",["linear"],["get","ele"],400,lo,1200,(lo+hi)/2,2060,hi];
+    const sizeByZoom = k => ["interpolate",["linear"],["zoom"],6,eleSize(.3*k,.9*k),10,eleSize(.45*k,1.3*k),14,eleSize(.75*k,1.9*k)];
+    const iconLayout = { "icon-image":"k-peak", "icon-size":sizeByZoom(1), "icon-allow-overlap":true, "icon-anchor":"bottom" };
+    const labelLayout = { "text-field":["concat","▲ ",["get","name"]," ",["to-string",["get","ele"]]," м"], "text-font":["Noto Sans Regular"],
+      "text-size":["interpolate",["linear"],["get","ele"],400,10.5,2060,14],
+      "text-offset":[0,.3], "text-anchor":"top", "symbol-sort-key":["-",0,["get","ele"]] };
+    const labelPaint = { "text-color":"#5a1510", "text-halo-color":"#fff", "text-halo-width":1.6 };
+    // [від, до, мінімальний масштаб]: що вища вершина, то раніше її видно
+    const TIERS = [[2000,9999,5],[1700,2000,7],[1400,1700,8],[1100,1400,9],[800,1100,10],[600,800,11],[400,600,12]];
+    const peakIconIds = [];
+    TIERS.forEach(([from, to, z], i) => {
+      const filter = ["all",[">=",["get","ele"],from],["<",["get","ele"],to]];
+      map.addLayer({ id:"peaks-icon-"+i, type:"symbol", source:"peaks", filter, minzoom:z, layout:iconLayout });
+      peakIconIds.push("peaks-icon-"+i);
+    });
+    map.addLayer({ id:"peaks-routes", type:"symbol", source:"peaks", filter:[">",["get","routes"],0], minzoom:7,
+      layout:{ visibility: showRoutes ? "visible" : "none", "icon-image":"k-peak-route", "icon-size":sizeByZoom(1.15), "icon-allow-overlap":true, "icon-anchor":"bottom" } });
+    TIERS.forEach(([from, to, z], i) => {
+      const filter = ["all",[">=",["get","ele"],from],["<",["get","ele"],to]];
+      map.addLayer({ id:"peaks-label-"+i, type:"symbol", source:"peaks", filter, minzoom:Math.min(z + 2, 13), layout:labelLayout, paint:labelPaint });
+    });
+
+    const popup = f => {
+      const p = f.properties, isPeak = p.ele !== undefined && p.massif !== undefined;
+      const title = isPeak ? p.name : (p.name && p.name !== "null" ? p.name : (KIND1[p.kind] || p.kind));
+      const sub = isPeak ? esc(p.massif) : esc(KIND1[p.kind] || p.kind);
+      const ele = p.ele && p.ele !== "null" ? ` · ${esc(p.ele)} м` : "";
+      const rt = isPeak && Number(p.routes) > 0 ? `<br>Маршрутів на вершину: <b>${esc(p.routes)}</b>` : "";
+      const href = isPeak ? `#peak/${encodeURIComponent(p.slug)}` : `#place/${encodeURIComponent(p.slug)}`;
+      return `<b>${esc(title)}</b><br>${sub}${ele}${rt}<br><a href="${href}">Відкрити сторінку →</a>`;
+    };
+    [...peakIconIds,"peaks-routes","places-icon","lakes-pop-icon"].forEach(id => {
+      map.on("click", id, e => new maplibregl.Popup().setLngLat(e.features[0].geometry.coordinates).setHTML(popup(e.features[0])).addTo(map));
+      map.on("mouseenter", id, () => map.getCanvas().style.cursor = "pointer");
+      map.on("mouseleave", id, () => map.getCanvas().style.cursor = "");
+    });
+  });
+}
+
+/* ---------- Місця ---------- */
+const KINDS = { spring:"Джерела", drinking_water:"Питна вода", hut:"Хатини й колиби", shelter:"Укриття", pass:"Перевали",
+  lake:"Озера", waterfall:"Водоспади", viewpoint:"Оглядові точки", camp_site:"Таборування", picnic_site:"Місця відпочинку", parking:"Парковки" };
+const KIND1 = { spring:"Джерело", drinking_water:"Питна вода", hut:"Хатина / колиба", shelter:"Укриття", pass:"Перевал",
+  lake:"Озеро", waterfall:"Водоспад", viewpoint:"Оглядова точка", camp_site:"Місце для таборування", picnic_site:"Місце відпочинку", parking:"Парковка" };
+const placeView = { kind:"", q:"", all:false, items:[], total:0 };
+async function showPlaces(){
+  document.title = "Місця — Карпатські маршрути";
+  let kinds;
+  try { kinds = await api("/api/places/kinds?all=" + placeView.all); }
+  catch(e){ app.innerHTML = `<a class="back" href="#">← На головну</a><p class="err">Не вдалося завантажити місця (${esc(e.message)}). Перевірте, що файл data/peaks/places-catalog.json є, і перезапустіть сервер.</p>`; return; }
+  const totalAll = kinds.reduce((a,k) => a + k.count, 0);
+  app.innerHTML = `
+    <div class="top">
+      <div class="brand">Місця<small>Джерела, хижі, водоспади, перевали, парковки й місця відпочинку</small></div>
+      <span class="nav"><a href="#">Головна</a><a href="#peaks">Вершини</a><a href="#routes">Маршрути</a></span>
+    </div>
+    <div class="filters">
+      <input id="plq" type="search" placeholder="Пошук за назвою" aria-label="Пошук" value="${esc(placeView.q)}">
+      <select id="plk" aria-label="Тип"><option value="">Усі типи (${totalAll})</option>
+        ${kinds.map(k => `<option value="${k.kind}"${k.kind === placeView.kind ? " selected" : ""}>${esc(KINDS[k.kind] || k.kind)} (${k.count})</option>`).join("")}</select>
+      <label class="muted" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="plall"${placeView.all ? " checked" : ""}> Показати й непідтверджені (без назви)</label>
+    </div>
+    <p class="muted" id="plcount"></p>
+    <div class="cards" id="plcards"></div>
+    <button class="btn2 more" id="plmore" hidden></button>`;
+  const card = p => `<a class="card pk-card" href="#place/${encodeURIComponent(p.slug)}">
+      <div class="pk"><h3>${esc(p.name || KIND1[p.kind] || p.kind)}</h3>${p.elevationM ? `<span class="h">${p.elevationM} м</span>` : ""}</div>
+      <div class="pk-sub">${esc(KIND1[p.kind] || p.kind)}${p.name ? "" : " · без назви"}</div></a>`;
+  const load = async (append) => {
+    const skip = append ? placeView.items.length : 0;
+    const qs = `skip=${skip}&take=48&kind=${encodeURIComponent(placeView.kind)}&q=${encodeURIComponent(placeView.q)}&all=${placeView.all}`;
+    try {
+      const r = await api("/api/places?" + qs);
+      placeView.items = append ? placeView.items.concat(r.items) : r.items;
+      placeView.total = r.total;
+    } catch(e){ document.getElementById("plcount").textContent = "Помилка завантаження: " + e.message; return; }
+    document.getElementById("plcount").textContent = `Показано ${placeView.items.length} з ${placeView.total}`;
+    document.getElementById("plcards").innerHTML = placeView.items.length ? placeView.items.map(card).join("") : `<p class="muted">Нічого не знайдено.</p>`;
+    const more = document.getElementById("plmore");
+    more.hidden = placeView.items.length >= placeView.total;
+    more.textContent = `Показати ще ${Math.min(48, placeView.total - placeView.items.length)}`;
+  };
+  let t;
+  document.getElementById("plq").addEventListener("input", e => { placeView.q = e.target.value; clearTimeout(t); t = setTimeout(() => load(false), 250); });
+  document.getElementById("plk").addEventListener("input", e => { placeView.kind = e.target.value; load(false); });
+  document.getElementById("plall").addEventListener("change", e => { placeView.all = e.target.checked; placeView.kind = ""; showPlaces(); });
+  document.getElementById("plmore").addEventListener("click", () => load(true));
+  load(false);
+}
+
+async function showPlace(slug){
+  let p;
+  try { p = await api("/api/places/" + encodeURIComponent(slug)); }
+  catch(e){ app.innerHTML = `<a class="back" href="#places">← Усі місця</a><p class="err">Місце не знайдено (${esc(e.message)}).</p>`; return; }
+  const title = p.name || KIND1[p.kind] || p.kind;
+  document.title = title + " — Карпатські маршрути";
+  app.innerHTML = `
+    <a class="back" href="#places">← Усі місця</a>
+    <div class="hero"><h1>${esc(title)}</h1>
+      <div class="tags"><span class="tag">${esc(KIND1[p.kind] || p.kind)}</span>${p.elevationM ? `<span class="tag">${p.elevationM} м</span>` : ""}</div></div>
+    <div class="panel"><h2>Про місце</h2>
+      <div class="metrics">
+        <div class="metric"><b>${esc(KIND1[p.kind] || p.kind)}</b><span>Тип</span></div>
+        <div class="metric"><b>${p.elevationM ? p.elevationM + " м" : "—"}</b><span>Висота</span></div>
+      </div>
+      ${p.note ? `<p style="margin:12px 0 0">${esc(p.note)}</p>` : ""}
+      <p class="muted" style="margin:12px 0 0;font-size:.85rem">Дані чернеткові: перед походом перевіряйте актуальність (джерела пересихають, колиби закриваються).</p>
+    </div>
+    <div class="panel"><h2>На карті</h2><div id="minimap" style="height:340px;border-radius:10px;overflow:hidden"><p class="muted" style="padding:12px">Завантаження карти…</p></div>
+      <p style="margin:8px 0 0"><a href="#map/${p.lat.toFixed(5)}/${p.lon.toFixed(5)}/14">Відкрити на великій карті →</a></p></div>
+    <div class="panel"><h2>Погода</h2><div id="wx"></div></div>
+    <div class="panel"><h2>Найближчі вершини (до 10 км)</h2>
+      ${p.nearbyPeaks.length ? `<ul class="plain">${p.nearbyPeaks.map(x => `<li><a href="#peak/${encodeURIComponent(x.slug)}">${esc(x.name)}</a> ${x.elevationM} м <span class="muted">· ${num(x.distanceKm)} км</span></li>`).join("")}</ul>` : `<span class="muted">Поблизу немає вершин із каталогу.</span>`}
+    </div>`;
+  renderWeather("wx", p.lat, p.lon, p.elevationM);
+  mountMiniMap("minimap", { lat:p.lat, lon:p.lon }, null, [{ slug:p.slug, kind:p.kind, name:p.name, lat:p.lat, lon:p.lon }]);
+}
+
+/* ---------- Вершини ---------- */
+let allPeaks = [];
+const peakView = { q:"", massif:"", min:"0", sort:"h", shown:24 };
+async function showPeaks(){
+  document.title = "Вершини — Карпатські маршрути";
+  if (!allPeaks.length){
+    try { allPeaks = await api("/api/peaks"); }
+    catch(e){ app.innerHTML = `<a class="back" href="#">← На головну</a><p class="err">Не вдалося завантажити вершини (${esc(e.message)}). Перезапустіть сервер, щоб імпортувати data/peaks/peaks-catalog.json.</p>`; return; }
+  }
+  const massifs = [...new Set(allPeaks.map(p => p.massif))].sort((a,b) => a.localeCompare(b,"uk"));
+  app.innerHTML = `
+    <div class="top">
+      <div class="brand">Вершини<small>Каталог вершин Українських Карпат від 400 м</small></div>
+      <span class="nav"><a href="#">Головна</a><a href="#routes">Маршрути</a><a href="#places">Місця</a><a href="#planner">Конструктор</a></span>
+    </div>
+    <div class="filters">
+      <input id="pq" type="search" placeholder="Пошук за назвою або селом" aria-label="Пошук" value="${esc(peakView.q)}">
+      <select id="pm" aria-label="Масив"><option value="">Усі масиви</option>
+        ${massifs.map(m => `<option value="${esc(m)}"${m === peakView.massif ? " selected" : ""}>${esc(m)}</option>`).join("")}</select>
+      <select id="ph" aria-label="Висота">${[["0","Будь-яка висота"],["800","від 800 м"],["1000","від 1000 м"],["1500","від 1500 м"],["1800","від 1800 м"],["2000","від 2000 м (двотисячники)"]].map(([v,t]) => `<option value="${v}"${v === peakView.min ? " selected" : ""}>${t}</option>`).join("")}</select>
+      <select id="ps" aria-label="Сортування">${[["h","Спершу найвищі"],["h_a","Спершу нижчі"],["n","За назвою"]].map(([v,t]) => `<option value="${v}"${v === peakView.sort ? " selected" : ""}>${t}</option>`).join("")}</select>
+    </div>
+    <p class="muted" id="pcount"></p>
+    <div class="cards" id="pcards"></div>
+    <button class="btn2 more" id="pmore" hidden></button>`;
+  const draw = () => {
+    const q = peakView.q.trim().toLowerCase(), min = Number(peakView.min);
+    const list = allPeaks.filter(p => p.elevationM >= min && (!peakView.massif || p.massif === peakView.massif) &&
+      (!q || p.name.toLowerCase().includes(q) || (p.nearestSettlement || "").toLowerCase().includes(q)));
+    const by = { h:(a,b)=>b.elevationM-a.elevationM, h_a:(a,b)=>a.elevationM-b.elevationM, n:(a,b)=>a.name.localeCompare(b.name,"uk") };
+    list.sort(by[peakView.sort]);
+    const shown = list.slice(0, peakView.shown);
+    document.getElementById("pcount").textContent = `Показано ${shown.length} з ${list.length}${list.length !== allPeaks.length ? ` (усього: ${allPeaks.length})` : ""}`;
+    document.getElementById("pcards").innerHTML = shown.length ? shown.map(p => `<a class="card pk-card" href="#peak/${encodeURIComponent(p.slug)}">
+      <div class="pk"><h3>${esc(p.name)}</h3><span class="h">${p.elevationM} м</span></div>
+      <div class="pk-sub">${esc(p.massif)}${p.nearestSettlement ? " · " + esc(p.nearestSettlement) : ""}</div></a>`).join("") : `<p class="muted">Нічого не знайдено. Змініть пошук або фільтри.</p>`;
+    const more = document.getElementById("pmore");
+    more.hidden = list.length <= shown.length;
+    more.textContent = `Показати ще ${Math.min(24, list.length - shown.length)}`;
+  };
+  const bind = (id, key) => document.getElementById(id).addEventListener("input", e => { peakView[key] = e.target.value; peakView.shown = 24; draw(); });
+  bind("pq","q"); bind("pm","massif"); bind("ph","min"); bind("ps","sort");
+  document.getElementById("pmore").addEventListener("click", () => { peakView.shown += 24; draw(); });
+  draw();
+}
+
 /* ---------- Каталог ---------- */
 async function showCatalog(){
   document.title = "Маршрути — Карпатські маршрути";
@@ -227,7 +890,7 @@ async function showCatalog(){
   app.innerHTML = `
     <div class="top">
       <div class="brand">Готові маршрути<small>Оберіть маршрут або відфільтруйте за масивом і складністю</small></div>
-      <span class="nav"><a href="#">Головна</a><a href="#planner">Конструктор маршрутів</a></span>
+      <span class="nav"><a href="#">Головна</a><a href="#map">Карта</a><a href="#peaks">Вершини</a><a href="#places">Місця</a><a href="#planner">Конструктор маршрутів</a></span>
     </div>
     <div class="filters">
       <input id="q" type="search" placeholder="Пошук за назвою" aria-label="Пошук за назвою" value="${esc(view.q)}">
@@ -282,26 +945,70 @@ function radar(scores){
 }
 
 /* ---------- Сторінка маршруту ---------- */
+async function loadRoutePeak(routeSlug, haveWeather, wx, target){
+  const body = document.getElementById("rpeak-body");
+  try {
+    const link = await api("/api/routes/" + encodeURIComponent(routeSlug) + "/peak");
+    const p = await api("/api/peaks/" + encodeURIComponent(link.slug));
+    if (!document.getElementById("rpeak-body")) return;        // користувач вже пішов зі сторінки
+    body.className = "";
+    body.innerHTML = `<p style="margin:0 0 10px"><a href="#peak/${encodeURIComponent(p.slug)}"><b>${esc(p.name)}</b></a> · ${p.elevationM} м · ${esc(p.massif)}
+        ${p.routes.length > 1 ? `<span class="muted"> · маршрутів на неї: ${p.routes.length}</span>` : ""}</p>
+      ${p.lat == null ? `<span class="muted">Положення цієї вершини в OpenStreetMap не знайдено, тому на карті її поки немає.</span>` :
+        `<div id="minimap" style="height:320px;border-radius:10px;overflow:hidden"></div>
+         <p style="margin:8px 0 12px"><a href="#map/${p.lat.toFixed(5)}/${p.lon.toFixed(5)}/13">Відкрити на великій карті →</a></p>
+         <h3 style="margin:0 0 8px;font-size:1rem">Поруч із вершиною (до 4 км)</h3>${nearbyBlock(p.nearbyPlaces)}`}`;
+    if (p.lat == null && !haveWeather){
+      // Координат вершини немає: показуємо прогноз для стартового села на висоті вершини
+      try {
+        const st = (await api("/api/route-starts"))[routeSlug];
+        if (st){
+          document.getElementById("wx").insertAdjacentHTML("beforebegin", `<p class="muted" style="margin:0 0 8px">Прогноз для села ${esc(st.name)} (старт маршруту) із поправкою на висоту ${p.elevationM} м. Це наближення.</p>`);
+          wx(st.lat, st.lon, p.elevationM);
+        }
+      } catch(e){}
+    }
+    if (p.lat != null){
+      if (!haveWeather) wx(p.lat, p.lon, p.elevationM);
+      mountMiniMap("minimap", { lat:p.lat, lon:p.lon }, { label:"▲ " + p.name + " " + p.elevationM + " м" }, p.nearbyPlaces || []);
+    }
+  } catch(e){
+    body.innerHTML = `<span class="muted">Вершину цього маршруту${target ? " («" + esc(target.name) + "»)" : ""} не вдалося однозначно зіставити з каталогом вершин.</span>`;
+    if (!haveWeather) wx(null, null, null);
+  }
+}
+
+const WEIGHTS = { physical:.3, technical:.2, navigation:.1, objective_hazards:.25, remoteness:.15 };
+const BASE_GEAR = ["Трекінгове взуття з протектором","Дощовик або вітровка","Тепла кофта чи флісова куртка","Запас води та їжі","Трекінгові палиці","Аптечка","Телефон, павербанк і офлайн-карта чи GPX"];
+const BASE_RULES = ["Забирайте з собою все сміття","Не залишайте маркованих стежок","Не розводьте вогонь поза дозволеними місцями","Не турбуйте тварин"];
+
 async function showRoute(slug){
   let r;
   try { r = await api("/api/routes/" + encodeURIComponent(slug)); }
   catch(e){ app.innerHTML = `<a class="back" href="#routes">← Усі маршрути</a><p class="err">Маршрут не знайдено (${esc(e.message)}).</p>`; return; }
   document.title = r.name + " — Карпатські маршрути";
 
-  const m = r.metrics || {}, d = r.difficulty || {}, s = d.scores || {}, w = d.weights || {};
+  const m = r.metrics || {}, d = r.difficulty || {}, s = d.scores || {};
   const dur = m.duration_hours ? `${num(m.duration_hours.min)}–${num(m.duration_hours.max)}` : "—";
-  const target = r.target_peak || r.target_feature;
-  const months = (r.seasonality?.recommended_months || []).map(x => MONTHS[x-1]).join(", ");
-  const list = a => a && a.length ? `<ul class="plain">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : `<span class="muted">Немає даних</span>`;
+  const target = r.target_peak;
+  const months = (r.season?.recommended_months || []).map(x => MONTHS[x-1]).join(", ");
   const dr = v => v ? `${num(v.min)}–${num(v.max)} год` : "—";
-
-  const unverified = (r.fees_and_permits?.items || []).some(i => i.needs_verification);
+  const panel = (title, body) => body ? `<div class="panel"><h2>${title}</h2>${body}</div>` : "";
+  const hazards = (r.hazards||[]).map(h=>`<div class="haz"><span class="sev sev-${esc(h.severity)}">${esc(SEV[h.severity]||h.severity||"")}</span><div>${esc(h.description)}</div></div>`).join("");
+  const acc = r.access || {}, inf = r.infrastructure || {};
+  const accBody = [acc.how_to_get, acc.public_transport, typeof acc.parking === "string" ? acc.parking : ""].filter(has).map(t=>`<p style="margin:0 0 8px">${esc(t)}</p>`).join("");
+  const infBody = [
+    ...(inf.accommodation||[]).map(a=>`<p style="margin:0 0 8px"><b>${esc(a.name)}</b>${has(a.elevation_m) ? ", " + a.elevation_m + " м" : ""}${a.capacity ? `, до ${a.capacity} місць` : ""}. ${esc(a.notes||"")}</p>`),
+    ...["food","water_sources","mobile_coverage","toilets"].filter(k=>has(inf[k])).map(k=>`<p style="margin:0 0 8px"><span class="muted">${{food:"Їжа",water_sources:"Вода",mobile_coverage:"Зв'язок",toilets:"Туалети"}[k]}:</span> ${esc(inf[k])}</p>`)
+  ].join("");
+  const poi = (r.points_of_interest||[]).map(p=>`<li>${esc(p.name)}${has(p.elevation_m) ? ` <span class="muted">${p.elevation_m} м</span>` : ""}</li>`).join("");
+  const way = r.waypoints?.length ? `<ol class="plain">${r.waypoints.map(p=>`<li>${esc(p.name)}${has(p.elevation_m) ? ` <span class="muted">${p.elevation_m} м</span>` : ""}</li>`).join("")}</ol>` : "";
 
   app.innerHTML = `
     <a class="back" href="#routes">← Усі маршрути</a>
     <div class="hero">
       <h1>${esc(r.name)}</h1>
-      <div class="muted">${esc(r.short_description)}</div>
+      <div class="muted">${esc(r.summary || "")}</div>
       <div class="tags">
         ${[r.region?.oblast, r.region?.range, TYPES[r.route_type] || r.route_type, has(m.days) ? m.days + (m.days===1?" день":" дні") : null]
           .filter(has).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
@@ -313,63 +1020,58 @@ async function showRoute(slug){
       <div class="metric"><b>+${m.elevation_gain_m ?? "—"} м</b><span>Набір висоти</span></div>
       <div class="metric"><b>${dur} год</b><span>Тривалість</span></div>
       <div class="metric"><b>${m.max_elevation_m ?? "—"} м</b><span>Макс. висота</span></div>
-      <div class="metric"><b>${r.start?.elevation_m ?? "—"} м</b><span>Старт</span></div>
-      ${target ? `<div class="metric"><b>${esc(target.name)}</b><span>${target.elevation_m} м</span></div>` : ""}
+      <div class="metric"><b>${r.start?.elevation_m ?? "—"} м</b><span>Старт: ${esc(r.start?.name || "")}</span></div>
+      ${target ? `<div class="metric"><b>${esc(target.name)}</b><span>${target.elevation_m ?? ""} м</span></div>` : ""}
     </div></div>
 
-    <div class="panel"><h2>Опис</h2><p style="margin:0">${esc(r.description)}</p></div>
+    ${r.description ? `<div class="panel"><h2>Про маршрут</h2><p style="margin:0">${esc(r.description)}</p></div>` : ""}
+
+    <div id="rtrack"></div>
+    <p class="muted" style="margin:-4px 0 12px"><a href="#editor/${encodeURIComponent(slug)}">✎ Накреслити або виправити трек цього маршруту</a></p>
+
+    <div class="grid2">
+      ${panel("Точки маршруту", way + (poi ? `<h3 style="margin:12px 0 6px;font-size:1rem">Цікаве поруч</h3><ul class="plain">${poi}</ul>` : ""))}
+      <div class="panel" id="rpeak"><h2>Вершина маршруту</h2><div id="rpeak-body" class="muted">Шукаю вершину в каталозі…</div></div>
+    </div>
+
+    <div class="panel"><h2>Погода на вершині</h2><div id="wx"></div></div>
 
     <div class="grid2">
       <div class="panel"><h2>Складність ${badge(d.overall_level)} <span class="muted">${num(d.overall_score ?? "—")} з 5</span></h2>
-        ${radar(s)}
-        <table><tr><th>Критерій</th><th>Бал</th><th>Вага</th></tr>
-          ${Object.keys(CRIT).map(k=>`<tr><td>${CRIT[k]}</td><td>${s[k] ?? "—"}</td><td>${has(w[k]) ? Math.round(w[k]*100)+"%" : "—"}</td></tr>`).join("")}</table>
-        ${d.method === "expert_draft" ? `<p class="draft">Оцінки чернеткові (експертна оцінка): їх треба обґрунтувати методикою.</p>` : ""}
+        ${Object.keys(s).length ? radar(s) : ""}
+        ${Object.keys(s).length ? `<table><tr><th>Критерій</th><th>Бал</th><th>Вага</th></tr>
+          ${Object.keys(CRIT).map(k=>`<tr><td>${CRIT[k]}</td><td>${s[k] ?? "—"}</td><td>${Math.round(WEIGHTS[k]*100)}%</td></tr>`).join("")}</table>` : `<p class="muted" style="margin:0">Рівень узято з каталогу vpohid; детальні оцінки ще не складено.</p>`}
+        ${Object.keys(s).length ? `<p class="draft">Оцінки попередні (експертна оцінка).</p>` : ""}
       </div>
       <div>
-        <div class="panel"><h2>Варіанти стежок</h2>
-          ${(r.variants||[]).length ? `<table><tr><th>Стежка</th><th>В один бік</th><th>Підйом</th></tr>
-            ${r.variants.map(v=>`<tr><td><b>${esc(v.name)}</b><br><span class="muted">${esc(v.character)}</span></td>
-              <td>${has(v.length_km_one_way) ? num(v.length_km_one_way)+" км" : "—"}</td><td>${dr(v.duration_up_hours)}</td></tr>`).join("")}</table>` : `<span class="muted">Немає даних</span>`}
-        </div>
-        <div class="panel"><h2>Сезон</h2>
-          <p style="margin:0 0 8px"><b>Рекомендовано:</b> ${esc(months || "—")}</p>
-          <p class="muted" style="margin:0">${esc(r.seasonality?.weather_notes || "")}</p>
-        </div>
+        ${(r.variants||[]).length ? panel("Варіанти стежок", `<table><tr><th>Стежка</th><th>В один бік</th><th>Підйом</th></tr>
+            ${r.variants.map(v=>`<tr><td><b>${esc(v.name)}</b><br><span class="muted">${esc(v.character||"")}</span></td>
+              <td>${has(v.length_km_one_way) ? num(v.length_km_one_way)+" км" : "—"}</td><td>${dr(v.duration_up_hours)}</td></tr>`).join("")}</table>`) : ""}
+        ${panel("Сезон", `<p style="margin:0 0 8px"><b>Рекомендовано:</b> ${esc(months || "—")}</p>${has(r.season?.winter_notes) ? `<p class="muted" style="margin:0">${esc(r.season.winter_notes)}</p>` : ""}`)}
       </div>
     </div>
 
-    <div class="panel"><h2>Безпека</h2>
-      ${(r.safety?.hazards||[]).map(h=>`<div class="haz"><span class="sev sev-${esc(h.severity)}">${esc(SEV[h.severity]||h.severity)}</span><div>${esc(h.description)}</div></div>`).join("") || `<span class="muted">Немає даних</span>`}
-      <p class="muted" style="margin:8px 0 0">Екстрені служби: ${esc((r.safety?.emergency_numbers||[]).join(", ") || "—")}.
-      ${r.safety?.rescue_service_notes ? esc(r.safety.rescue_service_notes) : ""}</p>
-    </div>
+    ${panel("Безпека", hazards + `<p class="muted" style="margin:8px 0 0">Погода в горах швидко змінюється: виходьте рано. Екстрені служби: 112.</p>`)}
+
+    ${(accBody || infBody) ? `<div class="grid2">${panel("Як дістатися", accBody)}${panel("Інфраструктура", infBody)}</div>` : ""}
 
     <div class="grid2">
-      <div class="panel"><h2>Як дістатися і збори</h2>
-        <p style="margin-top:0">${esc(r.access?.how_to_get || "—")}</p>
-        ${(r.fees_and_permits?.items||[]).length ? `<table>${r.fees_and_permits.items.map(i=>`<tr><td>${esc(i.name)}<br><span class="muted">${esc(i.applies_to)}</span></td><td>${has(i.amount) ? esc(i.amount)+" "+esc(i.currency) : "уточнити"}${i.needs_verification ? " *" : ""}</td></tr>`).join("")}</table>` : ""}
-        ${unverified ? `<div class="warn">* Дані потребують перевірки на офіційному сайті парку.</div>` : ""}
-      </div>
-      <div class="panel"><h2>Інфраструктура</h2>
-        ${(r.infrastructure?.accommodation||[]).map(a=>`<p style="margin-top:0"><b>${esc(a.name)}</b>, ${a.elevation_m} м${a.capacity ? `, до ${a.capacity} місць` : ""}. ${esc(a.notes||"")}</p>`).join("")}
-        <p class="muted" style="margin:0">${esc(r.infrastructure?.water_sources || "")}</p>
-      </div>
-    </div>
-
-    <div class="grid2">
-      <div class="panel"><h2>Спорядження</h2>${list(r.gear)}</div>
-      <div class="panel"><h2>Правила в парку</h2>${list(r.ecology_rules)}</div>
+      <div class="panel"><h2>Спорядження</h2><ul class="plain">${BASE_GEAR.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div class="panel"><h2>Правила в горах</h2><ul class="plain">${BASE_RULES.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
     </div>
 
     <div class="panel" id="rating"><h2>Оцінки відвідувачів</h2><div id="summary" class="muted">Завантаження…</div></div>
     <div class="panel"><h2>Ваша оцінка</h2><div id="form"></div></div>
 
-    <div class="panel"><h2>Джерела</h2>
-      <ul class="plain">${(r.sources||[]).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a> <span class="muted">(${esc(x.accessed)})</span></li>`).join("")}</ul>
-      <p class="muted" style="margin-bottom:0">Статус даних: ${esc(r.meta?.data_status || "—")}.</p>
-    </div>`;
+    ${(r.sources||[]).length ? panel("Джерела", `<ul class="plain">${r.sources.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.used_for ? ` <span class="muted">— ${esc(x.used_for)}</span>` : ""}</li>`).join("")}</ul>`) : ""}`;
 
+  const summit = [...(r.waypoints || []), ...(r.points_of_interest || [])]
+    .find(x => (x.type === "summit" || x.type === "peak") && x.coordinates);
+  let wxDone = false;
+  const wx = (lat, lon, el) => { wxDone = true; renderWeather("wx", lat, lon, el); };
+  if (summit) wx(summit.coordinates.lat, summit.coordinates.lon, summit.elevation_m ?? target?.elevation_m);
+  loadRoutePeak(slug, wxDone, wx, target);
+  loadRouteTrack(slug);
   buildRatingForm(slug);
   loadSummary(slug);
 }
@@ -567,13 +1269,274 @@ async function showSavedPlan(id){
 }
 
 /* ---------- Навігація ---------- */
+/* ---------- Редактор треку (працює на локальному сервері) ---------- */
+function haverKm(a, b){
+  const R = 6371, rad = Math.PI/180, dLat = (b[1]-a[1])*rad, dLon = (b[0]-a[0])*rad;
+  const h = Math.sin(dLat/2)**2 + Math.cos(a[1]*rad)*Math.cos(b[1]*rad)*Math.sin(dLon/2)**2;
+  return 2*R*Math.asin(Math.sqrt(h));
+}
+// Мережа всіх стежок і путівців OSM (data/trails/paths-network.json): ламані зі змінами у 1e-5°, перехрестя збережені
+function decodeNetwork(net){
+  const u = net.unit, ways = net.ways.map(f => { const out = []; let x = f[0], y = f[1]; out.push([x*u, y*u]);
+    for (let i = 2; i < f.length; i += 2){ x += f[i]; y += f[i+1]; out.push([x*u, y*u]); } return out; });
+  return ways;
+}
+function buildNetworkGraph(ways){
+  const ids = new Map(), lon = [], lat = [], ea = [], eb = [], ew = [];
+  const node = c => { const k = Math.round(c[0]*1e5)*1e8 + Math.round(c[1]*1e5);
+    let i = ids.get(k); if (i === undefined){ i = lon.length; ids.set(k, i); lon.push(c[0]); lat.push(c[1]); } return i; };
+  const cosL = Math.cos(48.5*Math.PI/180);
+  for (const w of ways){
+    let prev = node(w[0]);
+    for (let j = 1; j < w.length; j++){
+      const cur = node(w[j]); if (cur === prev) continue;
+      const dx = (lon[cur]-lon[prev])*cosL*111.32, dy = (lat[cur]-lat[prev])*110.57;
+      ea.push(prev); eb.push(cur); ew.push(Math.hypot(dx, dy)); prev = cur;
+    }
+  }
+  // Склеюємо розриви: кінці ліній (вузли зі степенем 1) з'єднуємо з найближчим чужим вузлом у межах 40 м
+  {
+    const deg = new Uint8Array(lon.length), G0 = new Map(), C0 = 0.005;
+    for (let i = 0; i < ea.length; i++){ if (deg[ea[i]] < 255) deg[ea[i]]++; if (deg[eb[i]] < 255) deg[eb[i]]++; }
+    for (let i = 0; i < lon.length; i++){ const k = Math.floor(lon[i]/C0) + "_" + Math.floor(lat[i]/C0); (G0.get(k) || G0.set(k, []).get(k)).push(i); }
+    const nb = new Map(); for (let i = 0; i < ea.length; i++){ if (deg[ea[i]] === 1) nb.set(ea[i], eb[i]); if (deg[eb[i]] === 1) nb.set(eb[i], ea[i]); }
+    for (let i = 0; i < lon.length; i++){
+      if (deg[i] !== 1) continue;
+      const cx = Math.floor(lon[i]/C0), cy = Math.floor(lat[i]/C0); let best = -1, bd = 0.04;
+      for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++){ const L = G0.get((cx+dx) + "_" + (cy+dy)); if (!L) continue;
+        for (const j of L){ if (j === i || j === nb.get(i)) continue;
+          const d = Math.hypot((lon[j]-lon[i])*cosL*111.32, (lat[j]-lat[i])*110.57); if (d < bd){ bd = d; best = j; } } }
+      if (best >= 0){ ea.push(i); eb.push(best); ew.push(bd); }
+    }
+  }
+  const n = lon.length, off = new Int32Array(n+1);
+  for (let i = 0; i < ea.length; i++){ off[ea[i]+1]++; off[eb[i]+1]++; }
+  for (let i = 0; i < n; i++) off[i+1] += off[i];
+  const fill = off.slice(0, n), to = new Int32Array(off[n]), wt = new Float32Array(off[n]);
+  for (let i = 0; i < ea.length; i++){
+    to[fill[ea[i]]] = eb[i]; wt[fill[ea[i]]++] = ew[i];
+    to[fill[eb[i]]] = ea[i]; wt[fill[eb[i]]++] = ew[i];
+  }
+  const grid = new Map(), CELL = 0.005;
+  for (let i = 0; i < n; i++){ const k = Math.floor(lon[i]/CELL) + "_" + Math.floor(lat[i]/CELL); (grid.get(k) || grid.set(k, []).get(k)).push(i); }
+  // Компоненти зв'язності: крихітні «острівці» (менше 8 вузлів) не беремо як точку притягування
+  const comp = new Int32Array(n).fill(-1), csize = [];
+  for (let s0 = 0; s0 < n; s0++){
+    if (comp[s0] >= 0) continue;
+    const id = csize.length, st = [s0]; comp[s0] = id; let c = 0;
+    while (st.length){ const u = st.pop(); c++; for (let e = off[u]; e < off[u+1]; e++){ const v = to[e]; if (comp[v] < 0){ comp[v] = id; st.push(v); } } }
+    csize.push(c);
+  }
+  return { n, lon, lat, off, to, wt, grid, CELL, comp, csize };
+}
+function nearestNode(g, c, maxKm, onlyComp){
+  let best = -1, bd = maxKm;
+  const cx = Math.floor(c[0]/g.CELL), cy = Math.floor(c[1]/g.CELL);
+  const rx = Math.ceil(maxKm/0.36), ry = Math.ceil(maxKm/0.55);
+  for (let dx = -rx; dx <= rx; dx++) for (let dy = -ry; dy <= ry; dy++){
+    const L = g.grid.get((cx+dx) + "_" + (cy+dy)); if (!L) continue;
+    for (const i of L){ if (onlyComp === undefined ? g.csize[g.comp[i]] < 8 : g.comp[i] !== onlyComp) continue; const d = haverKm([g.lon[i], g.lat[i]], c); if (d < bd){ bd = d; best = i; } }
+  }
+  return best;
+}
+function shortestPath(g, from, to, maxKm){
+  const dist = new Map([[from, 0]]), prev = new Map(), heap = [[0, from]], done = new Set();
+  const push = it => { heap.push(it); let i = heap.length-1; while (i > 0){ const p = (i-1)>>1; if (heap[p][0] <= heap[i][0]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p; } };
+  const pop = () => { const top = heap[0], last = heap.pop(); if (heap.length){ heap[0] = last; let i = 0; for (;;){ let l = 2*i+1, r = l+1, m = i;
+    if (l < heap.length && heap[l][0] < heap[m][0]) m = l; if (r < heap.length && heap[r][0] < heap[m][0]) m = r; if (m === i) break; [heap[m], heap[i]] = [heap[i], heap[m]]; i = m; } } return top; };
+  while (heap.length){
+    const [d, u] = pop();
+    if (done.has(u)) continue;
+    done.add(u);
+    if (u === to){ const path = [to]; while (path[0] !== from) path.unshift(prev.get(path[0])); return path.map(i => [g.lon[i], g.lat[i]]); }
+    if (d > maxKm) break;
+    for (let e = g.off[u]; e < g.off[u+1]; e++){
+      const v = g.to[e], nd = d + g.wt[e];
+      if (nd < (dist.get(v) ?? Infinity)){ dist.set(v, nd); prev.set(v, u); push([nd, v]); }
+    }
+    // «стрибки» через прогалини мережі (дороги, яких тут немає): до 200 м з триразовою вартістю
+    const cx = Math.floor(g.lon[u]/g.CELL), cy = Math.floor(g.lat[u]/g.CELL);
+    for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++){
+      const L = g.grid.get((cx+dx) + "_" + (cy+dy)); if (!L) continue;
+      for (const v of L){
+        if (v === u || done.has(v)) continue;
+        const ex = (g.lon[v]-g.lon[u])*74.0, ey = (g.lat[v]-g.lat[u])*110.57;
+        if (Math.abs(ex) > 0.2 || Math.abs(ey) > 0.2) continue;
+        const dd = Math.hypot(ex, ey); if (dd > 0.2) continue;
+        const nd = d + dd*3;
+        if (nd < (dist.get(v) ?? Infinity)){ dist.set(v, nd); prev.set(v, u); push([nd, v]); }
+      }
+    }
+  }
+  return null;
+}
+
+async function showEditor(slug){
+  await loadRoutes();
+  document.title = "Редактор треку";
+  const opts = allRoutes.slice().sort((a,b) => a.name.localeCompare(b.name, "uk"))
+    .map(r => `<option value="${esc(r.slug)}"${r.slug === slug ? " selected" : ""}>${esc(r.name)}</option>`).join("");
+  app.innerHTML = `
+    <a class="back" href="${slug ? "#" + encodeURIComponent(slug) : "#routes"}">← Назад</a>
+    <h1 style="margin:8px 0 4px">Редактор треку</h1>
+    <p class="muted" style="margin:0 0 12px">Клацайте по карті: точки з'єднуються лінією (за можливості по маркованих стежках OSM). Збереження працює лише на локальному сервері.</p>
+    <div class="panel">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+        <select id="ed-route" style="min-width:260px"><option value="">— оберіть маршрут —</option>${opts}</select>
+        <label><input type="checkbox" id="ed-snap" checked> Притягувати до стежок OSM</label>
+        <label><input type="checkbox" id="ed-net"> Показати всі стежки</label>
+        <label><input type="checkbox" id="ed-hint" checked> Пунктир-підказка між точками</label>
+        <button id="ed-undo" type="button">Скасувати точку</button>
+        <button id="ed-clear" type="button">Очистити</button>
+        <button id="ed-save" type="button"><b>Зберегти на сервері</b></button>
+        <button id="ed-dl" type="button">Завантажити GeoJSON</button>
+      </div>
+      <p id="ed-info" class="muted" style="margin:10px 0 0">Оберіть маршрут.</p>
+    </div>
+    <div id="ed-map" style="height:620px;border-radius:12px;overflow:hidden;margin-top:12px"></div>`;
+  document.getElementById("ed-route").addEventListener("change", e => { location.hash = e.target.value ? "#editor/" + encodeURIComponent(e.target.value) : "#editor"; });
+  const info = document.getElementById("ed-info");
+  if (!slug){ mountMiniMap("ed-map", { lat:48.4, lon:24.4 }, null, []); return; }
+
+  const [r, starts, trails, allPts] = await Promise.all([
+    api("/api/routes/" + encodeURIComponent(slug)),
+    api("/api/route-starts").catch(() => ({})),
+    api("/api/trails").catch(() => null),
+    api("/api/route-points").catch(e => ({ __error: e.message }))
+  ]);
+  const ptsError = allPts.__error;
+  const rp = (!ptsError && allPts[slug]) || {};
+  let peak = null;
+  try { const l = await api("/api/routes/" + encodeURIComponent(slug) + "/peak"); peak = await api("/api/peaks/" + encodeURIComponent(l.slug)); } catch(e){}
+  let existing = null;
+  try { existing = await api("/api/tracks/" + encodeURIComponent(slug)); } catch(e){}
+  const start = rp.start ? [rp.start.lon, rp.start.lat] : (starts[slug] ? [starts[slug].lon, starts[slug].lat] : null);
+  const peakC = peak && peak.lat != null ? [peak.lon, peak.lat] : null;
+  const expected = r.metrics?.distance_km;
+  let netWays = null, graph = null, netError = "";
+  try { info.textContent = "Завантажую мережу стежок…"; await new Promise(r => setTimeout(r, 20));
+    netWays = decodeNetwork(await api("/api/paths")); graph = buildNetworkGraph(netWays); info.textContent = "Мережу стежок завантажено (" + graph.n.toLocaleString("uk") + " вузлів)."; }
+  catch(e){ netError = e.message; }
+
+  try { await loadMapLib(); } catch(e){ info.textContent = "Карта недоступна: " + e.message; return; }
+  const box = document.getElementById("ed-map");
+  box.innerHTML = "";
+  const c0 = start || peakC || [24.4, 48.4];
+  const map = mapInstance = new maplibregl.Map({ container:"ed-map", style:"https://tiles.openfreemap.org/styles/liberty", center:c0, zoom: start || peakC ? 12 : 8 });
+  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit:"metric" }));
+  const mk = (c, color, text) => { const el = document.createElement("div"); el.style.cssText = `background:${color};color:#fff;font:600 12px sans-serif;padding:3px 7px;border-radius:12px;border:2px solid #fff;white-space:nowrap`; el.textContent = text; new maplibregl.Marker({ element:el }).setLngLat(c).addTo(map); };
+  const sameSF = rp.start && rp.finish && Math.abs(rp.start.lat - rp.finish.lat) < 0.002 && Math.abs(rp.start.lon - rp.finish.lon) < 0.002;
+  if (start) mk(start, "#27358f", (sameSF ? "Старт і фініш: " : "Старт: ") + (rp.start?.name || starts[slug]?.name || ""));
+  if (rp.finish && !sameSF) mk([rp.finish.lon, rp.finish.lat], "#222", "Фініш: " + rp.finish.name);
+  const wps = rp.waypoints || [], placed = wps.filter(w => w.lat != null), unplaced = wps.filter(w => w.lat == null);
+  placed.forEach((w, i) => mk([w.lon, w.lat], "#b3342a", `${i + 1}. ▲ ${w.name}${w.ele ? " " + w.ele + " м" : ""}`));
+  const hintPts = [start, ...placed.map(w => [w.lon, w.lat]), rp.finish && !sameSF ? [rp.finish.lon, rp.finish.lat] : (sameSF ? start : null)].filter(Boolean);
+  if (!placed.length && peakC) mk(peakC, "#b3342a", "▲ " + peak.name);
+  info.dataset.hint = JSON.stringify(hintPts);
+  const missing = unplaced.map(w => w.name);
+  const finNote = !rp.finish && rp.finish_name && !/уточн|не вказ/i.test(rp.finish_name) ? ` Фініш «${esc(rp.finish_name)}»: координат не знайдено.` : "";
+
+  const pts = [], legs = [];
+  const total = () => legs.reduce((s, l) => s + l.coords.reduce((t, c, i) => i ? t + haverKm(l.coords[i-1], c) : t, 0), 0);
+  const refresh = () => {
+    if (!map.getSource("ed-line")) return;
+    map.getSource("ed-line").setData({ type:"Feature", geometry:{ type:"MultiLineString", coordinates:legs.map(l => l.coords) }, properties:{} });
+    map.getSource("ed-pts").setData({ type:"FeatureCollection", features:pts.map((c, i) => ({ type:"Feature", properties:{ n:i+1 }, geometry:{ type:"Point", coordinates:c } })) });
+    const km = total(), snapped = legs.filter(l => l.snapped).length;
+    info.innerHTML = `Точок: <b>${pts.length}</b> · накреслено <b>${num(km.toFixed(1))} км</b>`
+      + (expected ? ` · за даними маршруту <b>${num(expected)} км</b>${km ? ` (різниця ${Math.round((km/expected-1)*100)}%)` : ""}` : "")
+      + (legs.length ? ` · по стежках OSM: ${snapped} з ${legs.length} ділянок` : "")
+      + (existing ? `<br><span class="muted">Сірою лінією показано поточний збережений трек.</span>` : "")
+      + (netError ? `<br><b style="color:#e0541d">Мережу стежок не завантажено (${esc(netError)}).</b> Покладіть data/trails/paths-network.json і оновіть Program.cs — тоді притягування працюватиме по всіх стежках.` : "")
+      + (ptsError ? `<br><b style="color:#e0541d">Файл точок маршрутів не завантажено (${esc(ptsError)}).</b> Перевірте, що на місці data/trails/route-points.json і оновлений Program.cs, потім перезапустіть сервер.` : "")
+      + `<br><span class="muted">На карті: старт, фініш і ${placed.length} з ${wps.length} точок маршруту (за порядком в описі).${missing.length ? " Без координат: " + esc(missing.join(", ")) + "." : ""}${finNote}</span>`;
+  };
+  const addLeg = (a, b) => {
+    let coords = [a, b], snapped = false;
+    if (graph && document.getElementById("ed-snap").checked){
+      const j = nearestNode(graph, b, 2);
+      let i = j >= 0 ? nearestNode(graph, a, 3, graph.comp[j]) : -1;   // старт шукаємо у тій самій частині мережі, що й кінець ділянки
+      if (i < 0) i = nearestNode(graph, a, 2);
+      if (i >= 0 && j >= 0 && i !== j){
+        const direct = haverKm(a, b), p = shortestPath(graph, i, j, direct * 2 + 0.3);
+        if (p){
+          // Захист від обхідних шляхів: якщо дорога по стежках набагато довша за пряму відстань, лишаємо пряму
+          const pathKm = p.reduce((t, c, k) => k ? t + haverKm(p[k-1], c) : t, 0);
+          if (pathKm <= direct * 2 + 0.3){ coords = [a, ...p, b]; snapped = true; }
+        }
+      }
+    }
+    legs.push({ coords, snapped });
+  };
+  map.on("load", () => {
+    if (trails) { map.addSource("tr", { type:"geojson", data:trails });
+      map.addLayer({ id:"tr-line", type:"line", source:"tr", paint:{ "line-color":"#2f5fd0", "line-width":1.6, "line-opacity":.5 } }); }
+    if (netWays){ map.addSource("net", { type:"geojson", data:{ type:"FeatureCollection", features:[] } });
+      map.addLayer({ id:"net-line", type:"line", source:"net", layout:{ visibility:"none" }, paint:{ "line-color":"#8a6d3b", "line-width":1, "line-opacity":.55 } }, "tr-line"); }
+    if (existing){ map.addSource("old", { type:"geojson", data:existing });
+      map.addLayer({ id:"old-line", type:"line", source:"old", paint:{ "line-color":"#888", "line-width":4, "line-opacity":.7 } }); }
+    if (hintPts.length > 1){
+      map.addSource("hint", { type:"geojson", data:{ type:"Feature", geometry:{ type:"LineString", coordinates:hintPts }, properties:{} } });
+      map.addLayer({ id:"hint-line", type:"line", source:"hint", paint:{ "line-color":"#b3342a", "line-width":2, "line-dasharray":[2,2], "line-opacity":.6 } });
+    }
+    map.addSource("ed-line", { type:"geojson", data:{ type:"FeatureCollection", features:[] } });
+    map.addLayer({ id:"ed-casing", type:"line", source:"ed-line", paint:{ "line-color":"#fff", "line-width":7 } });
+    map.addLayer({ id:"ed-line", type:"line", source:"ed-line", paint:{ "line-color":"#e0541d", "line-width":4 } });
+    map.addSource("ed-pts", { type:"geojson", data:{ type:"FeatureCollection", features:[] } });
+    map.addLayer({ id:"ed-pts", type:"circle", source:"ed-pts", paint:{ "circle-radius":5, "circle-color":"#fff", "circle-stroke-color":"#e0541d", "circle-stroke-width":2 } });
+    refresh();
+  });
+  map.on("click", e => {
+    const c = [+e.lngLat.lng.toFixed(5), +e.lngLat.lat.toFixed(5)];
+    if (pts.length) addLeg(pts[pts.length-1], c);
+    pts.push(c); refresh();
+  });
+  document.getElementById("ed-net").onchange = e => {
+    if (!map.getLayer("net-line")) return;
+    if (e.target.checked && !map.__netFilled){ map.__netFilled = true;
+      map.getSource("net").setData({ type:"Feature", properties:{}, geometry:{ type:"MultiLineString", coordinates:netWays } }); }
+    map.setLayoutProperty("net-line", "visibility", e.target.checked ? "visible" : "none"); };
+  document.getElementById("ed-hint").onchange = e => { if (map.getLayer("hint-line")) map.setLayoutProperty("hint-line", "visibility", e.target.checked ? "visible" : "none"); };
+  if (hintPts.length > 1){ const b = new maplibregl.LngLatBounds(); hintPts.forEach(p => b.extend(p)); map.fitBounds(b, { padding:70, animate:false }); }
+  document.getElementById("ed-undo").onclick = () => { pts.pop(); legs.pop(); refresh(); };
+  document.getElementById("ed-clear").onclick = () => { pts.length = 0; legs.length = 0; refresh(); };
+  const feature = () => ({ type:"Feature", properties:{ slug }, geometry:{ type:"MultiLineString", coordinates:[legs.flatMap((l, i) => i ? l.coords.slice(1) : l.coords)] } });
+  document.getElementById("ed-dl").onclick = () => {
+    if (legs.length < 1) return alert("Спочатку накресліть трек (мінімум 2 точки).");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(feature())], { type:"application/geo+json" }));
+    a.download = slug + ".geojson"; a.click();
+  };
+  document.getElementById("ed-save").onclick = async () => {
+    if (legs.length < 1) return alert("Спочатку накресліть трек (мінімум 2 точки).");
+    try {
+      const res = await fetch("/api/tracks/" + encodeURIComponent(slug), { method:"POST", headers:{ "Content-Type":"application/json" }, body:JSON.stringify(feature()) });
+      if (!res.ok) throw new Error(res.status === 403 ? "збереження дозволене лише з локального комп'ютера" : "помилка " + res.status);
+      info.innerHTML = `<b style="color:#2e8b57">Збережено.</b> Трек тепер видно на сторінці маршруту й на карті. Скопіюйте файл data/tracks/${esc(slug)}.geojson у репозиторій.`;
+    } catch(err){ alert("Не вдалося зберегти: " + err.message); }
+  };
+}
+
 function route(){
   const slug = decodeURIComponent(location.hash.slice(1));
   window.scrollTo(0,0);
+  if (mapInstance){ mapInstance.remove(); mapInstance = null; }
   if (slug === "planner") return showPlanner();
   if (slug.startsWith("plan/")) return showSavedPlan(slug.slice(5));
   if (!slug) return showHome();
   if (slug === "routes") return showCatalog();
+  if (slug === "peaks") return showPeaks();
+  if (slug === "places") return showPlaces();
+  if (slug === "editor") return showEditor("");
+  if (slug.startsWith("editor/")) return showEditor(slug.slice(7));
+  if (slug === "map") return showMap();
+  if (slug.startsWith("map/")){
+    const [lat, lon, zoom] = slug.slice(4).split("/").map(Number);
+    return showMap(isFinite(lat) && isFinite(lon) ? { lat, lon, zoom: isFinite(zoom) ? zoom : 13 } : undefined);
+  }
+  if (slug.startsWith("place/")) return showPlace(slug.slice(6));
+  if (slug.startsWith("peak/")) return showPeak(slug.slice(5));
   showRoute(slug);
 }
 window.addEventListener("hashchange", route);

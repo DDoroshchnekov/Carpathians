@@ -1,0 +1,153 @@
+{
+ "id": "carpathians-parashka-skole-001",
+ "slug": "parashka-from-skole",
+ "name": "Парашка зі Сколе",
+ "summary": "Одноденний радіальний підйом із міста Сколе на Парашку (1268 м), найвищу вершину Сколівських Бескидів і Львівської області.",
+ "description": "Парашка (1268 м, за іншими даними 1271 м) найвища гора Сколівських Бескидів, яку за ясної погоди видно зі Львова. Маршрут стартує в місті Сколе (близько 440 м) і веде вгору лісом, де є різкі підйоми, потім виходить на полонини й хребет до вершини. На вершині стоїть високий металевий хрест, а на схилі пам'ятна плита про легенду гори. Маршрут на вершину нескладний технічно, але довгий і з помітним набором висоти. Він проходить територією НПП «Сколівські Бескиди».",
+ "region": {
+  "oblast": "Львівська область",
+  "range": "Сколівські Бескиди, Українські Карпати",
+  "nearest_settlement": "Сколе"
+ },
+ "route_type": "radial",
+ "target_peak": {
+  "name": "Парашка",
+  "elevation_m": 1268
+ },
+ "start": {
+  "name": "Місто Сколе",
+  "elevation_m": 440
+ },
+ "finish": {
+  "name": "Місто Сколе",
+  "elevation_m": 440
+ },
+ "waypoints": [
+  {
+   "name": "Сколе (старт/фініш)",
+   "type": "start",
+   "elevation_m": 440
+  },
+  {
+   "name": "Вершина Парашки",
+   "type": "summit",
+   "elevation_m": 1268,
+   "coordinates": {
+    "lat": 49.06992,
+    "lon": 23.41552
+   }
+  }
+ ],
+ "metrics": {
+  "distance_km": 19,
+  "elevation_gain_m": 900,
+  "elevation_loss_m": 900,
+  "min_elevation_m": 440,
+  "max_elevation_m": 1268,
+  "days": 1,
+  "duration_hours": {
+   "min": 7,
+   "max": 9
+  }
+ },
+ "difficulty": {
+  "overall_level": "moderate",
+  "overall_score": 2.05,
+  "scores": {
+   "physical": 3,
+   "technical": 2,
+   "navigation": 1,
+   "objective_hazards": 2,
+   "remoteness": 1
+  }
+ },
+ "season": {
+  "recommended_months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "surface": [
+  "forest_path",
+  "alpine_meadow",
+  "dirt_road"
+ ],
+ "waymarking": {
+  "marked": true,
+  "notes": "За джерелами маршрут добре втоптаний і маркований (позначений номером 13); колір маркування не уточнено."
+ },
+ "variants": [
+  {
+   "id": "classic",
+   "name": "Класичний підйом зі Сколе і назад",
+   "length_km_one_way": 9.5,
+   "duration_up_hours": {
+    "min": 4,
+    "max": 5
+   },
+   "character": "Близько 19 км загалом; підйом 4–5 год, спуск 3–4 год (vidviday)."
+  },
+  {
+   "id": "skole_maidan",
+   "name": "Еколого-пізнавальний маршрут Сколе — Парашка — Майдан",
+   "length_km_one_way": 28,
+   "character": "Лінійний маршрут 28 км через Зелену (1221 м) і Кобилу (1231 м) з виходом до села Майдан."
+  }
+ ],
+ "access": {
+  "how_to_get": "До міста Сколе потягом Львів — Мукачево або автобусом; далі пішки до початку маршруту біля вокзалу (близько 1 км).",
+  "public_transport": "Потяг Львів — Мукачево, автобуси зі Львова; розклад не перевірений."
+ },
+ "infrastructure": {
+  "water_sources": "Не підтверджено джерелами. Беріть воду з собою."
+ },
+ "hazards": [
+  {
+   "type": "steep_section",
+   "severity": "medium",
+   "description": "Перші приблизно 500 м різкого підйому дрібним хитким камінням і слизькими ділянками; далі ще один дуже крутий відрізок перед полониною."
+  },
+  {
+   "type": "weather",
+   "severity": "low",
+   "description": "Відкрита вершина та хребет; погода може змінюватися."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Пам'ятна плита на схилі",
+   "type": "monument"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Парашка: маршрут зі Сколе (UNIAN)",
+   "url": "https://www.unian.ua/tourism/wheretogo/norovliva-parashka-priborkannya-odniyeji-z-nayvishchih-girskih-vershin-lvivshchini-novini-lvova-13437066.html",
+   "used_for": "набір близько 900 м, різкий старт, маркування №13"
+  },
+  {
+   "title": "Похід на гору Парашка (Vidviday)",
+   "url": "https://vidviday.ua/pokhid-hora-parashka",
+   "used_for": "19 км, перепад 815 м, час підйому й спуску"
+  },
+  {
+   "title": "Маршрут Сколе — Парашка (sport-co)",
+   "url": "https://sport-co.com.ua/marshrut-m-skole-h-parashka-2894.htm",
+   "used_for": "20 км, 8–9 год, 10 км в один бік, плита, хрест"
+  },
+  {
+   "title": "Еколого-пізнавальний маршрут Сколе — Парашка — Майдан",
+   "url": "https://skole.org.ua/skole-majdan.html",
+   "used_for": "28 км, старт на 440 м, Зелена й Кобила"
+  },
+  {
+   "title": "Гора Парашка, Сколе (find-way)",
+   "url": "https://find-way.com.ua/oblast/lvivska/parashka",
+   "used_for": "добирання, безкоштовний вхід, маркування"
+  }
+ ]
+}

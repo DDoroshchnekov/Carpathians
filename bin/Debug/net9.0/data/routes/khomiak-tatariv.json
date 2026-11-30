@@ -1,264 +1,131 @@
 {
-  "id": "carpathians-khomiak-tatariv-001",
-  "slug": "khomiak-tatariv",
-  "name": "Хом'як з Татарова",
-  "short_description": "Одноденний підйом із Татарова на гору Хом'як (1542 м) повз водоспади Гук, Явірник і Нарінецький.",
-  "description": "За vpohid: 12,9 км, набір 847 м, ~5 год (коментарі: 4–9 год), старт і фініш на 644 м біля урочища Женець. Точки: Гребля (1217 м), Хом'як (1542 м), каплиця на полонині (1303 м), водоспади Гук (855 м), Явірник (833 м), Нарінецький (809 м). Підйом і спуск різними стежками. Останні ~500 м — круте лазіння по брилах.",
-  "region": {
-    "country": "Україна",
-    "oblast": "Івано-Франківська область",
-    "range": "Горгани, Українські Карпати",
-    "protected_area": null,
-    "nearest_settlement": "Татарів"
+ "id": "carpathians-khomiak-tatariv-001",
+ "slug": "khomiak-tatariv",
+ "name": "Хом'як з Татарова",
+ "summary": "Одноденний підйом із Татарова на гору Хом'як (1542 м) повз водоспади Гук, Явірник і Нарінецький.",
+ "description": "Підйом і спуск різними стежками. Останні близько 500 м — круте лазіння по брилах.",
+ "region": {
+  "oblast": "Івано-Франківська область",
+  "range": "Горгани, Українські Карпати",
+  "nearest_settlement": "Татарів"
+ },
+ "route_type": "loop",
+ "target_peak": {
+  "name": "Хом'як",
+  "elevation_m": 1542
+ },
+ "start": {
+  "name": "Татарів",
+  "elevation_m": 644
+ },
+ "finish": {
+  "name": "Татарів",
+  "elevation_m": 644
+ },
+ "waypoints": [
+  {
+   "name": "Татарів, урочище Женець (старт/фініш)",
+   "type": "start",
+   "elevation_m": 644
   },
-  "route_type": "loop",
-  "activity": [
-    "hiking"
-  ],
-  "target_peak": {
-    "name": "Хом'як",
-    "elevation_m": 1542
+  {
+   "name": "Хом'як",
+   "type": "summit",
+   "elevation_m": 1542
   },
-  "start": {
-    "name": "Татарів",
-    "elevation_m": 644,
-    "coordinates": null
+  {
+   "name": "Водоспад Гук",
+   "type": "waterfall",
+   "elevation_m": 855
   },
-  "finish": {
-    "name": "Татарів",
-    "elevation_m": 644,
-    "coordinates": null
+  {
+   "name": "Водоспад Явірник",
+   "type": "waterfall",
+   "elevation_m": 833
   },
-  "waypoints": [
-    {
-      "name": "Татарів, урочище Женець (старт/фініш)",
-      "type": "start",
-      "elevation_m": 644,
-      "coordinates": null,
-      "description": ""
-    },
-    {
-      "name": "Хом'як",
-      "type": "summit",
-      "elevation_m": 1542,
-      "coordinates": null,
-      "description": ""
-    },
-    {
-      "name": "Водоспад Гук",
-      "type": "waterfall",
-      "elevation_m": 855,
-      "coordinates": null,
-      "description": ""
-    },
-    {
-      "name": "Водоспад Явірник",
-      "type": "waterfall",
-      "elevation_m": 833,
-      "coordinates": null,
-      "description": ""
-    },
-    {
-      "name": "Нарінецький водоспад",
-      "type": "waterfall",
-      "elevation_m": 809,
-      "coordinates": null,
-      "description": ""
-    }
-  ],
-  "metrics": {
-    "distance_km": 12.9,
-    "elevation_gain_m": 847,
-    "elevation_loss_m": null,
-    "min_elevation_m": 644,
-    "max_elevation_m": 1542,
-    "duration_hours": {
-      "min": 5,
-      "max": 6.5
-    },
-    "days": 1,
-    "avg_gradient_percent": null
-  },
-  "difficulty": {
-    "overall_level": "moderate",
-    "overall_score": 2.52,
-    "ukrainian_category": null,
-    "scores": {
-      "physical": 3,
-      "technical": 2.5,
-      "navigation": 2,
-      "objective_hazards": 2.5,
-      "remoteness": 2
-    },
-    "weights": {
-      "physical": 0.3,
-      "technical": 0.2,
-      "navigation": 0.1,
-      "objective_hazards": 0.25,
-      "remoteness": 0.15
-    },
-    "method": "expert_draft"
-  },
-  "seasonality": {
-    "recommended_months": [
-      6,
-      7,
-      8,
-      9
-    ],
-    "winter_accessible": false,
-    "winter_notes": "Не перевірено джерелами, чернетка.",
-    "weather_notes": "Погода в горах швидко змінюється; виходьте рано."
-  },
-  "surface": [
-    "forest_path",
-    "rocky_scree"
-  ],
-  "waymarking": {
-    "marked": null,
-    "colors": [],
-    "notes": "Не вказано; коментар згадує червоні позначки на серпантині від Женця."
-  },
-  "variants": [],
-  "access": {
-    "how_to_get": "Старт у Татарові, безкоштовне паркування біля КПП (за коментарем).",
-    "public_transport": null,
-    "parking": {
-      "available": null,
-      "fee_note": null
-    }
-  },
-  "fees_and_permits": {
-    "permit_required": null,
-    "items": [
-      {
-        "name": "Можливі збори чи дозволи (заповідна територія, прикордонна зона)",
-        "amount": null,
-        "currency": "UAH",
-        "applies_to": "потребує уточнення",
-        "verified_at": null,
-        "needs_verification": true
-      }
-    ]
-  },
-  "infrastructure": {
-    "accommodation": [],
-    "food": null,
-    "water_sources": "Не підтверджено джерелами, беріть запас води.",
-    "mobile_coverage": null,
-    "toilets": null
-  },
-  "safety": {
-    "hazards": [
-      {
-        "type": "scramble",
-        "severity": "medium",
-        "description": "Останні ~500 м — круте лазіння по брилах, небезпечно для дітей."
-      },
-      {
-        "type": "steep",
-        "severity": "medium",
-        "description": "Спуск полониною ~45° кількома кілометрами."
-      },
-      {
-        "type": "weather",
-        "severity": "medium",
-        "description": "Швидка зміна погоди вище лісу: туман, дощ, холод."
-      }
-    ],
-    "emergency_numbers": [
-      "112"
-    ],
-    "rescue_service_notes": null
-  },
-  "gear": [
-    "Трекінгове взуття з протектором",
-    "Дощовик / вітровка",
-    "Тепла кофта або флісова куртка",
-    "Запас води та їжі",
-    "Трекінгові палиці",
-    "Аптечка",
-    "Заряджений телефон, павербанк і офлайн-карта / GPX"
-  ],
-  "points_of_interest": [
-    {
-      "name": "Хом'як",
-      "type": "summit",
-      "elevation_m": 1542,
-      "coordinates": null,
-      "description": ""
-    },
-    {
-      "name": "Водоспад Гук",
-      "type": "waterfall",
-      "elevation_m": 855,
-      "coordinates": null,
-      "description": ""
-    },
-    {
-      "name": "Водоспад Явірник",
-      "type": "waterfall",
-      "elevation_m": 833,
-      "coordinates": null,
-      "description": ""
-    },
-    {
-      "name": "Нарінецький водоспад",
-      "type": "waterfall",
-      "elevation_m": 809,
-      "coordinates": null,
-      "description": ""
-    },
-    {
-      "name": "Каплиця на полонині",
-      "type": "chapel",
-      "elevation_m": 1303,
-      "coordinates": null,
-      "description": ""
-    }
-  ],
-  "ecology_rules": [
-    "Забирайте з собою все сміття",
-    "Не залишайте маркованих стежок",
-    "Не розводьте вогонь поза дозволеними місцями",
-    "Не турбуйте тварин"
-  ],
-  "geometry": {
-    "gpx_file": null,
-    "geojson": null,
-    "elevation_profile": null
-  },
-  "community": {
-    "rating_avg": null,
-    "rating_count": 0,
-    "criteria_avg": {
-      "scenery": null,
-      "trail_condition": null,
-      "crowdedness": null,
-      "safety_feeling": null
-    }
-  },
-  "sources": [
-    {
-      "title": "г. Хом'як з Татарова (vpohid.com.ua)",
-      "url": "https://vpohid.com.ua/routes/v/route/26/",
-      "accessed": "2026-11-27",
-      "used_for": "довжина, набір, час, висоти точок, вода, небезпеки"
-    }
-  ],
-  "meta": {
-    "created_at": "2026-11-27",
-    "updated_at": null,
-    "data_status": "draft",
-    "todo": [
-      "Список каталогу: 14 км/852 м; сторінка маршруту: 12,9 км/847 м — взято сторінку; коментар каже 16 км",
-      "Фініш і тип (коло) — виведені з опису, сторінка не уточнює",
-      "Рівень «Початківець» у каталозі, але коментарі кажуть, що важко непідготовленим",
-      "Не плутати з наявним khomiak-polianytsia",
-      "Час із джерела (~5 год)",
-      "Оцінки складності (expert_draft) і межі рівнів узгодити зі схемою та методикою в дипломі",
-      "Додати GPX-трек і за ним уточнити довжину, набір, координати",
-      "Перевірити збори, прикордонну зону, воду, зв'язок, ночівлі"
-    ]
+  {
+   "name": "Нарінецький водоспад",
+   "type": "waterfall",
+   "elevation_m": 809
   }
+ ],
+ "metrics": {
+  "distance_km": 12.9,
+  "elevation_gain_m": 847,
+  "min_elevation_m": 644,
+  "max_elevation_m": 1542,
+  "days": 1,
+  "duration_hours": {
+   "min": 5,
+   "max": 6.5
+  }
+ },
+ "difficulty": {
+  "overall_level": "moderate",
+  "overall_score": 2.52,
+  "scores": {
+   "physical": 3,
+   "technical": 2.5,
+   "navigation": 2,
+   "objective_hazards": 2.5,
+   "remoteness": 2
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "forest_path",
+  "rocky_scree"
+ ],
+ "waymarking": {
+  "notes": "Не вказано; коментар згадує червоні позначки на серпантині від Женця."
+ },
+ "hazards": [
+  {
+   "type": "scramble",
+   "severity": "medium",
+   "description": "Останні близько 500 м — круте лазіння по брилах, небезпечно для дітей."
+  },
+  {
+   "type": "steep",
+   "severity": "medium",
+   "description": "Спуск полониною близько 45° кількома кілометрами."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Водоспад Гук",
+   "type": "waterfall",
+   "elevation_m": 855
+  },
+  {
+   "name": "Водоспад Явірник",
+   "type": "waterfall",
+   "elevation_m": 833
+  },
+  {
+   "name": "Нарінецький водоспад",
+   "type": "waterfall",
+   "elevation_m": 809
+  },
+  {
+   "name": "Каплиця на полонині",
+   "type": "chapel",
+   "elevation_m": 1303
+  }
+ ],
+ "sources": [
+  {
+   "title": "г. Хом'як з Татарова (vpohid.com.ua)",
+   "url": "https://vpohid.com.ua/routes/v/route/26/",
+   "used_for": "довжина, набір, час, висоти точок, вода, небезпеки"
+  }
+ ]
 }
