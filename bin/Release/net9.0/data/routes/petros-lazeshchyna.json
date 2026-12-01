@@ -1,0 +1,117 @@
+{
+ "id": "carpathians-petros-lazeshchyna-001",
+ "slug": "petros-lazeshchyna",
+ "name": "Петрос з Лазещини",
+ "summary": "Одноденний підйом із Лазещини на Петрос (2020 м) повз Козьмещик.",
+ "description": "Старт у Лазещині (716 м). Нижня частина по кам'яній дорозі, мітки місцями нечіткі; верх кам'янистий і крутий. Джерела біля Козьмещика, колиби й під вершиною. Намети можна ставити на полонинах під Петросом.",
+ "region": {
+  "oblast": "Закарпатська область",
+  "range": "Чорногірський хребет, Українські Карпати",
+  "nearest_settlement": "Лазещина"
+ },
+ "route_type": "radial",
+ "target_peak": {
+  "name": "Петрос",
+  "elevation_m": 2020
+ },
+ "start": {
+  "name": "Лазещина",
+  "elevation_m": 716
+ },
+ "finish": {
+  "name": "Лазещина",
+  "elevation_m": 716
+ },
+ "waypoints": [
+  {
+   "name": "Лазещина (старт)",
+   "type": "start",
+   "elevation_m": 716
+  },
+  {
+   "name": "Берлан",
+   "type": "peak",
+   "elevation_m": 1196
+  },
+  {
+   "name": "Петросул",
+   "type": "peak",
+   "elevation_m": 1848
+  },
+  {
+   "name": "Петрос",
+   "type": "summit",
+   "elevation_m": 2020
+  }
+ ],
+ "metrics": {
+  "distance_km": 19.8,
+  "elevation_gain_m": 1272,
+  "min_elevation_m": 716,
+  "max_elevation_m": 2020,
+  "days": 1,
+  "duration_hours": {
+   "min": 6,
+   "max": 7.8
+  }
+ },
+ "difficulty": {
+  "overall_level": "hard",
+  "overall_score": 3.17,
+  "scores": {
+   "physical": 4,
+   "technical": 2,
+   "navigation": 3,
+   "objective_hazards": 3,
+   "remoteness": 3.5
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "dirt_road",
+  "forest_path",
+  "rocky_scree"
+ ],
+ "waymarking": {
+  "notes": "Нижня частина — мітки місцями нечіткі."
+ },
+ "hazards": [
+  {
+   "type": "navigation",
+   "severity": "medium",
+   "description": "Слабке маркування в лісі."
+  },
+  {
+   "type": "steep",
+   "severity": "medium",
+   "description": "Верхня частина кам'яниста й крута."
+  },
+  {
+   "type": "border_zone",
+   "severity": "medium",
+   "description": "Район поблизу кордону: перевірити, чи потрібен дозвіл прикордонної служби."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Печера під Петросом",
+   "type": "cave",
+   "elevation_m": 1865
+  }
+ ],
+ "sources": [
+  {
+   "title": "Петрос з с. Лазещина (vpohid.com.ua)",
+   "url": "https://vpohid.com.ua/routes/v/route/22/",
+   "used_for": "довжина, набір, висоти точок, вода, транспорт"
+  }
+ ]
+}

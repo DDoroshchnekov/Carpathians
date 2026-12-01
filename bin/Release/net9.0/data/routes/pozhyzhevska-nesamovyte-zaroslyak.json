@@ -1,0 +1,125 @@
+{
+ "id": "carpathians-pozhyzhevska-nesamovyte-zaroslyak-001",
+ "slug": "pozhyzhevska-nesamovyte-zaroslyak",
+ "name": "Заросляк – Несамовите – Пожижевська (коло)",
+ "summary": "Коло із Заросляка через озеро Несамовите, Туркул і Пожижевську: 13,8 км, близько 6 год.",
+ "description": "Спуск із Пожижевської крутий, із заростями й слизький у вологу погоду. Біля Несамовитого є джерело, що не пересихає; дрова практично недоступні — газовий пальник.",
+ "region": {
+  "oblast": "Івано-Франківська область",
+  "range": "Чорногірський хребет, Українські Карпати",
+  "nearest_settlement": "Ворохта (Заросляк)"
+ },
+ "route_type": "loop",
+ "target_peak": {
+  "name": "Пожижевська",
+  "elevation_m": 1822
+ },
+ "start": {
+  "name": "Заросляк",
+  "elevation_m": 1270
+ },
+ "finish": {
+  "name": "Заросляк",
+  "elevation_m": 1270
+ },
+ "waypoints": [
+  {
+   "name": "Заросляк (старт/фініш)",
+   "type": "start",
+   "elevation_m": 1270
+  },
+  {
+   "name": "Водоспад Данцежик",
+   "type": "waterfall",
+   "elevation_m": 1424
+  },
+  {
+   "name": "Озеро Несамовите",
+   "type": "lake",
+   "elevation_m": 1735
+  },
+  {
+   "name": "Туркул",
+   "type": "peak",
+   "elevation_m": 1933
+  },
+  {
+   "name": "Пожижевська",
+   "type": "summit",
+   "elevation_m": 1822
+  }
+ ],
+ "metrics": {
+  "distance_km": 13.8,
+  "elevation_gain_m": 699,
+  "min_elevation_m": 1266,
+  "max_elevation_m": 1933,
+  "days": 1,
+  "duration_hours": {
+   "min": 6,
+   "max": 7.8
+  }
+ },
+ "difficulty": {
+  "overall_level": "moderate",
+  "overall_score": 2.75,
+  "scores": {
+   "physical": 3,
+   "technical": 2.5,
+   "navigation": 3.5,
+   "objective_hazards": 2.5,
+   "remoteness": 2.5
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "forest_path",
+  "alpine_meadow",
+  "rocky_scree"
+ ],
+ "waymarking": {
+  "notes": "Не вказано; коментар згадує помаранчеві мітки."
+ },
+ "access": {
+  "how_to_get": "Старт на Заросляку; з Ворохти трансфер близько 200–350 грн (коментарі, можуть бути застарілі)."
+ },
+ "hazards": [
+  {
+   "type": "steep",
+   "severity": "medium",
+   "description": "Спуск із Пожижевської крутий, із заростями, слизький у вологу погоду."
+  },
+  {
+   "type": "navigation",
+   "severity": "medium",
+   "description": "Кілька розвилок: легко збитись зі стежки."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Озеро Несамовите",
+   "type": "lake",
+   "elevation_m": 1735
+  },
+  {
+   "name": "Водоспад Данцежик",
+   "type": "waterfall",
+   "elevation_m": 1424
+  }
+ ],
+ "sources": [
+  {
+   "title": "Заросляк – оз. Несамовите – г. Пожижевська – Заросляк (vpohid.com.ua)",
+   "url": "https://vpohid.com.ua/routes/v/route/9/",
+   "used_for": "довжина, набір, висоти точок, вода"
+  }
+ ]
+}

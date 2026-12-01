@@ -1,0 +1,111 @@
+{
+ "id": "carpathians-vesnarka-pip-ivan-brebeneskul-001",
+ "slug": "vesnarka-pip-ivan-brebeneskul",
+ "name": "Весняр – Піп Іван Чорногірський – Бребенескул",
+ "summary": "Лінійний маршрут Чорногорою з полонини Весняр через Дземброню й Піп Іван до озера Бребенескул; частина місць закрита для туристів.",
+ "description": "13,2 км із набором 911 м і спуском 622 м, висоти від 1506 до 2035 м. Маршрут проходить через гори Дземброня (1877 м) і Піп Іван Чорногірський (2028 м) до озера Бребенескул. Каталог: помірна складність, 1 день, близько 5 год ходу, марковано червоним, зеленим і жовтим. Каталог попереджає, що маршрут проходить місцями, закритими для туристів (Піп Іван Чорногірський, Бребенескул, Марічейка), і дозвіл на прикордонну смугу цього не скасовує.",
+ "region": {
+  "oblast": "Івано-Франківська область",
+  "range": "Чорногірський хребет, Українські Карпати",
+  "nearest_settlement": "Весняр"
+ },
+ "route_type": "linear",
+ "target_peak": {
+  "name": "Піп Іван Чорногірський",
+  "elevation_m": 2028
+ },
+ "start": {
+  "name": "Полонина Весняр",
+  "elevation_m": 1506
+ },
+ "finish": {
+  "name": "Озеро Бребенескул"
+ },
+ "waypoints": [
+  {
+   "name": "Полонина Весняр (старт)",
+   "type": "start",
+   "elevation_m": 1506
+  },
+  {
+   "name": "Дземброня",
+   "type": "peak",
+   "elevation_m": 1877
+  },
+  {
+   "name": "Піп Іван Чорногірський",
+   "type": "summit",
+   "elevation_m": 2028
+  },
+  {
+   "name": "Озеро Бребенескул",
+   "type": "finish"
+  }
+ ],
+ "metrics": {
+  "distance_km": 13.2,
+  "elevation_gain_m": 911,
+  "min_elevation_m": 1506,
+  "max_elevation_m": 2035,
+  "days": 1,
+  "duration_hours": {
+   "min": 5,
+   "max": 6.5
+  }
+ },
+ "difficulty": {
+  "overall_level": "hard",
+  "overall_score": 3.02,
+  "scores": {
+   "physical": 3,
+   "technical": 2,
+   "navigation": 2.5,
+   "objective_hazards": 3.5,
+   "remoteness": 4
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "alpine_meadow",
+  "rocky_scree",
+  "forest_path"
+ ],
+ "waymarking": {
+  "marked": true,
+  "colors": [
+   "red",
+   "green",
+   "yellow"
+  ],
+  "notes": "Червоний близько 42%, зелений близько 26%, жовтий близько 6% маршруту."
+ },
+ "access": {
+  "how_to_get": "Старт на полонині Весняр; добирання не перевірене."
+ },
+ "hazards": [
+  {
+   "type": "border_zone",
+   "severity": "high",
+   "description": "Каталог: маршрут проходить місцями, закритими для туристів; дозвіл на прикордонну смугу це не скасовує. Перед виходом звернутись до прикордонного загону."
+  },
+  {
+   "type": "navigation",
+   "severity": "medium",
+   "description": "Різні кольори маркування на різних ділянках."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Озеро Бребенескул",
+   "type": "lake"
+  }
+ ]
+}

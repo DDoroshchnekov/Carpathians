@@ -1,0 +1,125 @@
+{
+ "id": "carpathians-shpytsi-nesamovyte-marysheska-001",
+ "slug": "shpytsi-nesamovyte-marysheska",
+ "name": "Шпиці й Несамовите повз Маришевську (коло)",
+ "summary": "Одноденне коло із Заросляка через Маришевську, Гомул, Шпиці й озеро Несамовите.",
+ "description": "Старт на Заросляку ( близько 1120 м), біля першого з двох мостів. Маркування: неофіційні помаранчеві мітки до Маришевської, потім без позначень до Шпиць.",
+ "region": {
+  "oblast": "Івано-Франківська область",
+  "range": "Чорногірський хребет, Українські Карпати",
+  "nearest_settlement": "Ворохта (Заросляк)"
+ },
+ "route_type": "loop",
+ "target_peak": {
+  "name": "Шпиці",
+  "elevation_m": 1863
+ },
+ "start": {
+  "name": "Заросляк (перший міст)",
+  "elevation_m": 1120
+ },
+ "finish": {
+  "name": "Заросляк (другий міст)",
+  "elevation_m": 1136
+ },
+ "waypoints": [
+  {
+   "name": "Заросляк (старт)",
+   "type": "start",
+   "elevation_m": 1120
+  },
+  {
+   "name": "Велика Маришевська",
+   "type": "peak",
+   "elevation_m": 1567
+  },
+  {
+   "name": "Гомул",
+   "type": "peak",
+   "elevation_m": 1788
+  },
+  {
+   "name": "Шпиці",
+   "type": "summit",
+   "elevation_m": 1863
+  },
+  {
+   "name": "Озеро Несамовите",
+   "type": "lake",
+   "elevation_m": 1735
+  },
+  {
+   "name": "Водоспад Данцежик",
+   "type": "waterfall",
+   "elevation_m": 1424
+  }
+ ],
+ "metrics": {
+  "distance_km": 14.3,
+  "elevation_gain_m": 788,
+  "min_elevation_m": 1120,
+  "max_elevation_m": 1933,
+  "days": 1,
+  "duration_hours": {
+   "min": 7,
+   "max": 9.1
+  }
+ },
+ "difficulty": {
+  "overall_level": "hard",
+  "overall_score": 3.08,
+  "scores": {
+   "physical": 3.5,
+   "technical": 2.5,
+   "navigation": 4,
+   "objective_hazards": 3,
+   "remoteness": 2.5
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "forest_path",
+  "alpine_meadow",
+  "rocky_scree"
+ ],
+ "waymarking": {
+  "notes": "Неофіційні помаранчеві мітки до Маришевської; далі до Шпиць без позначень; ділянка від Несамовитого вниз марковано."
+ },
+ "access": {
+  "how_to_get": "Потяг до Ворохти, далі таксі на Заросляк (200–350 грн, коментарі)."
+ },
+ "hazards": [
+  {
+   "type": "navigation",
+   "severity": "high",
+   "description": "Неозначені ділянки, легко збитись; коментарі розходяться щодо повороту біля хреста УПА."
+  },
+  {
+   "type": "wind",
+   "severity": "medium",
+   "description": "Сильний холодний вітер на хребті."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Озеро Несамовите",
+   "type": "lake",
+   "elevation_m": 1735
+  }
+ ],
+ "sources": [
+  {
+   "title": "Гора Шпиці і озеро Несамовите попри Маришевську (vpohid.com.ua)",
+   "url": "https://vpohid.com.ua/routes/v/route/126/",
+   "used_for": "довжина, набір, висоти точок, маркування, транспорт"
+  }
+ ]
+}

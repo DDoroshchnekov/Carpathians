@@ -111,7 +111,7 @@
 
     Object.keys(groups).forEach(function (cid) {
       var sel = groups[cid];
-      if (sel.length > MAX_PICKS) { result.tooMany.push(sel.map(function (i) { return G.nodes[i]; })); return; }
+      if (sel.length > (opts.fixedOrder ? 12 : MAX_PICKS)) { result.tooMany.push(sel.map(function (i) { return G.nodes[i]; })); return; }
 
       var inComp = Object.keys(G.nodes).filter(function (k) { return G.comp[k] == cid; });
       var starts;
@@ -124,7 +124,7 @@
       var spCache = {};
       function sp(id) { return spCache[id] || (spCache[id] = dijkstra(G, id)); }
 
-      var best = null, perms = permutations(sel);
+      var best = null, perms = opts.fixedOrder ? [sel] : permutations(sel);
       starts.forEach(function (s) {
         perms.forEach(function (order) {
           var total = 0, cur = s, ok = true;
@@ -212,6 +212,8 @@
       });
       var est = steps.filter(function (st) { return st.edge.seg.quality !== "sourced"; }).length;
       if (est) warn("info", est + " з " + steps.length + " ділянок оцінкові (виведено з даних маршрутів, а не взято з окремого джерела): підйом і час можуть бути занижені.");
+      var auto = steps.filter(function (st) { return st.edge.seg.quality === "osm_estimate"; }).length;
+      if (auto) warn("warn", auto + " з " + steps.length + " ділянок додано автоматично за мережею стежок OSM: довжина орієнтовна, набір висоти показано лише як різницю висот кінців (реально більший), технічну складність і орієнтування не оцінювали, тому загальна складність може бути занижена. Звірте з GPX і відгуками.");
       days.forEach(function (d, i) {
         if (d.overlong) warn("warn", "День " + (i + 1) + " довший за " + dayHours + " год (" + d.hours.toFixed(1) + " год з зупинками): розбийте ділянку або збільште тривалість дня.");
         if (i < days.length - 1 && !d.overnight) warn("info", "День " + (i + 1) + " закінчується в «" + G.nodes[d.to].name + "», де ночівля не підтверджена: потрібен намет або інше місце.");
@@ -249,5 +251,7 @@
     };
   }
 
-  return { build: build, plan: plan, serialize: serialize, naismith: naismith, WEIGHTS: WEIGHTS, MAX_PICKS: MAX_PICKS };
+  function reach(G, src) { return dijkstra(G, src).dist; }
+
+  return { build: build, plan: plan, reach: reach, serialize: serialize, naismith: naismith, WEIGHTS: WEIGHTS, MAX_PICKS: MAX_PICKS };
 });

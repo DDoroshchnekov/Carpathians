@@ -1,0 +1,113 @@
+{
+ "id": "carpathians-chornohora-traverse-kvasy-dzembronia-001",
+ "slug": "chornohora-traverse-kvasy-dzembronia",
+ "name": "Перехід Чорногірським хребтом: Кваси – Дземброня (4 дні)",
+ "summary": "Чотириденний складний перехід усім Чорногірським хребтом від Квасів до Дземброні через Петрос, Говерлу й Піп Іван.",
+ "description": "Порядок: Кваси – Петрос – Говерла – Несамовите – Бребенескул – Гутин Томнатик – Піп Іван – Вухатий Камінь – Дземброня. Вершини: Говерла, Бребенескул, Піп Іван, Петрос, Гутин Томнатик, Ребра, Менчул, Туркул та інші. Маршрут проходить Карпатським біосферним заповідником: збір 30 грн з особи за добу на посту між Петросом і Говерлою; користувачі згадують повідомлення прикордонникам.",
+ "region": {
+  "oblast": "Закарпатська область",
+  "range": "Чорногірський хребет, Українські Карпати",
+  "nearest_settlement": "Кваси"
+ },
+ "route_type": "linear",
+ "target_peak": {
+  "name": "Говерла",
+  "elevation_m": 2061
+ },
+ "start": {
+  "name": "Кваси"
+ },
+ "finish": {
+  "name": "Дземброня"
+ },
+ "waypoints": [
+  {
+   "name": "Кваси (старт)",
+   "type": "start"
+  },
+  {
+   "name": "Петрос",
+   "type": "peak",
+   "elevation_m": 2020
+  },
+  {
+   "name": "Говерла",
+   "type": "summit",
+   "elevation_m": 2061
+  },
+  {
+   "name": "Бребенескул",
+   "type": "peak",
+   "elevation_m": 2035
+  },
+  {
+   "name": "Піп Іван Чорногірський",
+   "type": "peak",
+   "elevation_m": 2028
+  },
+  {
+   "name": "Дземброня (фініш)",
+   "type": "finish"
+  }
+ ],
+ "metrics": {
+  "distance_km": 52.9,
+  "max_elevation_m": 2061,
+  "days": 4,
+  "duration_hours": {
+   "min": 16.6,
+   "max": 21.5
+  }
+ },
+ "difficulty": {
+  "overall_level": "hard",
+  "overall_score": 3.9,
+  "scores": {
+   "physical": 5,
+   "technical": 2.5,
+   "navigation": 3.5,
+   "objective_hazards": 3.5,
+   "remoteness": 4.5
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "forest_path",
+  "alpine_meadow",
+  "rocky_scree"
+ ],
+ "hazards": [
+  {
+   "type": "border_zone",
+   "severity": "high",
+   "description": "Піп Іван і Бребенескул — прикордонний район; ділянки можуть бути закриті; користувачі згадують листи прикордонникам, офіційної процедури сторінка не дає."
+  },
+  {
+   "type": "scramble",
+   "severity": "medium",
+   "description": "Крутий скелястий траверс Данцера (коментар)."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Бребенескул",
+   "type": "lake",
+   "elevation_m": 1792
+  }
+ ],
+ "sources": [
+  {
+   "title": "Перехід по Чорногірському хребту (vpohid.com.ua)",
+   "url": "https://vpohid.com.ua/routes/v/route/12/",
+   "used_for": "довжина, дні, складність, порядок точок, збір, прикордонні коментарі"
+  }
+ ]
+}

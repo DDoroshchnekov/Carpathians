@@ -1,0 +1,102 @@
+{
+ "id": "carpathians-kostrych-kryvopillia-pass-001",
+ "slug": "kostrych-kryvopillia-pass",
+ "name": "Кострич з Кривопільського перевалу",
+ "summary": "Кругова або подвійна прогулянка з Кривопільського перевалу на Кострич (1516 м) і Кострицю (1589 м).",
+ "description": "Старт на Кривопільському перевалі ( близько 964 м). У коментарі за липень 2024 згадано тимчасові обмеження на Кострич і Кривопільський перевал, потрібен дозвіл начальника прикордонного загону — не підтверджено на сторінці.",
+ "region": {
+  "oblast": "Івано-Франківська область",
+  "range": "Чорногірський хребет, Українські Карпати",
+  "nearest_settlement": "Кривопілля"
+ },
+ "route_type": "loop",
+ "target_peak": {
+  "name": "Кострича",
+  "elevation_m": 1589
+ },
+ "start": {
+  "name": "Кривопільський перевал",
+  "elevation_m": 964
+ },
+ "finish": {
+  "name": "Кривопільський перевал",
+  "elevation_m": 975
+ },
+ "waypoints": [
+  {
+   "name": "Кривопільський перевал (старт)",
+   "type": "start",
+   "elevation_m": 964
+  },
+  {
+   "name": "Маковиця",
+   "type": "peak",
+   "elevation_m": 1147
+  },
+  {
+   "name": "Кострич",
+   "type": "peak",
+   "elevation_m": 1516
+  },
+  {
+   "name": "Кострича",
+   "type": "summit",
+   "elevation_m": 1589
+  }
+ ],
+ "metrics": {
+  "distance_km": 16.7,
+  "elevation_gain_m": 742,
+  "min_elevation_m": 964,
+  "max_elevation_m": 1589,
+  "days": 1,
+  "duration_hours": {
+   "min": 7,
+   "max": 9.1
+  }
+ },
+ "difficulty": {
+  "overall_level": "moderate",
+  "overall_score": 2.25,
+  "scores": {
+   "physical": 2.5,
+   "technical": 1.5,
+   "navigation": 2,
+   "objective_hazards": 2.5,
+   "remoteness": 2.5
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "forest_path",
+  "alpine_meadow"
+ ],
+ "waymarking": {
+  "notes": "Маркування сторінкою не вказане; коментарі згадують червоне та жовте."
+ },
+ "access": {
+  "how_to_get": "Автобусна зупинка й паркування на Кривопільському перевалі."
+ },
+ "hazards": [
+  {
+   "type": "border_zone",
+   "severity": "medium",
+   "description": "Район поблизу кордону: перевірити, чи потрібен дозвіл прикордонної служби."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Кострич з Кривопільського перевалу (vpohid.com.ua)",
+   "url": "https://vpohid.com.ua/routes/v/route/24/",
+   "used_for": "довжина, час, набір, висоти, коментар про обмеження"
+  }
+ ]
+}

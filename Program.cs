@@ -8,10 +8,13 @@ using System.Text.Json.Nodes;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Caching.Memory;
 
-var builder = WebApplication.CreateBuilder(args);
+// ContentRoot = папка зі збіркою (де лежить wwwroot), а не поточна папка процесу: так службі з будь-яким WorkingDirectory знайти сайт
+var builder = WebApplication.CreateBuilder(new WebApplicationOptions { Args = args, ContentRootPath = AppContext.BaseDirectory });
 
-// Папка data поруч із Program.cs: тут лежать JSON маршрутів, граф вершин і файл бази app.db
-var dataDir = Path.Combine(builder.Environment.ContentRootPath, "data");
+// Папка з даними: на сервері її задає змінна APP_DATA (маршрути, граф, треки, SQLite app.db),
+// локально, якщо змінної немає, береться папка data поруч із програмою
+var dataDir = Environment.GetEnvironmentVariable("APP_DATA");
+if (string.IsNullOrWhiteSpace(dataDir)) dataDir = Path.Combine(builder.Environment.ContentRootPath, "data");
 var routesDir = Path.Combine(dataDir, "routes");
 var graphDir = Path.Combine(dataDir, "graph");
 Directory.CreateDirectory(dataDir);
@@ -70,6 +73,14 @@ using (var scope = app.Services.CreateScope())
 
 app.UseDefaultFiles();   // index.html як головна сторінка
 app.UseStaticFiles();    // файли з папки wwwroot
+
+// /admin/ відкриває той самий сайт (редактор треків: /admin/#editor/<slug>); пароль на цей шлях і на POST /api/tracks ставить сервер
+app.MapGet("/admin", () => Results.Redirect("/admin/"));
+app.MapGet("/admin/{**rest}", () =>
+{
+    var index = Path.Combine(app.Environment.WebRootPath ?? "", "index.html");
+    return File.Exists(index) ? Results.File(File.ReadAllBytes(index), "text/html; charset=utf-8") : Results.NotFound();
+});
 
 // Додаткові поля для каталогу (масив, дні, тип, цільова вершина) беремо з повного JSON один раз після імпорту
 var extras = new Dictionary<string, RouteExtra>();
@@ -388,7 +399,8 @@ app.MapGet("/api/tracks", async (AppDbContext db) =>
     return Results.Ok(new { type = "FeatureCollection", features });
 });
 
-// Збереження треку з редактора на сайті: лише з локального комп'ютера, пишемо у data/tracks/<slug>.geojson
+// Збереження треку з редактора: пишемо у data/tracks/<slug>.geojson. Запит приходить через проксі сервера (для застосунку це loopback),
+// а захищає цей шлях пароль адмінки на проксі. Без проксі (локально) працює лише з localhost.
 app.MapPost("/api/tracks/{slug}", async (string slug, HttpContext ctx, AppDbContext db) =>
 {
     if (ctx.Connection.RemoteIpAddress is null || !IPAddress.IsLoopback(ctx.Connection.RemoteIpAddress))

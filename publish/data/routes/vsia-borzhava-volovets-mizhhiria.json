@@ -1,0 +1,124 @@
+{
+ "id": "carpathians-vsia-borzhava-volovets-mizhhiria-001",
+ "slug": "vsia-borzhava-volovets-mizhhiria",
+ "name": "Вся Боржава: Воловець – Міжгір'я (3 дні)",
+ "summary": "Триденний перехід усім хребтом Боржави через Великий Верх, Стій і Менчул.",
+ "description": "Лінійний маршрут 53,2 км із набором 1922 м від Воловця (491 м) до Міжгір'я (436 м) через Плай, Великий Верх (1598 м), Стій (1681 м), руїни РЛС, Гимбу, Жид-Магуру (1517 м) і Менчул (1247 м). Рівень за каталогом «Любитель». За відповіддю сайту дозвіл прикордонників не потрібен, бо маршрут далеко від кордону. Коментарі згадують табори ромів і людні місця біля Шипоту.",
+ "region": {
+  "oblast": "Закарпатська область",
+  "range": "Полонинський хребет (Боржава), Українські Карпати",
+  "nearest_settlement": "Воловець"
+ },
+ "route_type": "linear",
+ "target_peak": {
+  "name": "Стій",
+  "elevation_m": 1681
+ },
+ "start": {
+  "name": "Воловець",
+  "elevation_m": 491
+ },
+ "finish": {
+  "name": "Міжгір'я",
+  "elevation_m": 436
+ },
+ "waypoints": [
+  {
+   "name": "Воловець (старт)",
+   "type": "start",
+   "elevation_m": 491
+  },
+  {
+   "name": "Плай",
+   "type": "peak",
+   "elevation_m": 1323
+  },
+  {
+   "name": "Великий Верх",
+   "type": "peak",
+   "elevation_m": 1598
+  },
+  {
+   "name": "Стій",
+   "type": "summit",
+   "elevation_m": 1681
+  },
+  {
+   "name": "Руїни РЛС",
+   "type": "ruin",
+   "elevation_m": 1657
+  },
+  {
+   "name": "Жид-Магура",
+   "type": "peak",
+   "elevation_m": 1517
+  },
+  {
+   "name": "Менчул",
+   "type": "peak",
+   "elevation_m": 1247
+  },
+  {
+   "name": "Міжгір'я (фініш)",
+   "type": "finish",
+   "elevation_m": 436
+  }
+ ],
+ "metrics": {
+  "distance_km": 53.2,
+  "elevation_gain_m": 1922,
+  "min_elevation_m": 436,
+  "max_elevation_m": 1681,
+  "days": 3,
+  "duration_hours": {
+   "min": 16.5,
+   "max": 21.5
+  }
+ },
+ "difficulty": {
+  "overall_level": "hard",
+  "overall_score": 3.27,
+  "scores": {
+   "physical": 4.5,
+   "technical": 2,
+   "navigation": 3,
+   "objective_hazards": 2.5,
+   "remoteness": 4
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "forest_path",
+  "alpine_meadow",
+  "dirt_road"
+ ],
+ "hazards": [
+  {
+   "type": "people",
+   "severity": "low",
+   "description": "Коментарі згадують табори ромів і людні кемпінги."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Озеро на полонині Боржава",
+   "type": "lake",
+   "elevation_m": 1411
+  }
+ ],
+ "sources": [
+  {
+   "title": "Вся Боржава (vpohid.com.ua)",
+   "url": "https://vpohid.com.ua/routes/v/route/50/",
+   "used_for": "довжина, набір, точки й висоти, відповідь про прикордонну зону"
+  }
+ ]
+}

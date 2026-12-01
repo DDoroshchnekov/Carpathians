@@ -1,0 +1,83 @@
+{
+ "id": "carpathians-pip-ivan-shybene-001",
+ "slug": "pip-ivan-shybene",
+ "name": "Піп Іван Чорногірський з Шибеного",
+ "summary": "Одноденний (довгий) підйом із Шибеного на Піп Іван Чорногірський (2028 м).",
+ "description": "За каталогом vpohid: 10,9 км, набір 1181 м, до 10 годин, рівень «Любитель». Старт у Шибеному. Піп Іван Чорногірський — прикордонний район, місця на вершині можуть бути закриті для туристів.",
+ "region": {
+  "oblast": "Івано-Франківська область",
+  "range": "Чорногірський хребет, Українські Карпати",
+  "nearest_settlement": "Шибене"
+ },
+ "route_type": "radial",
+ "target_peak": {
+  "name": "Піп Іван Чорногірський",
+  "elevation_m": 2028
+ },
+ "start": {
+  "name": "Шибене"
+ },
+ "finish": {
+  "name": "Шибене"
+ },
+ "waypoints": [
+  {
+   "name": "Шибене (старт)",
+   "type": "start"
+  },
+  {
+   "name": "Піп Іван Чорногірський",
+   "type": "summit",
+   "elevation_m": 2028
+  }
+ ],
+ "metrics": {
+  "distance_km": 10.9,
+  "elevation_gain_m": 1181,
+  "max_elevation_m": 2028,
+  "days": 1,
+  "duration_hours": {
+   "min": 6,
+   "max": 10
+  }
+ },
+ "difficulty": {
+  "overall_level": "hard",
+  "overall_score": 3.25,
+  "scores": {
+   "physical": 3.5,
+   "technical": 2.5,
+   "navigation": 3,
+   "objective_hazards": 3.5,
+   "remoteness": 3.5
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "forest_path",
+  "alpine_meadow",
+  "rocky_scree"
+ ],
+ "hazards": [
+  {
+   "type": "border_zone",
+   "severity": "high",
+   "description": "Піп Іван Чорногірський — прикордонний район; за іншими джерелами місця тут закриті для туристів. Уточнити до публікації."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Каталог маршрутів vpohid.com.ua",
+   "url": "https://vpohid.com.ua/routes/",
+   "used_for": "довжина, набір, тривалість, рівень, село старту (лише дані зі списку)"
+  }
+ ]
+}

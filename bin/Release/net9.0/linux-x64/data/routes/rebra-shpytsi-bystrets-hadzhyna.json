@@ -1,0 +1,118 @@
+{
+ "id": "carpathians-rebra-shpytsi-bystrets-hadzhyna-001",
+ "slug": "rebra-shpytsi-bystrets-hadzhyna",
+ "name": "Ребра й Шпиці з Бистреця через полонину Гаджина",
+ "summary": "Дводенне коло з Бистреця на Шпиці й Ребру (2001 м) із поверненням повз Велику Мариш.",
+ "description": "Гірська хатина «Білий слон Гаджина» (1100 м). Коментарі (2024–2026) кажуть, що потрібен дозвіл: блокпост перед поворотом до Бистреця.",
+ "region": {
+  "oblast": "Івано-Франківська область",
+  "range": "Чорногірський хребет, Українські Карпати",
+  "nearest_settlement": "Бистрець"
+ },
+ "route_type": "loop",
+ "target_peak": {
+  "name": "Ребра",
+  "elevation_m": 2001
+ },
+ "start": {
+  "name": "Бистрець"
+ },
+ "finish": {
+  "name": "Бистрець"
+ },
+ "waypoints": [
+  {
+   "name": "Бистрець (старт/фініш)",
+   "type": "start"
+  },
+  {
+   "name": "Гаджина (полонина)",
+   "type": "meadow"
+  },
+  {
+   "name": "Шпиці",
+   "type": "peak",
+   "elevation_m": 1863
+  },
+  {
+   "name": "Ребра",
+   "type": "summit",
+   "elevation_m": 2001
+  },
+  {
+   "name": "Велика Мариш",
+   "type": "peak"
+  }
+ ],
+ "metrics": {
+  "distance_km": 31.8,
+  "elevation_gain_m": 1310,
+  "max_elevation_m": 2001,
+  "days": 2,
+  "duration_hours": {
+   "min": 10.1,
+   "max": 13.2
+  }
+ },
+ "difficulty": {
+  "overall_level": "hard",
+  "overall_score": 3.62,
+  "scores": {
+   "physical": 4.5,
+   "technical": 2.5,
+   "navigation": 3,
+   "objective_hazards": 3.5,
+   "remoteness": 4
+  }
+ },
+ "season": {
+  "recommended_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "winter_accessible": false
+ },
+ "surface": [
+  "forest_path",
+  "alpine_meadow",
+  "rocky_scree"
+ ],
+ "waymarking": {
+  "notes": "Лише підпис фото згадує зелену мітку біля повороту на Шпиці."
+ },
+ "access": {
+  "how_to_get": "Автомобілем до кінця Бистреця; громадський транспорт від станції не описаний."
+ },
+ "hazards": [
+  {
+   "type": "border_zone",
+   "severity": "high",
+   "description": "Прикордонна зона: перед виходом з'ясувати вимоги до дозволу (за коментарями на джерелі вимоги змінювались)."
+  }
+ ],
+ "points_of_interest": [
+  {
+   "name": "Водоспади Гаджина",
+   "type": "waterfall"
+  },
+  {
+   "name": "Хатина «Білий слон Гаджина»",
+   "type": "hut",
+   "elevation_m": 1100
+  }
+ ],
+ "sources": [
+  {
+   "title": "Ребра та Шпиці з с. Бистрець через пол. Гаджина (vpohid.com.ua)",
+   "url": "https://vpohid.com.ua/routes/v/route/70/",
+   "used_for": "довжина, дні, вершини, хатина, коментарі про дозвіл"
+  },
+  {
+   "title": "Каталог vpohid.com.ua",
+   "url": "https://vpohid.com.ua/routes/",
+   "used_for": "набір 1310 м (зі списку)"
+  }
+ ]
+}
