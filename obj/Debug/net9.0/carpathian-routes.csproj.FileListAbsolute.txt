@@ -368,4 +368,4 @@ C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\bin\Debug\net9.0\publish
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\bin\Debug\net9.0\publish\schema\route.schema.json
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\bin\Debug\net9.0\publish\schema\segment.schema.json
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Debug\net9.0\compressed\rf7hjn9r22-{0}-jgix4mwe1y-jgix4mwe1y.gz
-C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Debug\net9.0\compressed\o58xzgun85-{0}-yrzxjm9v1c-yrzxjm9v1c.gz
+C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Debug\net9.0\compressed\o58xzgun85-{0}-upjdoekzq8-upjdoekzq8.gz

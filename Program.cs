@@ -356,6 +356,7 @@ app.MapGet("/api/weather", async (double lat, double lon, double? elev, IHttpCli
 // Назва файлу = slug маршруту. Треки читаються при старті сервера.
 var tracks = new Dictionary<string, List<List<double[]>>>();     // slug -> сегменти [[lon,lat],...]
 var tracksDir = Path.Combine(dataDir, "tracks");
+var approxTracks = new HashSet<string>();   // треки, прокладені автоматично по стежках OSM (properties.approx = true)
 Directory.CreateDirectory(tracksDir);
 {
     static List<List<double[]>> ReadGpx(string file)
@@ -402,7 +403,13 @@ Directory.CreateDirectory(tracksDir);
         {
             List<List<double[]>> segs;
             if (ext == ".gpx") segs = ReadGpx(file);
-            else if (ext == ".geojson" || ext == ".json") { segs = new(); CollectLines(JsonNode.Parse(File.ReadAllText(file)), segs); }
+            else if (ext == ".geojson" || ext == ".json")
+            {
+                segs = new();
+                var root = JsonNode.Parse(File.ReadAllText(file));
+                CollectLines(root, segs);
+                if (root?["properties"]?["approx"] is JsonValue av && av.TryGetValue<bool>(out var isApprox) && isApprox) approxTracks.Add(slug);
+            }
             else continue;
             segs = segs.Select(Thin).Where(s => s.Count > 1).ToList();
             if (segs.Count > 0) tracks[slug] = segs;
@@ -421,7 +428,7 @@ object TrackFeature(string slug, string name, string? level, bool inCatalog = tr
     return new
     {
         type = "Feature",
-        properties = new { slug, name, level, inCatalog, trackKm = Math.Round(TrackKm(segs), 1) },
+        properties = new { slug, name, level, inCatalog, trackKm = Math.Round(TrackKm(segs), 1), approx = approxTracks.Contains(slug) },
         geometry = new { type = "MultiLineString", coordinates = segs }
     };
 }
@@ -484,6 +491,7 @@ app.MapPost("/api/tracks/{slug}", async (string slug, HttpContext ctx, AppDbCont
     if (lines.Count == 0) return Results.BadRequest("Трек порожній");
     await File.WriteAllTextAsync(Path.Combine(tracksDir, slug + ".geojson"), body);
     tracks[slug] = lines;                                   // одразу видно на карті без перезапуску
+    approxTracks.Remove(slug);                              // трек накреслено вручну: більше не приблизний
     return Results.Ok(new { slug, points = lines.Sum(l => l.Count) });
 });
 

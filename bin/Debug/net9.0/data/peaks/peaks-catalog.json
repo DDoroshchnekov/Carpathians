@@ -2397,7 +2397,7 @@
       "id": "kostrycha",
       "name": "Кострича",
       "elevation_m": 1586,
-      "massif": "Чорногора",
+      "massif": "Кострич",
       "nearest_settlement": "Кривопілля",
       "coordinates": {
         "lat": 48.18288,
@@ -3131,7 +3131,7 @@
       "id": "kostrych",
       "name": "Кострич",
       "elevation_m": 1544,
-      "massif": "Чорногора",
+      "massif": "Кострич",
       "nearest_settlement": "Кривопілля",
       "coordinates": {
         "lat": 48.16958,
@@ -3445,7 +3445,7 @@
       "id": "kostrytsya-1784483023",
       "name": "Костриця",
       "elevation_m": 1512,
-      "massif": "Чорногора",
+      "massif": "Кострич",
       "nearest_settlement": null,
       "coordinates": {
         "lat": 48.15738,

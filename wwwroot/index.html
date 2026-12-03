@@ -471,6 +471,24 @@ async function mountTrackMap(boxId, feature){
   });
 }
 const TRAIL_COLOR = ["match",["get","colour"],"yellow","#d9a400","green","#2e8b57","blue","#2f5fd0","red","#d03a2f","orange","#e8741c","purple","#8a3fb0","black","#333","#6b7a86"];
+// Обрізає стежки до прямокутника навколо точок маршруту (+~3 км): ділянки поза ним викидаються
+function clipToPoints(features, pts){
+  if (!pts || pts.length === 0) return features;
+  const la = pts.map(p => p.lat), lo = pts.map(p => p.lon);
+  const b = { s: Math.min(...la) - 0.03, n: Math.max(...la) + 0.03, w: Math.min(...lo) - 0.04, e: Math.max(...lo) + 0.04 };
+  const inside = p => p[1] >= b.s && p[1] <= b.n && p[0] >= b.w && p[0] <= b.e;
+  return features.map(f => {
+    const parts = [];
+    f.geometry.coordinates.forEach(seg => { let cur = []; seg.forEach(p => { if (inside(p)) cur.push(p); else { if (cur.length > 1) parts.push(cur); cur = []; } }); if (cur.length > 1) parts.push(cur); });
+    const km = parts.reduce((s, l) => s + l.slice(1).reduce((a, p, i) => a + distKm(l[i], p), 0), 0);
+    return parts.length ? { ...f, properties: { ...f.properties, km: Math.round(km * 10) / 10 }, geometry: { type: "MultiLineString", coordinates: parts } } : null;
+  }).filter(Boolean);
+}
+function distKm(a, b){
+  const r = Math.PI / 180, dLa = (b[1] - a[1]) * r, dLo = (b[0] - a[0]) * r;
+  const h = Math.sin(dLa / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dLo / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
 // Межі лише тієї частини стежок, що в радіусі ~12 км від вершини (довгі шляхи на сотні км інакше віддаляють карту на весь регіон)
 function focusBounds(features, focus){
   if (!focus) return trackBounds(features);
@@ -479,13 +497,14 @@ function focusBounds(features, focus){
   features.forEach(f => f.geometry.coordinates.forEach(seg => seg.forEach(p => { if (near(p)) b.extend(p); })));
   return b;
 }
-async function mountTrailsMap(boxId, features, focus){
+async function mountTrailsMap(boxId, features, focus, pts){
   const box = document.getElementById(boxId);
   if (!box) return;
   try { await loadMapLib(); } catch(e){ box.innerHTML = `<p class="muted" style="padding:12px">Карта недоступна (${esc(e.message)}).</p>`; return; }
   if (!document.getElementById(boxId)) return;
   box.innerHTML = "";
   const map = mapInstance = new maplibregl.Map({ container: boxId, style: "https://tiles.openfreemap.org/styles/liberty", bounds: focusBounds(features, focus), fitBoundsOptions:{ padding:40 } });
+  // (точні межі за точками маршруту виставляються після завантаження)
   map.addControl(new maplibregl.NavigationControl(), "top-right"); map.addControl(new maplibregl.FullscreenControl(), "top-right"); map.addControl(new MapModesControl(), "top-right");
   map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
   map.on("load", () => {
@@ -496,8 +515,12 @@ async function mountTrailsMap(boxId, features, focus){
     map.addSource("t", { type:"geojson", data:{ type:"FeatureCollection", features } });
     map.addLayer({ id:"t-casing", type:"line", source:"t", layout:{ "line-cap":"round" }, paint:{ "line-color":"#fff", "line-width":6 } });
     map.addLayer({ id:"t-line", type:"line", source:"t", layout:{ "line-cap":"round" }, paint:{ "line-color":TRAIL_COLOR, "line-width":3.5 } });
-    if (focus) new maplibregl.Marker({ color:"#e8b84a" }).setLngLat([focus.lon, focus.lat]).addTo(map);
-    map.fitBounds(focusBounds(features, focus), { padding:40, animate:false });
+    // точки маршруту: зелений старт, жовті вершини/проміжні точки
+    (pts || []).forEach((p, i) => new maplibregl.Marker({ color: i === 0 ? "#2e8b57" : "#e8b84a", scale: i === 0 ? 0.9 : 0.75 })
+      .setLngLat([p.lon, p.lat]).setPopup(new maplibregl.Popup({ offset: 18 }).setText(p.name || "")).addTo(map));
+    if (!(pts && pts.length) && focus) new maplibregl.Marker({ color:"#e8b84a" }).setLngLat([focus.lon, focus.lat]).addTo(map);
+    const pb = new maplibregl.LngLatBounds(); (pts || []).forEach(p => pb.extend([p.lon, p.lat]));
+    map.fitBounds(pts && pts.length > 1 ? pb : focusBounds(features, focus), { padding:50, maxZoom:13, animate:false });
   });
 }
 async function loadRouteTrack(slug, level){
@@ -508,22 +531,26 @@ async function loadRouteTrack(slug, level){
     if (!document.getElementById("rtrack")) return;
     box.innerHTML = `<div class="panel"><h2>Маршрут на карті</h2>
       <div id="trackmap" style="height:420px;border-radius:10px;overflow:hidden"></div>
-      <p class="muted" style="margin:8px 0 0">Довжина за треком: ${num(f.properties.trackKm)} км. <a href="#map">Усі маршрути на карті →</a></p></div>`;
+      <p class="muted" style="margin:8px 0 0">${f.properties.approx ? "Приблизна лінія: прокладена автоматично між точками маршруту по стежках OpenStreetMap. Реальна стежка може трохи відрізнятися, тож перед походом звіртеся з маркуванням або GPX. " : ""}Довжина за треком: ${num(f.properties.trackKm)} км. <a href="#map">Усі маршрути на карті →</a></p></div>`;
     mountTrackMap("trackmap", f);
     return;
   } catch(e){ /* власного треку ще немає */ }
   try {
     const peakOf = api("/api/routes/" + encodeURIComponent(slug) + "/peak").then(l => api("/api/peaks/" + encodeURIComponent(l.slug))).catch(() => null);
-    const [links, all, peak] = await Promise.all([api("/api/route-trails"), api("/api/trails"), peakOf]);
+    const [links, all, peak, rpAll] = await Promise.all([api("/api/route-trails"), api("/api/trails"), peakOf, api("/api/route-points").catch(() => ({}))]);
     const ids = new Set((links[slug]?.ids) || []);
-    const feats = all.features.filter(x => ids.has(x.properties.id));
+    // Точки маршруту (старт, вершини, фініш): по них обрізаємо довгі стежки, щоб не тягнулися через усі Карпати
+    const rp = rpAll[slug] || {};
+    const pts = [rp.start, ...(rp.waypoints || []), rp.finish].filter(q => q && q.lat != null);
+    if (peak && peak.lat != null) pts.push({ name: peak.name, lat: peak.lat, lon: peak.lon });
+    const feats = clipToPoints(all.features.filter(x => ids.has(x.properties.id)), pts);
     if (!feats.length || !document.getElementById("rtrack")) return;
     const exact = links[slug].match === "start";
     box.innerHTML = `<div class="panel"><h2>Марковані стежки до вершини</h2>
       <div id="trackmap" style="height:420px;border-radius:10px;overflow:hidden"></div>
       <ul class="plain" style="margin:10px 0 0">${feats.map(x => `<li>${esc(x.properties.name || "Маркована стежка")} <span class="muted">${x.properties.km ? num(x.properties.km) + " км" : ""}</span></li>`).join("")}</ul>
-      <p class="muted" style="margin:8px 0 0">Це марковані стежки з OpenStreetMap, що проходять біля вершини${exact ? " і починаються в потрібному селі" : ""}. Точний трек самого маршруту ще не додано, тож лінія може не збігатися з описаним шляхом. <a href="#map">Усі стежки на карті →</a></p></div>`;
-    mountTrailsMap("trackmap", feats, peak && peak.lat != null ? { lat:peak.lat, lon:peak.lon } : null);
+      <p class="muted" style="margin:8px 0 0">Точного треку цього маршруту ще немає. На карті показано точки маршруту (старт і вершини) та ділянки маркованих стежок OpenStreetMap поруч із ними${exact ? ", що починаються в потрібному селі" : ""}. Це орієнтир, а не готовий трек. <a href="#map">Усі стежки на карті →</a></p></div>`;
+    mountTrailsMap("trackmap", feats, peak && peak.lat != null ? { lat:peak.lat, lon:peak.lon } : null, pts);
     return;
   } catch(e){ /* немає даних про стежки */ }
   // Запасний варіант: чернетка лінії за точками маршруту (старт, проміжні, фініш), прокладена по стежках OSM
