@@ -230,6 +230,33 @@ th{text-transform:uppercase;letter-spacing:.06em;font-size:.75rem}
 .ub-who{padding:8px 12px;color:#9fb5a6;font-size:.85rem;border-bottom:1px solid #35503f;margin-bottom:4px;word-break:break-all}
 .ub-hint{padding:6px 12px 8px;color:#9fb5a6;font-size:.8rem}
 #app .top{padding-right:56px}
+
+/* ---------- Посилання: без «браузерного» підкреслення ---------- */
+/* стосується лише звичайних посилань у тексті; картки, кнопки й «назад» мають власні стилі */
+a{transition:color .15s,background-color .15s,border-color .15s}
+a:not([class]){text-decoration:none;font-weight:600}
+a:not([class]):hover{color:var(--amber)}
+p a:not([class]),li a:not([class]),td a:not([class]){border-bottom:1px solid rgba(143,214,148,.28)}
+p a:not([class]):hover,li a:not([class]):hover,td a:not([class]):hover{border-bottom-color:var(--amber)}
+
+/* верхнє меню: шрифт заголовків, капітель, «пігулки» */
+.nav{display:inline-flex;gap:4px;flex-wrap:wrap}
+.nav a{margin-left:0;padding:6px 12px;border-radius:999px;border:0;color:var(--text);
+  font-family:var(--display);font-weight:500;font-size:.95rem;text-transform:uppercase;letter-spacing:.08em}
+.nav a:hover{color:#07170c;background:var(--moss)}
+
+/* маленькі кнопки-мітки: «відкрити», Вікіпедія, Wikidata */
+a.chip{text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:1px 10px;margin-left:4px;border:1px solid #35503f;border-radius:999px;
+  background:rgba(143,214,148,.08);font-size:.85rem;font-weight:600;line-height:1.6;color:var(--moss)}
+a.chip:hover{border-color:var(--amber);color:var(--amber);background:rgba(240,185,90,.1)}
+a.chip[target=_blank]::after{content:"↗";font-size:.8em;opacity:.8}
+
+/* список «Поруч»: назви місць світлішим, акуратні маркери */
+ul.plain li::marker{color:var(--amber)}
+ul.plain li a:not([class]){border-bottom:0;color:var(--moss)}
+ul.plain li a:not([class]):hover{color:var(--amber)}
+.cta a,#ub-menu a,.maplibregl-popup-content a{border-bottom:0}
+.maplibregl-popup-content a:hover{color:#14563A;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -531,7 +558,7 @@ function nearbyBlock(items){
   unnamed.forEach(x => cnt[x.kind] = (cnt[x.kind] || 0) + 1);
   const un = Object.keys(KINDS).filter(k => cnt[k]).map(k => {
     const near = unnamed.filter(x => x.kind === k)[0];
-    return `<li><b>${esc(KINDS[k])}</b>: ${cnt[k]} <span class="muted">· найближче ${num(near.distanceKm)} км</span> <a href="#place/${encodeURIComponent(near.slug)}">відкрити</a></li>`;
+    return `<li><b>${esc(KINDS[k])}</b>: ${cnt[k]} <span class="muted">· найближче ${num(near.distanceKm)} км</span> <a class="chip" href="#place/${encodeURIComponent(near.slug)}">відкрити</a></li>`;
   }).join("");
   return (html || `<span class="muted">Місць із назвою поруч немає.</span>`) +
     (un ? `<div style="margin-top:12px"><b>Без назви</b> <span class="muted">(не підтверджені, позначені на карті)</span><ul class="plain" style="margin:4px 0 0">${un}</ul></div>` : "");
@@ -544,9 +571,9 @@ function peakExtra(p){
   if (x.prominence_m) rows.push(`<b>Відносна висота:</b> ${x.prominence_m} м`);
   if (x.summit_cross) rows.push(`На вершині є хрест`);
   const links = [];
-  if (x.wikipedia) links.push(`<a href="${esc(x.wikipedia)}" target="_blank" rel="noopener">Вікіпедія</a>`);
-  if (x.wikidata) links.push(`<a href="https://www.wikidata.org/wiki/${esc(x.wikidata)}" target="_blank" rel="noopener">Wikidata</a>`);
-  if (links.length) rows.push(links.join(" · "));
+  if (x.wikipedia) links.push(`<a class="chip" href="${esc(x.wikipedia)}" target="_blank" rel="noopener">Вікіпедія</a>`);
+  if (x.wikidata) links.push(`<a class="chip" href="https://www.wikidata.org/wiki/${esc(x.wikidata)}" target="_blank" rel="noopener">Wikidata</a>`);
+  if (links.length) rows.push(links.join(""));
   return rows.length ? `<ul class="plain" style="margin-top:12px">${rows.map(r => `<li>${r}</li>`).join("")}</ul>` : "";
 }
 async function showPeak(slug){

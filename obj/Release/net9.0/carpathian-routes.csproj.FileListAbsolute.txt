@@ -90,8 +90,6 @@ C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\rjims
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\rjsmrazor.dswa.cache.json
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\rjsmcshtml.dswa.cache.json
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\scopedcss\bundle\carpathian-routes.styles.css
-C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\compressed\o58xzgun85-{0}-6vjlkcoswz-6vjlkcoswz.gz
-C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\compressed\rf7hjn9r22-{0}-5sbt3mewlp-5sbt3mewlp.gz
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\staticwebassets.build.json
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\staticwebassets.build.json.cache
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\staticwebassets.development.json
@@ -103,3 +101,5 @@ C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\refin
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\carpathian-routes.pdb
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\carpathian-routes.genruntimeconfig.cache
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\ref\carpathian-routes.dll
+C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\compressed\o58xzgun85-{0}-c7kbw4aoma-c7kbw4aoma.gz
+C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Release\net9.0\compressed\rf7hjn9r22-{0}-jgix4mwe1y-jgix4mwe1y.gz
