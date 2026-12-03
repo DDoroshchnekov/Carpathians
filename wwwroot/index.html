@@ -220,12 +220,22 @@ th{text-transform:uppercase;letter-spacing:.06em;font-size:.75rem}
 #mapbox,#ed-map{border-color:#35503f;box-shadow:0 12px 34px rgba(0,0,0,.4)}
 .wrap{max-width:1100px}
 @media(max-width:700px){.hero-home{padding:30px 18px 100px}.hero-home h1{font-size:2rem}.hero-home::before{width:52px;height:52px;right:18px;top:18px}.brand{font-size:1.35rem}}
+#userbox{position:fixed;top:12px;right:14px;z-index:1000}
+#ub-btn{width:40px;height:40px;border-radius:50%;padding:0;display:flex;align-items:center;justify-content:center;background:#19281f;color:#f0b95a;border:2px solid #f0b95a;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+#ub-btn.in{background:#f0b95a;color:#14201a}
+#ub-menu{display:none;position:absolute;right:0;top:48px;min-width:220px;background:#14201a;border:1px solid #35503f;border-radius:12px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+#userbox.open #ub-menu{display:block}
+#ub-menu a{display:block;padding:9px 12px;border-radius:8px;color:#e8efe9;text-decoration:none;font-weight:600}
+#ub-menu a:hover{background:#223629}
+.ub-who{padding:8px 12px;color:#9fb5a6;font-size:.85rem;border-bottom:1px solid #35503f;margin-bottom:4px;word-break:break-all}
+.ub-hint{padding:6px 12px 8px;color:#9fb5a6;font-size:.8rem}
+#app .top{padding-right:56px}
 </style>
 </head>
 <body>
 <div class="wrap" id="app"><p class="muted">Завантаження…</p></div>
 
-<script src="/planner.js"></script>
+<script src="/planner.js?v=20261203"></script>
 <script>
 const LEVELS = { easy:"Легка", moderate:"Середня", hard:"Складна", very_hard:"Дуже складна", extreme:"Екстремальна" };
 const TYPES  = { radial:"Радіальний", loop:"Кільцевий", linear:"Лінійний", out_and_back:"Туди й назад" };
@@ -380,7 +390,7 @@ async function mountTrackMap(boxId, feature){
   if (!document.getElementById(boxId)) return;
   box.innerHTML = "";
   const map = mapInstance = new maplibregl.Map({ container: boxId, style: "https://tiles.openfreemap.org/styles/liberty", bounds: trackBounds([feature]), fitBoundsOptions:{ padding:40 } });
-  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.NavigationControl(), "top-right"); map.addControl(new maplibregl.FullscreenControl(), "top-right"); map.addControl(new MapModesControl(), "top-right");
   map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
   map.on("load", () => {
     map.resize();
@@ -399,7 +409,7 @@ async function mountTrailsMap(boxId, features){
   if (!document.getElementById(boxId)) return;
   box.innerHTML = "";
   const map = mapInstance = new maplibregl.Map({ container: boxId, style: "https://tiles.openfreemap.org/styles/liberty", bounds: trackBounds(features), fitBoundsOptions:{ padding:40 } });
-  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.NavigationControl(), "top-right"); map.addControl(new maplibregl.FullscreenControl(), "top-right"); map.addControl(new MapModesControl(), "top-right");
   map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
   map.on("load", () => {
     map.resize();
@@ -476,7 +486,7 @@ async function mountMiniMap(boxId, center, peak, places){
   box.innerHTML = "";
   const map = mapInstance = new maplibregl.Map({ container: boxId, style: "https://tiles.openfreemap.org/styles/liberty",
     center: [center.lon, center.lat], zoom: 13 });
-  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.NavigationControl(), "top-right"); map.addControl(new maplibregl.FullscreenControl(), "top-right"); map.addControl(new MapModesControl(), "top-right");
   map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
   map.on("load", () => {
     map.resize();
@@ -643,7 +653,7 @@ async function showMap(view){
     center: view ? [view.lon, view.lat] : (saved.center || [24.5, 48.3]), zoom: view ? view.zoom : (saved.zoom || 8.3),
     maxBounds: [[21.5, 47.6], [26.8, 49.9]]
   });
-  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.NavigationControl(), "top-right"); map.addControl(new maplibregl.FullscreenControl(), "top-right"); map.addControl(new MapModesControl(), "top-right");
   map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
 
   const kindsOn = new Set(Array.isArray(saved.kinds) ? saved.kinds : MAP_DEFAULT_ON);
@@ -1092,6 +1102,7 @@ async function showRoute(slug){
 
     <div class="panel" id="rating"><h2>Оцінки відвідувачів</h2><div id="summary" class="muted">Завантаження…</div></div>
     <div class="panel"><h2>Ваша оцінка</h2><div id="form"></div></div>
+    <div class="panel"><h2>Відгуки мандрівників</h2><div id="reviews" class="muted">Завантаження…</div></div>
 
     ${(r.sources||[]).length ? panel("Джерела", `<ul class="plain">${r.sources.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.used_for ? ` <span class="muted">— ${esc(x.used_for)}</span>` : ""}</li>`).join("")}</ul>`) : ""}`;
 
@@ -1102,8 +1113,57 @@ async function showRoute(slug){
   if (summit) wx(summit.coordinates.lat, summit.coordinates.lon, summit.elevation_m ?? target?.elevation_m);
   loadRoutePeak(slug, wxDone, wx, target);
   loadRouteTrack(slug, r.difficulty && r.difficulty.overall_level);
-  buildRatingForm(slug);
+  buildUserBlock(slug);
   loadSummary(slug);
+  loadReviews(slug);
+}
+
+async function loadReviews(slug){
+  const box = document.getElementById("reviews"); if (!box) return;
+  const r = await jsonReq("GET", `/api/routes/${encodeURIComponent(slug)}/reviews`);
+  if (!r.ok){ box.innerHTML = `<span class="err">Не вдалося завантажити відгуки.</span>`; return; }
+  box.innerHTML = r.data.length ? r.data.map(v => `<div style="padding:10px 0;border-top:1px solid var(--line)"><b style="color:var(--text)">${esc(v.author)}</b>
+    <span class="muted"> · ${new Date(v.createdAt + "Z").toLocaleDateString("uk-UA")}</span><br>
+    <span class="muted" style="font-size:.85rem">${RATE.map(([k, l]) => `${l} ${v[k]}`).join(" · ")}</span>
+    <p style="margin:6px 0 0;white-space:pre-wrap">${esc(v.text)}</p></div>`).join("") : "Відгуків із текстом поки немає.";
+}
+
+// Блок «Ваша оцінка»: для зареєстрованих — відгук із текстом і позначка «пройдено», для гостей — швидка анонімна оцінка
+async function buildUserBlock(slug){
+  if (!ME) await loadMe();
+  const form = document.getElementById("form"); if (!form) return;
+  if (!ME.loggedIn){
+    buildRatingForm(slug);
+    form.insertAdjacentHTML("afterbegin", `<p class="muted" style="margin:0 0 10px">Це анонімна оцінка. <a href="#login">Увійдіть</a> або <a href="#register">зареєструйтесь</a>, щоб залишати відгуки з текстом і позначати пройдені маршрути.</p>`);
+    return;
+  }
+  const [rv, dn] = await Promise.all([jsonReq("GET", `/api/my/reviews/${encodeURIComponent(slug)}`), jsonReq("GET", "/api/my/done")]);
+  const mine = rv.ok ? rv.data : null, done = (dn.ok ? dn.data : []).find(x => x.slug === slug);
+  const vals = mine ? { scenery:mine.scenery, trailCondition:mine.trailCondition, crowdedness:mine.crowdedness, safetyFeeling:mine.safetyFeeling } : {};
+  const today = new Date().toISOString().slice(0, 10);
+  form.innerHTML = `<div id="done-box" style="margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--line)">${done
+      ? `<span class="ok">✓ Ви пройшли цей маршрут (${esc(done.doneAt)})</span> <button type="button" class="btn2" id="done-del">Прибрати позначку</button>`
+      : `<div class="row"><input type="date" id="done-date" class="tinput" style="min-width:0" max="${today}" value="${today}"><button type="button" class="btn" id="done-set">✓ Я пройшов цей маршрут</button></div>`}</div>`
+    + RATE.map(([k, l]) => `<div>${l}<div class="stars" data-k="${k}" role="group" aria-label="${l}">${[1,2,3,4,5].map(n => `<button type="button" data-v="${n}" aria-pressed="${vals[k] === n}">${n}</button>`).join("")}</div></div>`).join("")
+    + `<textarea id="rv-text" class="tinput" rows="4" maxlength="2000" placeholder="Ваш відгук: стан стежки, вода, небезпеки, поради…" style="width:100%;margin-top:10px">${esc(mine ? mine.text || "" : "")}</textarea>
+       <div class="row" style="margin-top:10px"><button class="btn" id="rv-save">${mine ? "Оновити відгук" : "Зберегти відгук"}</button>${mine ? `<button class="btn2" id="rv-del" type="button">Видалити відгук</button>` : ""}<span id="rv-msg"></span></div>`;
+  const msg = document.getElementById("rv-msg");
+  form.querySelectorAll(".stars").forEach(g => g.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    vals[g.dataset.k] = +b.dataset.v;
+    g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", +x.dataset.v === vals[g.dataset.k]));
+  }));
+  document.getElementById("rv-save").onclick = async () => {
+    if (RATE.some(([k]) => !vals[k])){ msg.className = "err"; msg.textContent = "Поставте всі чотири оцінки."; return; }
+    const r = await jsonReq("PUT", `/api/my/reviews/${encodeURIComponent(slug)}`, { ...vals, text:document.getElementById("rv-text").value });
+    if (r.ok){ buildUserBlock(slug); loadSummary(slug); loadReviews(slug); } else { msg.className = "err"; msg.textContent = (r.data && r.data.error) || "Помилка " + r.status; }
+  };
+  const del = document.getElementById("rv-del");
+  if (del) del.onclick = async () => { if (!confirm("Видалити ваш відгук?")) return; await jsonReq("DELETE", `/api/my/reviews/${encodeURIComponent(slug)}`); buildUserBlock(slug); loadSummary(slug); loadReviews(slug); };
+  const ds = document.getElementById("done-set");
+  if (ds) ds.onclick = async () => { const r = await jsonReq("PUT", `/api/my/done/${encodeURIComponent(slug)}`, { date:document.getElementById("done-date").value }); if (r.ok) buildUserBlock(slug); else alert((r.data && r.data.error) || "Помилка " + r.status); };
+  const dd = document.getElementById("done-del");
+  if (dd) dd.onclick = async () => { await jsonReq("DELETE", `/api/my/done/${encodeURIComponent(slug)}`); buildUserBlock(slug); };
 }
 
 async function loadSummary(slug){
@@ -1146,7 +1206,7 @@ function buildRatingForm(slug){
 /* ---------- Конструктор маршрутів ---------- */
 let graph = null, G = null;
 const IS_ADMIN = location.pathname.startsWith("/admin") || ["localhost", "127.0.0.1"].includes(location.hostname);
-const planState = { picks: new Set(), start: "", round: true, avoid: true, dayHours: 8, massif: "", fixedOrder: false };
+const planState = { picks: new Set(), start: "", round: true, end: "", avoid: true, dayHours: 8, massif: "", fixedOrder: false };
 const nameOf = id => (G && G.nodes[id] ? G.nodes[id].name : id);
 const fmtH = h => { const m = Math.round(h * 60); return Math.floor(m / 60) + " год " + String(m % 60).padStart(2, "0") + " хв"; };
 const f1 = n => String(Math.round(n * 10) / 10).replace(".", ",");
@@ -1200,7 +1260,7 @@ async function showPlanner(){
     <div class="panel" id="p3" style="display:none"><h2>3. Параметри</h2><div class="opts">
       <label>Порядок вершин<select id="ord"><option value="auto">Найкоротший (підберу сама)</option><option value="fixed">Як я їх обрав(ла)</option></select></label>
       <label>Тривалість дня<select id="dh"><option value="6">6 год</option><option value="8" selected>8 год</option><option value="10">10 год</option></select></label>
-      <label class="chk"><input type="checkbox" id="rt" checked> Повернутися на старт</label>
+      <label>Де закінчити<select id="fin"><option value="start">Повернутися на старт</option><option value="last">На останній вершині</option></select></label>
       <label class="chk"><input type="checkbox" id="av" checked> Обходити закриті зони</label></div>
       <div style="margin-top:14px" class="row"><button class="btn" id="go">Побудувати маршрут</button><button class="btn2" id="clear">Очистити вибір</button></div></div>
     <div id="out"></div>`;
@@ -1235,6 +1295,9 @@ async function showPlanner(){
       const dist = reachTimes(id);
       Object.keys(dist).forEach(k => { if (isFinite(dist[k]) && k !== id) timeFrom[k] = dist[k]; });
       const n = G.nodes[id], kinds = Object.keys(timeFrom).filter(k => G.nodes[k].kind === "peak" || G.nodes[k].kind === "lake").length;
+      const finBases = Object.keys(timeFrom).map(k => G.nodes[k]).filter(x => x && (x.kind === "base" || x.kind === "village")).sort((a, b) => a.name.localeCompare(b.name, "uk"));
+      $("fin").innerHTML = `<option value="start">Повернутися на старт (${esc(n.name)})</option><option value="last">На останній вершині</option>`
+        + (finBases.length ? `<optgroup label="Закінчити на іншій базі">${finBases.map(b => `<option value="${esc(b.id)}">${esc(b.name)}</option>`).join("")}</optgroup>` : "");
       $("stinfo").textContent = `${n.name}: доступно вершин і озер — ${kinds}. Час показано за правилом Нейсміта (без зупинок).`;
     }
     draw();
@@ -1249,7 +1312,9 @@ async function showPlanner(){
   });
   $("clear").addEventListener("click", () => { planState.picks.clear(); draw(); $("out").innerHTML = ""; });
   $("go").addEventListener("click", () => {
-    planState.round = $("rt").checked;
+    const fv = $("fin").value;
+    planState.round = fv === "start";
+    planState.end = fv !== "start" && fv !== "last" ? fv : "";
     planState.avoid = $("av").checked;
     planState.dayHours = +$("dh").value;
     planState.fixedOrder = $("ord").value === "fixed";
@@ -1261,28 +1326,57 @@ async function showPlanner(){
 function runPlan(){
   const out = document.getElementById("out");
   if (!planState.picks.size) { out.innerHTML = `<div class="panel"><p class="muted" style="margin:0">Оберіть стартову зону і хоча б одну вершину.</p></div>`; return; }
-  const r = Planner.plan(G, { selected: [...planState.picks], start: planState.start || null, roundTrip: planState.round,
+  const r = Planner.plan(G, { selected: [...planState.picks], start: planState.start || null, roundTrip: planState.round, end: planState.end || null,
     dayHours: planState.dayHours, avoidRestricted: planState.avoid, fixedOrder: planState.fixedOrder });
   let html = "";
+  if (planState.end && r.plans.length && !r.plans.every(p => p.end))
+    html += `<div class="warnbox w-high">Фініш не враховано: на сервері стара версія planner.js. Замініть файл у wwwroot і оновіть сторінку (Ctrl+F5).</div>`;
   if (r.blocked.length) html += `<div class="warnbox w-high">Не включено, бо це закриті зони: ${esc(r.blocked.map(n => n.name).join(", "))}. Вимкніть «Обходити закриті зони», щоб побачити маршрут із попередженням.</div>`;
   if (r.noData.length) html += `<div class="warnbox w-info">Немає даних про ділянки до: ${esc(r.noData.map(n => n.name).join(", "))}.</div>`;
   if (r.tooMany.length) html += `<div class="warnbox w-warn">В одному масиві можна обрати не більше ${Planner.MAX_PICKS} вершин.</div>`;
   if (!r.plans.length) html += `<div class="panel"><p class="muted" style="margin:0">Маршрут не вдалося скласти для цього вибору.</p></div>`;
   window._lastPlans = r.plans.map(p => Planner.serialize(G, p));
   r.plans.forEach((p, i) => { html += planCard(window._lastPlans[i], i + 1); });
-  if (r.plans.length) html += `<div class="panel"><h2>Зберегти</h2><div class="row"><input class="tinput" id="pname" maxlength="100" placeholder="Назва маршруту (необов'язково)"><button class="btn" id="save">Зберегти й отримати посилання</button></div><div id="saved" style="margin-top:10px"></div></div>`;
+  if (r.plans.length) html += `<div class="panel"><h2>Зберегти</h2><div class="row"><input class="tinput" id="pname" maxlength="100" placeholder="Назва маршруту (необов'язково)"><button class="btn" id="save">Зберегти й отримати посилання</button><button class="btn2" id="save-mine">${ME && ME.loggedIn ? "Зберегти в мої маршрути" : "Увійти, щоб зберегти в акаунт"}</button></div><div id="saved" style="margin-top:10px"></div></div>`;
   out.innerHTML = html;
   mountPlanMaps(window._lastPlans);
   const sv = document.getElementById("save");
   if (sv) sv.addEventListener("click", savePlan);
+  const sm = document.getElementById("save-mine");
+  if (sm) sm.addEventListener("click", saveToAccount);
   out.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 /* ---------- Карта складеного маршруту ---------- */
 let planNetPromise = null;
 function loadPlanNetwork(){
-  if (!planNetPromise) planNetPromise = api("/api/paths").then(n => buildNetworkGraph(decodeNetwork(n))).catch(() => null);
+  if (!planNetPromise) planNetPromise = api("/api/paths").then(async n => {
+    const g = buildNetworkGraph(decodeNetwork(n));
+    // Маршрути мають іти стежками, якими справді ходять: марковані маршрути OSM і треки, накреслені нами, отримують знижену «вартість»
+    const [tr, tk] = await Promise.all([api("/api/trails").catch(() => null), api("/api/tracks").catch(() => null)]);
+    preferMarked(g, [tr, tk]);
+    return g;
+  }).catch(() => null);
   return planNetPromise;
+}
+// Знижує вагу ребер, обидва кінці яких лежать у межах ~25 м від маркованого маршруту чи накресленого треку
+function preferMarked(g, collections, factor){
+  if (g.__pref) return; g.__pref = true; factor = factor || 0.4;
+  const C = 0.0005, cells = new Set(), key = (x, y) => x + "_" + y;
+  const addPt = c => cells.add(key(Math.floor(c[0]/C), Math.floor(c[1]/C)));
+  const addLine = l => { for (let i = 0; i < l.length; i++){ addPt(l[i]);
+    if (i){ const n = Math.ceil(haverKm(l[i-1], l[i]) / 0.015); for (let k = 1; k < n; k++) addPt([l[i-1][0] + (l[i][0]-l[i-1][0])*k/n, l[i-1][1] + (l[i][1]-l[i-1][1])*k/n]); } } };
+  for (const col of collections){
+    ((col && col.features) || []).forEach(f => { const gm = f.geometry; if (!gm) return;
+      if (gm.type === "LineString") addLine(gm.coordinates); else if (gm.type === "MultiLineString") gm.coordinates.forEach(addLine); });
+  }
+  if (!cells.size) return;
+  const mark = new Uint8Array(g.n);
+  for (let i = 0; i < g.n; i++){
+    const cx = Math.floor(g.lon[i]/C), cy = Math.floor(g.lat[i]/C);
+    outer: for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) if (cells.has(key(cx+dx, cy+dy))){ mark[i] = 1; break outer; }
+  }
+  for (let u = 0; u < g.n; u++) if (mark[u]) for (let e = g.off[u]; e < g.off[u+1]; e++) if (mark[g.to[e]]) g.wt[e] *= factor;
 }
 const DAY_COLORS = ["#f0b95a", "#7fd39b", "#7fb7e0", "#e07a5f", "#c79bf0", "#f0e05a"];
 // Якщо в data/graph/peaks.json у точки немає координат, шукаємо їх за назвою в каталозі вершин і в точках маршрутів
@@ -1320,7 +1414,8 @@ async function mountPlanMaps(plans){
   boxes.forEach(box => {
     const p = plans[+box.dataset.plan]; if (!p || !document.body.contains(box)) return;
     const coord = id => { const c = G && G.nodes[id] && G.nodes[id].coordinates; return c && c.lat != null ? [c.lon, c.lat] : null; };
-    const path = (p.path || []).filter(id => coord(id));
+    const keep = planKeep(p), sel = new Set(p.order || []);
+    const path = (p.path || []).filter(id => keep.has(id) && coord(id)).filter((id, i, a) => i === 0 || a[i-1] !== id);
     if (path.length < 1){ box.innerHTML = `<p class="muted" style="padding:12px">Немає координат для точок: ${esc((p.path || []).map(nameOf).filter((v, i, a) => a.indexOf(v) === i).join(", "))}. Додайте їх у data/graph/peaks.json (поле coordinates: lat, lon).</p>`; return; }
     const skipped = [...new Set((p.path || []).filter(id => !coord(id)))].map(nameOf);
     if (skipped.length){ const nt = document.getElementById(box.id + "-note"); if (nt) nt.dataset.skipped = skipped.join(", "); }
@@ -1331,12 +1426,13 @@ async function mountPlanMaps(plans){
       if (p.days && di < p.days.length - 1 && path[i + 1] === p.days[di].to) di++;
     }
     box.innerHTML = "";
-    const map = new maplibregl.Map({ container: box, style: "https://tiles.openfreemap.org/styles/liberty", center: coord(path[0]), zoom: 11 });
-    maps.push(map);
-    map.addControl(new maplibregl.NavigationControl(), "top-right");
+    const map = new maplibregl.Map({ container: box, style: "https://tiles.openfreemap.org/styles/liberty", center: coord(path[0]), zoom: 11, canvasContextAttributes: { preserveDrawingBuffer: true } });
+    maps.push(map); box._map = map; box._labels = [];
+    map.addControl(new maplibregl.NavigationControl(), "top-right"); map.addControl(new maplibregl.FullscreenControl(), "top-right"); map.addControl(new MapModesControl(), "top-right");
     map.addControl(new maplibregl.ScaleControl({ unit: "metric" }));
     const straight = path.slice(0, -1).map((id, i) => ({ type: "Feature", properties: { day: dayOf[i], snapped: 0 },
       geometry: { type: "LineString", coordinates: [coord(id), coord(path[i + 1])] } }));
+    (window._planLines = window._planLines || {})[box.dataset.plan] = straight;
     const colorExpr = ["match", ["get", "day"], ...DAY_COLORS.flatMap((c, i) => [i, c]), DAY_COLORS[0]];
     map.on("load", () => {
       map.resize();
@@ -1358,8 +1454,9 @@ async function mountPlanMaps(plans){
         const n = G.nodes[id], isEnd = id === p.start;
         const el = document.createElement("div");
         el.style.cssText = `background:${isEnd ? "#27358f" : n.kind === "peak" ? "#b3342a" : "#4a6b57"};color:#fff;font:600 12px sans-serif;padding:3px 8px;border-radius:12px;border:2px solid #fff;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.4)`;
-        el.textContent = `${isEnd ? "Старт" : num - 1}${isEnd ? "" : ". "}${isEnd ? ": " : ""}${n.name}${n.elevation_m ? " " + n.elevation_m + " м" : ""}`;
+        el.textContent = isEnd ? `Старт: ${n.name}` : sel.has(id) ? `${num - 1}. ${n.name}${n.elevation_m ? " " + n.elevation_m + " м" : ""}` : id === p.end ? `Фініш: ${n.name}` : `Ночівля: ${n.name}`;
         new maplibregl.Marker({ element: el }).setLngLat(coord(id)).addTo(map);
+        box._labels.push({ lngLat: coord(id), text: el.textContent, color: isEnd ? "#27358f" : n.kind === "peak" ? "#b3342a" : "#4a6b57" });
       });
       // уточнюємо лінію по стежках, коли мережа завантажиться
       loadPlanNetwork().then(g => {
@@ -1377,6 +1474,7 @@ async function mountPlanMaps(plans){
           return { type: "Feature", properties: { day: f.properties.day, snapped: 1 }, geometry: { type: "LineString", coordinates: [a, ...sp, c] } };
         });
         map.getSource("route").setData({ type: "FeatureCollection", features: feats });
+        window._planLines[box.dataset.plan] = feats;
         const note = document.getElementById(box.id + "-note");
         if (note) note.textContent = `По стежках OSM прокладено ${snappedCount} з ${feats.length} відрізків; пунктир означає прямий відрізок між точками. Кольори позначають дні.` + (note.dataset.skipped ? ` Без координат пропущено: ${note.dataset.skipped}.` : "");
       });
@@ -1403,12 +1501,73 @@ function profileSvg(pts){
     <div class="muted" style="font-size:.8rem">Профіль наближений: за висотами вузлів, без внутрішніх перепадів ділянок.</div>`;
 }
 
+// Зупинки, які обрав користувач (старт, вершини, кінці ділянок і ночівлі). Решта вузлів на шляху — транзит, на карті їх не показуємо
+/* ---------- Супутник і 3D для будь-якої карти ---------- */
+class MapModesControl {
+  onAdd(map){
+    this._map = map; const el = this._el = document.createElement("div");
+    el.className = "maplibregl-ctrl maplibregl-ctrl-group";
+    const mk = (txt, title) => { const b = document.createElement("button"); b.type = "button"; b.title = title; b.textContent = txt;
+      b.style.cssText = "width:auto;min-width:29px;padding:0 6px;font:700 12px sans-serif;color:#10201a"; el.appendChild(b); return b; };
+    const sat = mk("Супутник", "Супутникова карта"), d3 = mk("3D", "Рельєф у 3D (нахил карти)");
+    const ready = fn => map.isStyleLoaded() ? fn() : map.once("load", fn);
+    let satOn = false, d3On = false;
+    const setSat = on => ready(() => {
+      if (!map.getSource("sat-img")) map.addSource("sat-img", { type:"raster", tileSize:256, maxzoom:19,
+        tiles:["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"], attribution:"Супутникові знімки: Esri, Maxar, Earthstar Geographics" });
+      if (!map.getLayer("sat-img")) map.addLayer({ id:"sat-img", type:"raster", source:"sat-img" }, map.getStyle().layers[0].id);
+      map.setLayoutProperty("sat-img", "visibility", on ? "visible" : "none");
+      map.getStyle().layers.forEach(l => { if (["background", "fill", "fill-extrusion"].includes(l.type)) map.setLayoutProperty(l.id, "visibility", on ? "none" : "visible"); });
+      if (map.getLayer("hillshade")) map.setLayoutProperty("hillshade", "visibility", on ? "none" : "visible");
+    });
+    const set3d = on => ready(() => {
+      if (!map.getSource("dem")) map.addSource("dem", { type:"raster-dem", encoding:"terrarium", tileSize:256, maxzoom:14,
+        tiles:["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"] });
+      map.setTerrain(on ? { source:"dem", exaggeration:1.5 } : null);
+      map.easeTo({ pitch: on ? 62 : 0, bearing: on ? map.getBearing() : 0, duration:600 });
+    });
+    sat.onclick = () => { satOn = !satOn; setSat(satOn); sat.style.background = satOn ? "#f0b95a" : ""; };
+    d3.onclick = () => { d3On = !d3On; set3d(d3On); d3.style.background = d3On ? "#f0b95a" : ""; };
+    return el;
+  }
+  onRemove(){ this._el.remove(); }
+}
+// Зберегти карту як PNG: полотно MapLibre + підписи-маркери, які є звичайними елементами сторінки й самі в полотно не потрапляють
+function exportMapPng(map, labels, name){
+  // Малюємо в момент відмальовки кадру, щоб буфер WebGL гарантовано не був порожнім
+  map.once("render", () => exportMapPngNow(map, labels, name));
+  map.triggerRepaint();
+}
+function exportMapPngNow(map, labels, name){
+  const c = map.getCanvas(), out = document.createElement("canvas");
+  out.width = c.width; out.height = c.height;
+  const x = out.getContext("2d"), k = c.width / c.clientWidth;
+  x.drawImage(c, 0, 0);
+  x.font = `600 ${12 * k}px sans-serif`; x.textBaseline = "middle"; x.textAlign = "center";
+  (labels || []).forEach(l => {
+    const p = map.project(l.lngLat), w = x.measureText(l.text).width + 16 * k, h = 22 * k, px = p.x * k, py = p.y * k;
+    if (px < -w || py < -h || px > out.width + w || py > out.height + h) return;
+    x.beginPath(); x.roundRect(px - w / 2, py - h / 2, w, h, h / 2);
+    x.fillStyle = l.color; x.fill(); x.lineWidth = 2 * k; x.strokeStyle = "#fff"; x.stroke();
+    x.fillStyle = "#fff"; x.fillText(l.text, px, py + k);
+  });
+  try {
+    out.toBlob(b => { const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }, "image/png");
+  } catch (e) { alert("Не вдалося створити зображення: " + e.message); }
+}
+function planKeep(p){
+  const k = new Set([p.start, ...(p.order || [])]);
+  (p.legs || []).forEach(l => { k.add(l.from); k.add(l.to); });
+  (p.days || []).forEach(d => { k.add(d.from); k.add(d.to); });
+  return k;
+}
 function planCard(p, n){
   const t = p.totals, d = p.difficulty;
   const names = (p.order || []).map(nameOf).join(", ");
-  const path = (p.path || []).map(nameOf).join(" → ");
+  const keep = planKeep(p);
+  const path = (p.path || []).map(id => keep.has(id) ? esc(nameOf(id)) : `<span class="muted">${esc(nameOf(id))}</span>`).join(" → ");
   return `<div class="panel"><h2>Маршрут ${n}: ${esc(p.massif)} ${badge(d.level)} <span class="muted">${f1(d.overall)} з 5</span></h2>
-    <p class="muted" style="margin-top:0">Вершини: ${esc(names)}. Старт: ${esc(nameOf(p.start))}${p.roundTrip ? " (з поверненням)" : " (в один бік)"}.</p>
+    <p class="muted" style="margin-top:0">Вершини: ${esc(names)}. Старт: ${esc(nameOf(p.start))}${p.end ? (p.end === p.start ? " (з поверненням)" : ` (фініш: ${esc(nameOf(p.end))})`) : (p.roundTrip ? " (з поверненням)" : " (в один бік)")}.</p>
     <div class="metrics" style="margin-bottom:14px">
       <div class="metric"><b>${f1(t.km)} км</b><span>Довжина</span></div>
       <div class="metric"><b>+${Math.round(t.ascent)} м</b><span>Набір висоти</span></div>
@@ -1419,8 +1578,9 @@ function planCard(p, n){
       <p class="draft">Складність обчислено автоматично: фізична за найдовшим днем, решта за найскладнішою ділянкою.</p></div></div>
     <h2 style="margin-top:14px">Шлях на карті</h2>
     <div class="planmap" id="pm-${n}" data-plan="${n-1}" style="height:440px;border-radius:12px;overflow:hidden;border:1px solid #35503f"></div>
+    <div style="margin:8px 0 0"><button class="btn2" type="button" data-png="pm-${n}">Зберегти карту як зображення (PNG)</button></div>
     <div class="muted" id="pm-${n}-note" style="font-size:.85rem;margin:6px 0 14px">Лінія йде по стежках OSM, де вони є; пунктир означає прямий відрізок між точками.</div>
-    <h2 style="margin-top:14px">Шлях</h2><p style="margin-top:0">${esc(path)}</p>
+    <h2 style="margin-top:14px">Шлях</h2><p style="margin-top:0">${path}</p>
     ${profileSvg(p.profile)}
     <h2 style="margin-top:14px">По днях</h2>
     ${p.days.map((x, i) => `<div class="day"><b>День ${i + 1}</b><div>${x.from === x.to ? "Кільце від " + esc(nameOf(x.from)) : esc(nameOf(x.from)) + " → " + esc(nameOf(x.to))}<br><span class="muted">${f1(x.km)} км · +${Math.round(x.asc)} м · ${fmtH(x.hours)}</span></div></div>`).join("")}
@@ -1432,11 +1592,36 @@ async function savePlan(){
   const box = document.getElementById("saved");
   try {
     const body = { name: (document.getElementById("pname").value || "").trim(),
-      plan: { picks: [...planState.picks], options: { start: planState.start, round: planState.round, avoid: planState.avoid, dayHours: planState.dayHours }, plans: window._lastPlans } };
+      plan: { picks: [...planState.picks], options: { start: planState.start, round: planState.round, end: planState.end, avoid: planState.avoid, dayHours: planState.dayHours }, plans: window._lastPlans } };
     const r = await api("/api/plans", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
     const url = location.origin + location.pathname + "#plan/" + r.id;
     box.innerHTML = `<span class="ok">Збережено.</span> Посилання: <a class="link" href="#plan/${esc(r.id)}">${esc(url)}</a>`;
     try { await navigator.clipboard.writeText(url); box.innerHTML += ` <span class="muted">(скопійовано)</span>`; } catch (_) {}
+  } catch (e) { box.innerHTML = `<span class="err">Не вдалося зберегти (${esc(e.message)}).</span>`; }
+}
+
+// Зберегти складений маршрут в акаунт: розрахунок (дні, час, складність) іде як звичайний збережений план, лінія — як особистий маршрут
+async function saveToAccount(){
+  const box = document.getElementById("saved");
+  if (!ME) await loadMe();
+  if (!ME.loggedIn){ location.hash = "#login"; return; }
+  try {
+    const pl = await api("/api/plans", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
+      name: (document.getElementById("pname").value || "").trim(),
+      plan: { picks: [...planState.picks], options: { start: planState.start, round: planState.round, end: planState.end, avoid: planState.avoid, dayHours: planState.dayHours }, plans: window._lastPlans } }) });
+    const base = (document.getElementById("pname").value || "").trim()
+      || (nameOf(planState.start) + " → " + [...planState.picks].map(nameOf).join(", ")).slice(0, 90);
+    const plans = window._lastPlans || [], ids = [];
+    for (let i = 0; i < plans.length; i++){
+      const feats = (window._planLines || {})[String(i)];
+      if (!feats || !feats.length) continue;
+      const feature = { type: "Feature", properties: {}, geometry: { type: "MultiLineString", coordinates: feats.map(f => f.geometry.coordinates) } };
+      const r = await jsonReq("POST", "/api/my/routes", { name: plans.length > 1 ? `${base} (${i + 1})`.slice(0, 100) : base, feature, planId: pl.id });
+      if (!r.ok) throw new Error((r.data && r.data.error) || "помилка " + r.status);
+      ids.push(r.data.id);
+    }
+    if (!ids.length) throw new Error("лінія маршруту ще не готова, зачекайте завантаження карти");
+    box.innerHTML = `<span class="ok">Збережено в ваш акаунт.</span> <a class="link" href="#my/${ids[0]}">Відкрити мій маршрут →</a>`;
   } catch (e) { box.innerHTML = `<span class="err">Не вдалося зберегти (${esc(e.message)}).</span>`; }
 }
 
@@ -1600,7 +1785,7 @@ async function showEditor(slug){
   const expected = r.metrics?.distance_km;
   let netWays = null, graph = null, netError = "";
   try { info.textContent = "Завантажую мережу стежок…"; await new Promise(r => setTimeout(r, 20));
-    netWays = decodeNetwork(await api("/api/paths")); graph = buildNetworkGraph(netWays); info.textContent = "Мережу стежок завантажено (" + graph.n.toLocaleString("uk") + " вузлів)."; }
+    netWays = decodeNetwork(await api("/api/paths")); graph = buildNetworkGraph(netWays); preferMarked(graph, [trails, await api("/api/tracks").catch(() => null)]); info.textContent = "Мережу стежок завантажено (" + graph.n.toLocaleString("uk") + " вузлів)."; }
   catch(e){ netError = e.message; }
 
   try { await loadMapLib(); } catch(e){ info.textContent = "Карта недоступна: " + e.message; return; }
@@ -1608,7 +1793,7 @@ async function showEditor(slug){
   box.innerHTML = "";
   const c0 = start || peakC || [24.4, 48.4];
   const map = mapInstance = new maplibregl.Map({ container:"ed-map", style:"https://tiles.openfreemap.org/styles/liberty", center:c0, zoom: start || peakC ? 12 : 8 });
-  map.addControl(new maplibregl.NavigationControl(), "top-right");
+  map.addControl(new maplibregl.NavigationControl(), "top-right"); map.addControl(new maplibregl.FullscreenControl(), "top-right"); map.addControl(new MapModesControl(), "top-right");
   map.addControl(new maplibregl.ScaleControl({ unit:"metric" }));
   const mk = (c, color, text) => { const el = document.createElement("div"); el.style.cssText = `background:${color};color:#fff;font:600 12px sans-serif;padding:3px 7px;border-radius:12px;border:2px solid #fff;white-space:nowrap`; el.textContent = text; new maplibregl.Marker({ element:el }).setLngLat(c).addTo(map); };
   const sameSF = rp.start && rp.finish && Math.abs(rp.start.lat - rp.finish.lat) < 0.002 && Math.abs(rp.start.lon - rp.finish.lon) < 0.002;
@@ -1703,11 +1888,283 @@ async function showEditor(slug){
   };
 }
 
+/* ---------- Акаунти й особисті маршрути ---------- */
+let ME = null;
+async function jsonReq(method, url, body){
+  const r = await fetch(url, { method, credentials:"same-origin", headers: body ? { "Content-Type":"application/json" } : {}, body: body ? JSON.stringify(body) : undefined });
+  let data = null; try { data = await r.json(); } catch(e){}
+  return { ok:r.ok, status:r.status, data };
+}
+async function loadMe(){
+  try { ME = await api("/api/auth/me"); } catch(e){ ME = { loggedIn:false }; }
+  injectAuth();
+}
+function injectAuth(){
+  let box = document.getElementById("userbox");
+  if (!box){
+    box = document.createElement("div"); box.id = "userbox"; document.body.appendChild(box);
+    document.addEventListener("click", e => { if (!box.contains(e.target)) box.classList.remove("open"); });
+  }
+  const li = ME && ME.loggedIn;
+  const who = li ? esc(ME.name || ME.email) : "";
+  box.innerHTML = `<button type="button" id="ub-btn" class="${li ? "in" : ""}" aria-label="Акаунт" title="${li ? "Мій акаунт" : "Увійти або зареєструватися"}">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></button>
+    <div id="ub-menu">${li
+      ? `<div class="ub-who">${who}</div><a href="#my">Мої маршрути</a><a href="#my/done">Пройдено</a><a href="#my/reviews">Мої відгуки</a><a href="#planner">＋ Скласти маршрут</a><a href="#my/account">Налаштування акаунта</a><a href="#" id="ub-out">Вийти</a>`
+      : `<div class="ub-who">Ласкаво просимо</div><a href="#login">Увійти</a><a href="#register">Зареєструватися</a><div class="ub-hint">Після реєстрації можна створювати власні маршрути.</div>`}</div>`;
+  document.getElementById("ub-btn").onclick = e => { e.stopPropagation(); box.classList.toggle("open"); };
+  box.querySelectorAll("#ub-menu a").forEach(x => x.addEventListener("click", () => box.classList.remove("open")));
+  const out = document.getElementById("ub-out");
+  if (out) out.onclick = async e => { e.preventDefault(); await jsonReq("POST", "/api/auth/logout"); ME = { loggedIn:false }; injectAuth(); location.hash = "#"; };
+}
+
+function showLogin(mode){
+  document.title = "Вхід — Карпатські маршрути";
+  const reg = mode === "register";
+  app.innerHTML = `
+    <a class="back" href="#">← На головну</a>
+    <div class="panel" style="max-width:440px;margin:0 auto">
+      <h2 style="margin-top:0">${reg ? "Реєстрація" : "Вхід"}</h2>
+      <p class="muted" style="margin:0 0 12px">${reg ? "Після реєстрації можна створювати власні маршрути — їх бачите лише ви." : "Увійдіть, щоб бачити й створювати власні маршрути."}</p>
+      <form id="auth-form" style="display:grid;gap:10px">
+        ${reg ? `<input id="au-name" placeholder="Ім'я (необов'язково)" maxlength="60" autocomplete="nickname">` : ""}
+        <input id="au-email" type="email" placeholder="Електронна пошта" required autocomplete="email">
+        <input id="au-pass" type="password" placeholder="Пароль${reg ? " (від 8 символів)" : ""}" required minlength="${reg ? 8 : 1}" autocomplete="${reg ? "new-password" : "current-password"}">
+        <button type="submit"><b>${reg ? "Зареєструватися" : "Увійти"}</b></button>
+        <div id="au-msg" class="err"></div>
+      </form>
+      <p style="margin:12px 0 0">${reg ? `Уже є акаунт? <a href="#login">Увійти</a>` : `Немає акаунта? <a href="#register">Зареєструватися</a>`}</p>
+    </div>`;
+  document.getElementById("auth-form").onsubmit = async e => {
+    e.preventDefault();
+    const msg = document.getElementById("au-msg"); msg.textContent = "";
+    const body = { email:document.getElementById("au-email").value, password:document.getElementById("au-pass").value };
+    if (reg) body.name = document.getElementById("au-name").value;
+    const r = await jsonReq("POST", reg ? "/api/auth/register" : "/api/auth/login", body);
+    if (!r.ok){ msg.textContent = (r.data && r.data.error) || (r.status === 429 ? "Забагато запитів, зачекайте хвилину." : "Помилка " + r.status); return; }
+    await loadMe(); location.hash = "#my";
+  };
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-png]"); if (!b) return;
+  const box = document.getElementById(b.dataset.png);
+  if (!box || !box._map){ alert("Карта ще завантажується, спробуйте за мить."); return; }
+  box._map.once("idle", () => {});
+  exportMapPng(box._map, box._labels, "marshrut-" + b.dataset.png + ".png");
+});
+
+async function showMy(tab){
+  tab = tab || "routes";
+  if (!ME) await loadMe();
+  if (!ME.loggedIn){ location.hash = "#login"; return; }
+  document.title = "Мій акаунт — Карпатські маршрути";
+  app.innerHTML = `<a class="back" href="#">← На головну</a><h1 style="margin:8px 0 4px">Мій акаунт</h1><p class="muted" style="margin:0 0 12px">${esc(ME.name || ME.email)} · ваші маршрути й відгуки</p><div id="my-body"><p class="muted">Завантаження…</p></div>`;
+  await loadRoutes();
+  const [mr, dn, rv] = await Promise.all([jsonReq("GET", "/api/my/routes"), jsonReq("GET", "/api/my/done"), jsonReq("GET", "/api/my/reviews")]);
+  if (mr.status === 401){ ME = { loggedIn:false }; injectAuth(); location.hash = "#login"; return; }
+  const routes = mr.data || [], done = dn.data || [], reviews = rv.data || [];
+  const cat = new Map(allRoutes.map(r => [r.slug, r]));
+  let km = 0, gain = 0; done.forEach(d => { const r = cat.get(d.slug); if (r){ km += +r.distanceKm || 0; gain += +r.elevationGainM || 0; } });
+  const box = document.getElementById("my-body");
+  const tabs = [["routes", `Мої маршрути (${routes.length})`], ["done", `Пройдено (${done.length})`], ["reviews", `Відгуки (${reviews.length})`], ["account", "Акаунт"]];
+  const head = `<div class="metrics" style="margin-bottom:14px">
+      <div class="metric"><b>${done.length}</b><span>Пройдено маршрутів</span></div>
+      <div class="metric"><b>${num(km.toFixed(0))} км</b><span>Сумарна довжина</span></div>
+      <div class="metric"><b>+${Math.round(gain)} м</b><span>Набір висоти</span></div>
+      <div class="metric"><b>${reviews.length}</b><span>Відгуків</span></div></div>
+    <div class="row" style="margin-bottom:14px;flex-wrap:wrap">${tabs.map(([k, t]) => `<a href="#my${k === "routes" ? "" : "/" + k}" class="${k === tab ? "btn" : "btn2"}" style="text-decoration:none">${t}</a>`).join("")}</div>`;
+  let body = "";
+  if (tab === "routes"){
+    body = `<div class="row" style="margin-bottom:12px;flex-wrap:wrap"><a href="#planner" class="btn" style="text-decoration:none">＋ Скласти: база → вершини → фініш</a><a href="#my/new" class="btn2" style="text-decoration:none">Накреслити вручну</a></div>`
+      + (routes.length ? `<div class="cards">${routes.map(x => `<a class="card" href="#my/${x.id}"><h3 style="margin:0 0 4px">${esc(x.name)}</h3><span class="muted">${num((+x.km).toFixed(1))} км · ${new Date(x.createdAt + "Z").toLocaleDateString("uk-UA")}</span>${x.note ? `<p class="muted" style="margin:6px 0 0">${esc(x.note)}</p>` : ""}</a>`).join("")}</div>`
+        : `<div class="panel"><span class="muted">Власних маршрутів поки немає. Складіть маршрут у конструкторі (оберіть базу, вершини й місце фінішу) або накресліть вручну.</span></div>`);
+  } else if (tab === "done"){
+    const opts = allRoutes.slice().sort((a, b) => a.name.localeCompare(b.name, "uk")).map(r => `<option value="${esc(r.slug)}">${esc(r.name)}</option>`).join("");
+    const today = new Date().toISOString().slice(0, 10);
+    body = `<div class="panel"><h2 style="margin-top:0">Додати пройдений маршрут</h2><div class="row" style="flex-wrap:wrap"><select id="dn-route" class="tinput" style="max-width:100%"><option value="">— оберіть маршрут —</option>${opts}</select><input type="date" id="dn-date" class="tinput" style="min-width:0" max="${today}" value="${today}"><input id="dn-note" class="tinput" maxlength="500" placeholder="Нотатка (необов'язково)"><button class="btn" id="dn-add" type="button">Додати</button></div><p id="dn-msg" class="err" style="margin:8px 0 0"></p></div>`
+      + (done.length ? done.map(d => `<div class="panel" style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><div><a href="#${encodeURIComponent(d.slug)}"><b>${esc(d.name)}</b></a><br><span class="muted">${esc(d.doneAt)}${d.note ? " · " + esc(d.note) : ""}</span></div><button class="btn2" type="button" data-del-done="${esc(d.slug)}">Прибрати</button></div>`).join("")
+        : `<div class="panel"><span class="muted">Пройдених маршрутів поки немає. Позначайте їх тут або на сторінці маршруту.</span></div>`);
+  } else if (tab === "reviews"){
+    body = reviews.length ? reviews.map(v => `<div class="panel"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><a href="#${encodeURIComponent(v.slug)}"><b>${esc(v.name)}</b></a><span class="muted">${new Date(v.createdAt + "Z").toLocaleDateString("uk-UA")}</span></div>
+        <div class="muted" style="font-size:.88rem;margin-top:4px">${RATE.map(([k, l]) => `${l}: <b style="color:var(--text)">${v[k]}</b>`).join(" · ")}</div>
+        ${v.text ? `<p style="margin:8px 0 0;white-space:pre-wrap">${esc(v.text)}</p>` : ""}
+        <div class="row" style="margin-top:10px"><a class="btn2" style="text-decoration:none" href="#${encodeURIComponent(v.slug)}">Змінити</a><button class="btn2" type="button" data-del-rv="${esc(v.slug)}">Видалити</button></div></div>`).join("")
+      : `<div class="panel"><span class="muted">Відгуків поки немає. Відкрийте маршрут і залиште оцінку та відгук внизу сторінки.</span></div>`;
+  } else {
+    body = `<div class="panel"><h2 style="margin-top:0">Акаунт</h2>
+    <p class="muted" style="margin:0 0 10px">${esc(ME.email)}</p>
+    <div class="row" style="margin-bottom:12px;flex-wrap:wrap"><input id="ac-name" class="tinput" placeholder="Ім'я" maxlength="60" value="${esc(ME.name || "")}"><button type="button" class="btn2" id="ac-name-save">Зберегти ім'я</button></div>
+    <div class="row" style="margin-bottom:12px;flex-wrap:wrap"><input id="ac-old" class="tinput" type="password" placeholder="Поточний пароль" autocomplete="current-password"><input id="ac-new" class="tinput" type="password" placeholder="Новий пароль (від 8)" autocomplete="new-password"><button type="button" class="btn2" id="ac-pass-save">Змінити пароль</button></div>
+    <div class="row" style="flex-wrap:wrap"><input id="ac-del" class="tinput" type="password" placeholder="Пароль для підтвердження" autocomplete="current-password"><button type="button" class="btn2" id="ac-del-btn">Видалити акаунт і всі мої дані</button></div>
+    <p id="ac-msg" class="muted" style="margin:10px 0 0"></p>
+    <div style="margin-top:14px"><button type="button" class="btn2" id="my-logout">Вийти з акаунта</button></div></div>`;
+  }
+  box.innerHTML = head + body;
+  const $ = id => document.getElementById(id);
+  const again = () => showMy(tab);
+  if (tab === "done"){
+    $("dn-add").onclick = async () => {
+      const slug = $("dn-route").value; if (!slug){ $("dn-msg").textContent = "Оберіть маршрут."; return; }
+      const r = await jsonReq("PUT", `/api/my/done/${encodeURIComponent(slug)}`, { date:$("dn-date").value, note:$("dn-note").value });
+      if (r.ok) again(); else $("dn-msg").textContent = (r.data && r.data.error) || "Помилка " + r.status;
+    };
+    box.querySelectorAll("[data-del-done]").forEach(b => b.onclick = async () => { await jsonReq("DELETE", `/api/my/done/${encodeURIComponent(b.dataset.delDone)}`); again(); });
+  }
+  if (tab === "reviews")
+    box.querySelectorAll("[data-del-rv]").forEach(b => b.onclick = async () => { if (!confirm("Видалити відгук?")) return; await jsonReq("DELETE", `/api/my/reviews/${encodeURIComponent(b.dataset.delRv)}`); again(); });
+  if (tab === "account"){
+    const acMsg = (t, bad) => { const m = $("ac-msg"); m.textContent = t; m.className = bad ? "err" : "muted"; };
+    $("ac-name-save").onclick = async () => {
+      const r = await jsonReq("POST", "/api/auth/profile", { name:$("ac-name").value });
+      if (r.ok){ await loadMe(); acMsg("Ім'я збережено."); } else acMsg((r.data && r.data.error) || "Помилка " + r.status, true);
+    };
+    $("ac-pass-save").onclick = async () => {
+      const r = await jsonReq("POST", "/api/auth/password", { password:$("ac-old").value, name:$("ac-new").value });
+      if (r.ok){ $("ac-old").value = $("ac-new").value = ""; acMsg("Пароль змінено."); } else acMsg((r.data && r.data.error) || "Помилка " + r.status, true);
+    };
+    $("ac-del-btn").onclick = async () => {
+      if (!confirm("Видалити акаунт, маршрути й відгуки? Це незворотно.")) return;
+      const r = await jsonReq("POST", "/api/auth/delete", { password:$("ac-del").value });
+      if (r.ok){ ME = { loggedIn:false }; injectAuth(); location.hash = "#"; } else acMsg((r.data && r.data.error) || "Помилка " + r.status, true);
+    };
+    $("my-logout").onclick = async () => { await jsonReq("POST", "/api/auth/logout"); ME = { loggedIn:false }; injectAuth(); location.hash = "#"; };
+  }
+}
+
+async function showMyRoute(id){
+  if (!ME) await loadMe();
+  if (!ME.loggedIn){ location.hash = "#login"; return; }
+  app.innerHTML = `<a class="back" href="#my">← Мої маршрути</a><div id="mr-head"></div><div id="mr-map" style="height:520px;border-radius:12px;overflow:hidden;margin-top:12px"></div>`;
+  const r = await jsonReq("GET", "/api/my/routes/" + encodeURIComponent(id));
+  if (!r.ok){ document.getElementById("mr-head").innerHTML = `<p class="err">Маршрут не знайдено.</p>`; return; }
+  const m = r.data;
+  document.title = m.name + " — Мої маршрути";
+  document.getElementById("mr-head").innerHTML = `<h1 style="margin:8px 0 4px">${esc(m.name)}</h1>
+    <p class="muted" style="margin:0">${num((+m.km).toFixed(1))} км${m.note ? " · " + esc(m.note) : ""}</p>
+    ${m.feature.properties && m.feature.properties.planId ? `<p style="margin:8px 0 0"><a href="#plan/${esc(m.feature.properties.planId)}">Розрахунок: дні, час, складність →</a></p>` : ""}
+    <div style="display:flex;gap:8px;margin-top:10px"><button type="button" id="mr-dl">Завантажити GeoJSON</button><button type="button" id="mr-png">Зберегти як зображення</button><button type="button" id="mr-del">Видалити</button></div>`;
+  document.getElementById("mr-dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(m.feature)], { type:"application/geo+json" })); a.download = "route-" + m.id + ".geojson"; a.click(); };
+  document.getElementById("mr-del").onclick = async () => {
+    if (!confirm("Видалити цей маршрут?")) return;
+    const d = await jsonReq("DELETE", "/api/my/routes/" + encodeURIComponent(id));
+    if (d.ok) location.hash = "#my"; else alert("Не вдалося видалити (" + d.status + ")");
+  };
+  try { await loadMapLib(); } catch(e){ return; }
+  const coords = m.feature.geometry.coordinates.flat();
+  const mrLabels = [{ lngLat:coords[0], text:"Старт", color:"#27358f" }, { lngLat:coords[coords.length - 1], text:"Фініш", color:"#222" }];
+  const map = mapInstance = new maplibregl.Map({ container:"mr-map", style:"https://tiles.openfreemap.org/styles/liberty", center:coords[0], zoom:11, canvasContextAttributes:{ preserveDrawingBuffer:true } });
+  map.addControl(new maplibregl.NavigationControl(), "top-right"); map.addControl(new maplibregl.FullscreenControl(), "top-right"); map.addControl(new MapModesControl(), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit:"metric" }));
+  map.on("load", () => {
+    map.addSource("r", { type:"geojson", data:m.feature });
+    map.addLayer({ id:"r-c", type:"line", source:"r", paint:{ "line-color":"#fff", "line-width":7 } });
+    map.addLayer({ id:"r-l", type:"line", source:"r", paint:{ "line-color":"#e0541d", "line-width":4 } });
+    const b = new maplibregl.LngLatBounds(); coords.forEach(c => b.extend(c)); map.fitBounds(b, { padding:60, animate:false });
+  });
+  document.getElementById("mr-png").onclick = () => exportMapPng(map, mrLabels, "route-" + m.id + ".png");
+}
+
+async function showMyDraw(){
+  if (!ME) await loadMe();
+  if (!ME.loggedIn){ location.hash = "#login"; return; }
+  document.title = "Новий маршрут — Карпатські маршрути";
+  app.innerHTML = `
+    <a class="back" href="#my">← Мої маршрути</a>
+    <h1 style="margin:8px 0 4px">Новий маршрут</h1>
+    <p class="muted" style="margin:0 0 12px">Клацайте по карті — точки з'єднуються лінією (за можливості по стежках OSM). Клік по вершині ▲ додає її точку. Збережений маршрут бачите лише ви.</p>
+    <div class="panel">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+        <input id="md-name" placeholder="Назва маршруту" maxlength="100" style="min-width:240px">
+        <label><input type="checkbox" id="md-snap" checked> Притягувати до стежок OSM</label>
+        <button id="md-undo" type="button">Скасувати точку</button>
+        <button id="md-clear" type="button">Очистити</button>
+        <button id="md-save" type="button"><b>Зберегти</b></button>
+      </div>
+      <input id="md-note" placeholder="Нотатка (необов'язково)" maxlength="1000" style="width:100%;margin-top:8px">
+      <p id="md-info" class="muted" style="margin:10px 0 0">Завантаження карти…</p>
+    </div>
+    <div id="md-map" style="height:620px;border-radius:12px;overflow:hidden;margin-top:12px"></div>`;
+  const info = document.getElementById("md-info");
+  const [pk, netRaw] = await Promise.all([
+    api("/api/graph").catch(() => null),
+    api("/api/paths").catch(() => null)
+  ]);
+  let graph = null;
+  try { if (netRaw){ graph = buildNetworkGraph(decodeNetwork(netRaw)); preferMarked(graph, [await api("/api/trails").catch(() => null), await api("/api/tracks").catch(() => null)]); } } catch(e){}
+  try { await loadMapLib(); } catch(e){ info.textContent = "Карта недоступна: " + e.message; return; }
+  const map = mapInstance = new maplibregl.Map({ container:"md-map", style:"https://tiles.openfreemap.org/styles/liberty", center:[24.4, 48.4], zoom:8 });
+  map.addControl(new maplibregl.NavigationControl(), "top-right"); map.addControl(new maplibregl.FullscreenControl(), "top-right"); map.addControl(new MapModesControl(), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit:"metric" }));
+  const pts = [], legs = [];
+  const total = () => legs.reduce((s, l) => s + l.coords.reduce((t, c, i) => i ? t + haverKm(l.coords[i-1], c) : t, 0), 0);
+  const refresh = () => {
+    if (!map.getSource("md-line")) return;
+    map.getSource("md-line").setData({ type:"Feature", geometry:{ type:"MultiLineString", coordinates:legs.map(l => l.coords) }, properties:{} });
+    map.getSource("md-pts").setData({ type:"FeatureCollection", features:pts.map((c, i) => ({ type:"Feature", properties:{ n:i+1 }, geometry:{ type:"Point", coordinates:c } })) });
+    info.innerHTML = `Точок: <b>${pts.length}</b> · довжина <b>${num(total().toFixed(1))} км</b>`
+      + (legs.length ? ` · по стежках OSM: ${legs.filter(l => l.snapped).length} з ${legs.length} ділянок` : "")
+      + (graph ? "" : `<br><span class="muted">Мережу стежок не завантажено — лінії будуть прямими.</span>`);
+  };
+  const addLeg = (a, b) => {
+    let coords = [a, b], snapped = false;
+    if (graph && document.getElementById("md-snap").checked){
+      const j = nearestNode(graph, b, 2);
+      let i = j >= 0 ? nearestNode(graph, a, 3, graph.comp[j]) : -1;
+      if (i < 0) i = nearestNode(graph, a, 2);
+      if (i >= 0 && j >= 0 && i !== j){
+        const direct = haverKm(a, b), p = shortestPath(graph, i, j, direct * 2 + 0.3);
+        if (p){
+          const pathKm = p.reduce((t, c, k) => k ? t + haverKm(p[k-1], c) : t, 0);
+          if (pathKm <= direct * 2 + 0.3){ coords = [a, ...p, b]; snapped = true; }
+        }
+      }
+    }
+    legs.push({ coords, snapped });
+  };
+  const addPoint = c => { c = [+c[0].toFixed(5), +c[1].toFixed(5)]; if (pts.length) addLeg(pts[pts.length-1], c); pts.push(c); refresh(); };
+  const peakFeatures = ((pk && pk.nodes) || []).filter(n => n.kind === "peak" && n.coordinates && n.coordinates.lat != null)
+    .map(n => ({ type:"Feature", properties:{ name:n.name, ele:n.elevation_m || "" }, geometry:{ type:"Point", coordinates:[n.coordinates.lon, n.coordinates.lat] } }));
+  map.on("load", () => {
+    map.addSource("md-peaks", { type:"geojson", data:{ type:"FeatureCollection", features:peakFeatures } });
+    map.addLayer({ id:"md-peaks", type:"circle", source:"md-peaks", paint:{ "circle-radius":5, "circle-color":"#b3342a", "circle-stroke-color":"#fff", "circle-stroke-width":1.5 } });
+    map.addLayer({ id:"md-peaks-l", type:"symbol", source:"md-peaks", minzoom:10, layout:{ "text-field":["get","name"], "text-size":11, "text-offset":[0,1.1], "text-anchor":"top", "text-font":["Noto Sans Regular"] }, paint:{ "text-color":"#7a1f18", "text-halo-color":"#fff", "text-halo-width":1.5 } });
+    map.addSource("md-line", { type:"geojson", data:{ type:"FeatureCollection", features:[] } });
+    map.addLayer({ id:"md-casing", type:"line", source:"md-line", paint:{ "line-color":"#fff", "line-width":7 } });
+    map.addLayer({ id:"md-line", type:"line", source:"md-line", paint:{ "line-color":"#e0541d", "line-width":4 } });
+    map.addSource("md-pts", { type:"geojson", data:{ type:"FeatureCollection", features:[] } });
+    map.addLayer({ id:"md-pts", type:"circle", source:"md-pts", paint:{ "circle-radius":5, "circle-color":"#fff", "circle-stroke-color":"#e0541d", "circle-stroke-width":2 } });
+    refresh();
+  });
+  map.on("click", e => {
+    const hit = map.getLayer("md-peaks") ? map.queryRenderedFeatures(e.point, { layers:["md-peaks"] })[0] : null;
+    addPoint(hit ? hit.geometry.coordinates.slice() : [e.lngLat.lng, e.lngLat.lat]);
+  });
+  document.getElementById("md-undo").onclick = () => { pts.pop(); legs.pop(); refresh(); };
+  document.getElementById("md-clear").onclick = () => { pts.length = 0; legs.length = 0; refresh(); };
+  document.getElementById("md-save").onclick = async () => {
+    const name = document.getElementById("md-name").value.trim();
+    if (!name) return alert("Вкажіть назву маршруту.");
+    if (legs.length < 1) return alert("Поставте щонайменше 2 точки на карті.");
+    const coords = legs.flatMap((l, i) => i ? l.coords.slice(1) : l.coords);
+    const feature = { type:"Feature", properties:{}, geometry:{ type:"MultiLineString", coordinates:[coords] } };
+    const r = await jsonReq("POST", "/api/my/routes", { name, note:document.getElementById("md-note").value, feature });
+    if (r.status === 401){ ME = { loggedIn:false }; injectAuth(); location.hash = "#login"; return; }
+    if (!r.ok) return alert((r.data && r.data.error) || "Не вдалося зберегти (" + r.status + ")");
+    location.hash = "#my/" + r.data.id;
+  };
+}
+
 function route(){
   const slug = decodeURIComponent(location.hash.slice(1));
   window.scrollTo(0,0);
   if (mapInstance){ mapInstance.remove(); mapInstance = null; }
   (window._planMaps || []).forEach(m => { try { m.remove(); } catch(e){} }); window._planMaps = [];
+  if (slug === "login") return showLogin("login");
+  if (slug === "register") return showLogin("register");
+  if (slug === "my" || slug === "my/done" || slug === "my/reviews" || slug === "my/account") return showMy(slug === "my" ? "routes" : slug.slice(3));
+  if (slug === "my/new") return showMyDraw();
+  if (slug.startsWith("my/")) return showMyRoute(slug.slice(3));
   if (slug === "planner") return showPlanner();
   if (slug.startsWith("plan/")) return showSavedPlan(slug.slice(5));
   if (!slug) return showHome();
@@ -1715,7 +2172,7 @@ function route(){
   if (slug === "peaks") return showPeaks();
   if (slug === "places") return showPlaces();
   if (slug === "editor" || slug.startsWith("editor/")){
-    if (!IS_ADMIN){ app.innerHTML = `<a class="back" href="#">← На головну</a><div class="panel"><h2>Редактор недоступний</h2><p class="muted">Креслення треків поки що вимкнено для відвідувачів. Згодом з'явиться можливість створювати власні маршрути після реєстрації.</p></div>`; return; }
+    if (!IS_ADMIN){ app.innerHTML = `<a class="back" href="#">← На головну</a><div class="panel"><h2>Редактор недоступний</h2><p class="muted">Креслення треків поки що вимкнено для відвідувачів. Власні маршрути можна створювати після реєстрації: <a href="#register">Зареєструватися</a> · <a href="#login">Увійти</a>.</p></div>`; return; }
     return showEditor(slug === "editor" ? "" : slug.slice(7));
   }
   if (slug === "map") return showMap();
@@ -1728,6 +2185,7 @@ function route(){
   showRoute(slug);
 }
 window.addEventListener("hashchange", route);
+loadMe();
 route();
 </script>
 </body>

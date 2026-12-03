@@ -787,7 +787,10 @@
       "kind": "peak",
       "massif": "Чивчини",
       "elevation_m": 1766,
-      "coordinates": null,
+      "coordinates": {
+        "lat": 47.86489,
+        "lon": 24.71078
+      },
       "overnight": false,
       "restriction": {
         "level": "medium",
@@ -797,7 +800,8 @@
       "routes": [
         "chyvchyn-from-shybene"
       ],
-      "note": null
+      "note": null,
+      "coordinates_source": "karpaty.rocks"
     },
     {
       "id": "pk_menchul",

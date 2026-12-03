@@ -85,6 +85,7 @@
   function plan(G, opts) {
     opts = opts || {};
     var roundTrip = opts.roundTrip !== false;
+    var endOpt = opts.end || null;   // власний фініш (інша база); якщо задано, має перевагу над roundTrip
     var dayHours = opts.dayHours || 8;
     var stopFactor = opts.stopFactor || 1.25;
     var result = { plans: [], noData: [], tooMany: [], missing: [], blocked: [] };
@@ -124,6 +125,8 @@
       var spCache = {};
       function sp(id) { return spCache[id] || (spCache[id] = dijkstra(G, id)); }
 
+      // Куди закінчуємо: власний фініш у цій частині графа, або старт (коло), або на останній вершині (null)
+      function finishOf(s) { return endOpt && G.comp[endOpt] == cid ? endOpt : (endOpt ? null : (roundTrip ? s : null)); }
       var best = null, perms = opts.fixedOrder ? [sel] : permutations(sel);
       starts.forEach(function (s) {
         perms.forEach(function (order) {
@@ -132,8 +135,9 @@
             var d = sp(cur).dist[order[i]];
             if (!isFinite(d)) ok = false; else { total += d; cur = order[i]; }
           }
-          if (ok && roundTrip) {
-            var back = sp(cur).dist[s];
+          var fin = finishOf(s);
+          if (ok && fin && fin !== cur) {
+            var back = sp(cur).dist[fin];
             if (!isFinite(back)) ok = false; else total += back;
           }
           // однакова тривалість: надаємо перевагу меншій кількості кроків
@@ -144,7 +148,8 @@
 
       // повний список кроків
       var seq = [best.start].concat(best.order), steps = [], legs = [];
-      if (roundTrip) seq.push(best.start);
+      var finNode = finishOf(best.start);
+      if (finNode && finNode !== seq[seq.length - 1]) seq.push(finNode);
       for (var i = 0; i < seq.length - 1; i++) {
         var ps = pathSteps(sp(seq[i]), seq[i], seq[i + 1]);
         legs.push({ from: seq[i], to: seq[i + 1], steps: ps });
@@ -231,7 +236,7 @@
 
       result.plans.push({
         massif: G.nodes[best.order[0]].massif,
-        start: best.start, order: best.order, roundTrip: roundTrip,
+        start: best.start, order: best.order, roundTrip: roundTrip, end: seq[seq.length - 1],
         legs: legs, steps: steps, days: days, profile: profile, warnings: warnings,
         totals: { km: km, ascent: asc, descent: desc, naismithHours: hours, hoursWithStops: hours * stopFactor, days: days.length },
         difficulty: { scores: scores, overall: overall, level: levelOf(overall) }
@@ -243,7 +248,7 @@
   // компактний зліпок для збереження на сервері
   function serialize(G, p) {
     return {
-      massif: p.massif, start: p.start, order: p.order, roundTrip: p.roundTrip, totals: p.totals, difficulty: p.difficulty,
+      massif: p.massif, start: p.start, order: p.order, roundTrip: p.roundTrip, end: p.end, totals: p.totals, difficulty: p.difficulty,
       days: p.days.map(function (d) { return { from: d.from, to: d.to, km: d.km, asc: d.asc, desc: d.desc, hours: d.hours }; }),
       legs: p.legs.map(function (l) { return { from: l.from, to: l.to, km: l.km, asc: l.asc, desc: l.desc, time: l.time }; }),
       path: [p.start].concat(p.steps.map(function (s) { return s.to; })),

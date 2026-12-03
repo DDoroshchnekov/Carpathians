@@ -7,6 +7,11 @@ using System.Xml.Linq;
 using System.Text.Json.Nodes;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Caching.Memory;
+using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.Cookies;
+using Microsoft.AspNetCore.DataProtection;
+using Microsoft.AspNetCore.HttpOverrides;
+using System.Security.Claims;
 
 // ContentRoot = папка зі збіркою (де лежить wwwroot), а не поточна папка процесу: так службі з будь-яким WorkingDirectory знайти сайт
 var builder = WebApplication.CreateBuilder(new WebApplicationOptions { Args = args, ContentRootPath = AppContext.BaseDirectory });
@@ -22,10 +27,27 @@ Directory.CreateDirectory(dataDir);
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlite($"Data Source={Path.Combine(dataDir, "app.db")}"));
 
+// Ключі шифрування cookie зберігаємо в папці даних (інакше після перезапуску всіх розлогінить)
+builder.Services.AddDataProtection().PersistKeysToFileSystem(new DirectoryInfo(Path.Combine(dataDir, "keys"))).SetApplicationName("carpathians");
+builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme).AddCookie(o =>
+{
+    o.Cookie.Name = "carp_auth";
+    o.Cookie.HttpOnly = true;
+    o.Cookie.SameSite = SameSiteMode.Lax;
+    o.Cookie.SecurePolicy = CookieSecurePolicy.SameAsRequest;
+    o.ExpireTimeSpan = TimeSpan.FromDays(30);
+    o.SlidingExpiration = true;
+    o.Events.OnRedirectToLogin = c => { c.Response.StatusCode = 401; return Task.CompletedTask; };
+    o.Events.OnRedirectToAccessDenied = c => { c.Response.StatusCode = 403; return Task.CompletedTask; };
+});
 builder.Services.AddMemoryCache();
 builder.Services.AddHttpClient();
 
 var app = builder.Build();
+
+// Проксі передає схему (https): потрібно, щоб cookie отримала прапорець Secure. Адресу клієнта (X-Forwarded-For) навмисно НЕ чіпаємо,
+// бо на ній тримається перевірка loopback для POST /api/tracks.
+app.UseForwardedHeaders(new ForwardedHeadersOptions { ForwardedHeaders = ForwardedHeaders.XForwardedProto });
 
 // При старті: створити БД (якщо її ще немає) і завантажити в неї маршрути з data/routes
 using (var scope = app.Services.CreateScope())
@@ -66,6 +88,40 @@ using (var scope = app.Services.CreateScope())
     // Якщо таблиця Places створена раніше без колонки Confirmed, додаємо її
     try { db.Database.ExecuteSqlRaw(@"ALTER TABLE ""Places"" ADD COLUMN ""Confirmed"" INTEGER NOT NULL DEFAULT 1"); } catch { /* колонка вже є */ }
     db.Database.ExecuteSqlRaw(@"CREATE UNIQUE INDEX IF NOT EXISTS ""IX_Places_Slug"" ON ""Places"" (""Slug"")");
+    db.Database.ExecuteSqlRaw(@"CREATE TABLE IF NOT EXISTS ""Users"" (
+        ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_Users"" PRIMARY KEY AUTOINCREMENT,
+        ""Email"" TEXT NOT NULL,
+        ""PasswordHash"" TEXT NOT NULL,
+        ""DisplayName"" TEXT NULL,
+        ""CreatedAt"" TEXT NOT NULL)");
+    db.Database.ExecuteSqlRaw(@"CREATE UNIQUE INDEX IF NOT EXISTS ""IX_Users_Email"" ON ""Users"" (""Email"")");
+    db.Database.ExecuteSqlRaw(@"CREATE TABLE IF NOT EXISTS ""UserRoutes"" (
+        ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_UserRoutes"" PRIMARY KEY AUTOINCREMENT,
+        ""UserId"" INTEGER NOT NULL,
+        ""Name"" TEXT NOT NULL,
+        ""Note"" TEXT NULL,
+        ""Json"" TEXT NOT NULL,
+        ""Km"" REAL NOT NULL,
+        ""CreatedAt"" TEXT NOT NULL)");
+    db.Database.ExecuteSqlRaw(@"CREATE INDEX IF NOT EXISTS ""IX_UserRoutes_UserId"" ON ""UserRoutes"" (""UserId"")");
+    db.Database.ExecuteSqlRaw(@"CREATE TABLE IF NOT EXISTS ""DoneRoutes"" (
+        ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_DoneRoutes"" PRIMARY KEY AUTOINCREMENT,
+        ""UserId"" INTEGER NOT NULL,
+        ""Slug"" TEXT NOT NULL,
+        ""DoneAt"" TEXT NOT NULL,
+        ""Note"" TEXT NULL)");
+    db.Database.ExecuteSqlRaw(@"CREATE UNIQUE INDEX IF NOT EXISTS ""IX_DoneRoutes_UserId_Slug"" ON ""DoneRoutes"" (""UserId"", ""Slug"")");
+    db.Database.ExecuteSqlRaw(@"CREATE TABLE IF NOT EXISTS ""Reviews"" (
+        ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_Reviews"" PRIMARY KEY AUTOINCREMENT,
+        ""UserId"" INTEGER NOT NULL,
+        ""Slug"" TEXT NOT NULL,
+        ""Scenery"" INTEGER NOT NULL,
+        ""TrailCondition"" INTEGER NOT NULL,
+        ""Crowdedness"" INTEGER NOT NULL,
+        ""SafetyFeeling"" INTEGER NOT NULL,
+        ""Text"" TEXT NULL,
+        ""CreatedAt"" TEXT NOT NULL)");
+    db.Database.ExecuteSqlRaw(@"CREATE UNIQUE INDEX IF NOT EXISTS ""IX_Reviews_UserId_Slug"" ON ""Reviews"" (""UserId"", ""Slug"")");
     RouteImporter.Import(db, routesDir);
     PeakImporter.Import(db, Path.Combine(dataDir, "peaks", "peaks-catalog.json"));
     PlaceImporter.Import(db, Path.Combine(dataDir, "peaks", "places-catalog.json"));
@@ -73,6 +129,7 @@ using (var scope = app.Services.CreateScope())
 
 app.UseDefaultFiles();   // index.html як головна сторінка
 app.UseStaticFiles();    // файли з папки wwwroot
+app.UseAuthentication();
 
 // /admin/ відкриває той самий сайт (редактор треків: /admin/#editor/<slug>); пароль на цей шлях і на POST /api/tracks ставить сервер
 app.MapGet("/admin", () => Results.Redirect("/admin/"));
@@ -358,13 +415,13 @@ Directory.CreateDirectory(tracksDir);
 double TrackKm(List<List<double[]>> segs) =>
     segs.Sum(s => s.Zip(s.Skip(1), (a, b) => DistKm(a[1], a[0], b[1], b[0])).Sum());
 
-object TrackFeature(string slug, string name, string level)
+object TrackFeature(string slug, string name, string? level, bool inCatalog = true)
 {
     var segs = tracks[slug];
     return new
     {
         type = "Feature",
-        properties = new { slug, name, level, trackKm = Math.Round(TrackKm(segs), 1) },
+        properties = new { slug, name, level, inCatalog, trackKm = Math.Round(TrackKm(segs), 1) },
         geometry = new { type = "MultiLineString", coordinates = segs }
     };
 }
@@ -395,7 +452,11 @@ app.MapGet("/api/route-points", () =>
 app.MapGet("/api/tracks", async (AppDbContext db) =>
 {
     var info = await db.Routes.AsNoTracking().Select(r => new { r.Slug, r.Name, r.OverallLevel }).ToListAsync();
-    var features = info.Where(r => tracks.ContainsKey(r.Slug)).Select(r => TrackFeature(r.Slug, r.Name, r.OverallLevel)).ToList();
+    // Показуємо ВСІ накреслені треки, навіть якщо маршруту з таким slug уже немає в каталозі (його могли прибрати зі списку)
+    var known = info.ToDictionary(r => r.Slug);
+    var features = tracks.Keys.OrderBy(k => k).Select(k => known.TryGetValue(k, out var r)
+        ? TrackFeature(k, r.Name, r.OverallLevel, true)
+        : TrackFeature(k, k.Replace('-', ' '), null, false)).ToList();
     return Results.Ok(new { type = "FeatureCollection", features });
 });
 
@@ -520,19 +581,20 @@ app.MapGet("/api/routes/{slug}/ratings", async (string slug, AppDbContext db) =>
         .FirstOrDefaultAsync();
     if (routeId is null) return Results.NotFound();
 
-    var ratings = await db.Ratings
-        .AsNoTracking()
-        .Where(r => r.RouteId == routeId.Value)
-        .ToListAsync();
+    // Анонімні оцінки + відгуки зареєстрованих користувачів рахуються разом
+    var ratings = (await db.Ratings.AsNoTracking().Where(r => r.RouteId == routeId.Value).ToListAsync())
+        .Select(r => new[] { r.Scenery, r.TrailCondition, r.Crowdedness, r.SafetyFeeling }).ToList();
+    ratings.AddRange((await db.Reviews.AsNoTracking().Where(r => r.Slug == slug).ToListAsync())
+        .Select(r => new[] { r.Scenery, r.TrailCondition, r.Crowdedness, r.SafetyFeeling }));
     if (ratings.Count == 0)
         return Results.Ok(new RatingSummary(0, 0, 0, 0, 0));
 
     return Results.Ok(new RatingSummary(
         ratings.Count,
-        Math.Round(ratings.Average(r => r.Scenery), 1),
-        Math.Round(ratings.Average(r => r.TrailCondition), 1),
-        Math.Round(ratings.Average(r => r.Crowdedness), 1),
-        Math.Round(ratings.Average(r => r.SafetyFeeling), 1)));
+        Math.Round(ratings.Average(r => r[0]), 1),
+        Math.Round(ratings.Average(r => r[1]), 1),
+        Math.Round(ratings.Average(r => r[2]), 1),
+        Math.Round(ratings.Average(r => r[3]), 1)));
 });
 
 // Додати оцінку
@@ -614,6 +676,319 @@ app.MapGet("/api/plans/{id}", async (string id, AppDbContext db) =>
         ["plan"] = JsonNode.Parse(p.Json)
     };
     return Results.Content(obj.ToJsonString(), "application/json");
+});
+
+// ---------- Реєстрація, вхід і особисті маршрути ----------
+
+static string HashPassword(string password)
+{
+    var salt = RandomNumberGenerator.GetBytes(16);
+    var hash = Rfc2898DeriveBytes.Pbkdf2(password, salt, 120_000, HashAlgorithmName.SHA256, 32);
+    return $"v1.120000.{Convert.ToBase64String(salt)}.{Convert.ToBase64String(hash)}";
+}
+static bool VerifyPassword(string password, string stored)
+{
+    var parts = stored.Split('.');
+    if (parts.Length != 4 || parts[0] != "v1" || !int.TryParse(parts[1], out var iter)) return false;
+    var salt = Convert.FromBase64String(parts[2]);
+    var expected = Convert.FromBase64String(parts[3]);
+    var actual = Rfc2898DeriveBytes.Pbkdf2(password, salt, iter, HashAlgorithmName.SHA256, expected.Length);
+    return CryptographicOperations.FixedTimeEquals(actual, expected);
+}
+static async Task SignInUser(HttpContext ctx, UserEntity u)
+{
+    var id = new ClaimsIdentity(new[] { new Claim(ClaimTypes.NameIdentifier, u.Id.ToString()), new Claim(ClaimTypes.Name, u.DisplayName ?? u.Email) },
+        CookieAuthenticationDefaults.AuthenticationScheme);
+    await ctx.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, new ClaimsPrincipal(id), new AuthenticationProperties { IsPersistent = true });
+}
+static int? CurrentUserId(HttpContext ctx) =>
+    int.TryParse(ctx.User.FindFirstValue(ClaimTypes.NameIdentifier), out var id) ? id : null;
+
+app.MapPost("/api/auth/register", async (AuthInput input, HttpContext ctx, AppDbContext db) =>
+{
+    var email = (input.Email ?? "").Trim().ToLowerInvariant();
+    var password = input.Password ?? "";
+    var name = (input.Name ?? "").Trim();
+    if (name.Length > 60) name = name[..60];
+    if (email.Length > 120 || !Regex.IsMatch(email, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
+        return Results.BadRequest(new { error = "Вкажіть коректну електронну адресу." });
+    if (password.Length < 8 || password.Length > 100)
+        return Results.BadRequest(new { error = "Пароль має містити від 8 до 100 символів." });
+    if (await db.Users.AnyAsync(u => u.Email == email))
+        return Results.Conflict(new { error = "Користувач із такою адресою вже зареєстрований." });
+    var user = new UserEntity { Email = email, PasswordHash = HashPassword(password), DisplayName = string.IsNullOrEmpty(name) ? null : name, CreatedAt = DateTime.UtcNow };
+    db.Users.Add(user);
+    try { await db.SaveChangesAsync(); }
+    catch (DbUpdateException) { return Results.Conflict(new { error = "Користувач із такою адресою вже зареєстрований." }); }
+    await SignInUser(ctx, user);
+    return Results.Ok(new { email = user.Email, name = user.DisplayName });
+});
+
+app.MapPost("/api/auth/login", async (AuthInput input, HttpContext ctx, AppDbContext db, IMemoryCache cache) =>
+{
+    var email = (input.Email ?? "").Trim().ToLowerInvariant();
+    var key = "loginfail:" + email;
+    var fails = cache.TryGetValue(key, out int f) ? f : 0;
+    if (fails >= 5) return Results.Json(new { error = "Забагато невдалих спроб. Спробуйте за 10 хвилин." }, statusCode: 429);
+    var user = await db.Users.FirstOrDefaultAsync(u => u.Email == email);
+    // Перевірку пароля робимо навіть для неіснуючої адреси, щоб час відповіді не видавав, чи є така адреса
+    var ok = VerifyPassword(input.Password ?? "", user?.PasswordHash ?? "v1.120000.AAAAAAAAAAAAAAAAAAAAAA==.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=");
+    if (user is null || !ok)
+    {
+        cache.Set(key, fails + 1, TimeSpan.FromMinutes(10));
+        return Results.Json(new { error = "Невірна адреса або пароль." }, statusCode: 401);
+    }
+    cache.Remove(key);
+    await SignInUser(ctx, user);
+    return Results.Ok(new { email = user.Email, name = user.DisplayName });
+});
+
+app.MapPost("/api/auth/logout", async (HttpContext ctx) =>
+{
+    await ctx.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+    return Results.Ok(new { ok = true });
+});
+
+app.MapGet("/api/auth/me", async (HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.Ok(new { loggedIn = false });
+    var u = await db.Users.AsNoTracking().FirstOrDefaultAsync(x => x.Id == uid);
+    return u is null ? Results.Ok(new { loggedIn = false }) : Results.Ok(new { loggedIn = true, email = u.Email, name = u.DisplayName });
+});
+
+app.MapGet("/api/my/routes", async (HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var list = await db.UserRoutes.AsNoTracking().Where(r => r.UserId == uid).OrderByDescending(r => r.CreatedAt)
+        .Select(r => new { r.Id, r.Name, r.Note, r.Km, r.CreatedAt }).ToListAsync();
+    return Results.Ok(list);
+});
+
+app.MapGet("/api/my/routes/{id:int}", async (int id, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var r = await db.UserRoutes.AsNoTracking().FirstOrDefaultAsync(x => x.Id == id && x.UserId == uid);   // чужий маршрут = 404
+    if (r is null) return Results.NotFound();
+    var obj = new JsonObject { ["id"] = r.Id, ["name"] = r.Name, ["note"] = r.Note, ["km"] = r.Km, ["createdAt"] = r.CreatedAt.ToString("o"), ["feature"] = JsonNode.Parse(r.Json) };
+    return Results.Content(obj.ToJsonString(), "application/json");
+});
+
+app.MapPost("/api/my/routes", async (MyRouteInput input, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var name = (input.Name ?? "").Trim();
+    if (name.Length == 0) return Results.BadRequest(new { error = "Вкажіть назву маршруту." });
+    if (name.Length > 100) name = name[..100];
+    var note = (input.Note ?? "").Trim();
+    if (note.Length > 1000) note = note[..1000];
+    if (await db.UserRoutes.CountAsync(r => r.UserId == uid) >= 50)
+        return Results.BadRequest(new { error = "Ліміт: до 50 особистих маршрутів. Видаліть непотрібні." });
+    var raw = input.Feature.GetRawText();
+    if (raw.Length > 300_000) return Results.BadRequest(new { error = "Маршрут завеликий." });
+    JsonNode? geom;
+    try { geom = JsonNode.Parse(raw)?["geometry"]; } catch { return Results.BadRequest(new { error = "Некоректний JSON." }); }
+    var type = geom?["type"]?.GetValue<string>();
+    var coords = geom?["coordinates"]?.AsArray();
+    if (coords is null || (type != "LineString" && type != "MultiLineString"))
+        return Results.BadRequest(new { error = "Потрібна лінія маршруту (LineString або MultiLineString)." });
+    var lines = new List<List<double[]>>();
+    try
+    {
+        if (type == "LineString") lines.Add(coords.Select(p => new[] { p![0]!.GetValue<double>(), p[1]!.GetValue<double>() }).ToList());
+        else foreach (var l in coords) lines.Add(l!.AsArray().Select(p => new[] { p![0]!.GetValue<double>(), p[1]!.GetValue<double>() }).ToList());
+    }
+    catch { return Results.BadRequest(new { error = "Некоректні координати." }); }
+    lines = lines.Where(l => l.Count > 1).ToList();
+    if (lines.Count == 0) return Results.BadRequest(new { error = "Маршрут порожній: поставте щонайменше 2 точки." });
+    if (lines.Any(l => l.Any(c => c[0] < 20 || c[0] > 27 || c[1] < 47 || c[1] > 50)))
+        return Results.BadRequest(new { error = "Точки поза межами Карпат." });
+    double km = 0;
+    foreach (var l in lines)
+        for (var i = 1; i < l.Count; i++)
+        {
+            var dLat = (l[i][1] - l[i - 1][1]) * Math.PI / 180; var dLon = (l[i][0] - l[i - 1][0]) * Math.PI / 180;
+            var a = Math.Sin(dLat / 2) * Math.Sin(dLat / 2) + Math.Cos(l[i - 1][1] * Math.PI / 180) * Math.Cos(l[i][1] * Math.PI / 180) * Math.Sin(dLon / 2) * Math.Sin(dLon / 2);
+            km += 6371 * 2 * Math.Atan2(Math.Sqrt(a), Math.Sqrt(1 - a));
+        }
+    // Зберігаємо лише геометрію (без довільних властивостей від клієнта)
+    var clean = new JsonObject
+    {
+        ["type"] = "Feature",
+        ["properties"] = new JsonObject { ["name"] = name, ["planId"] = (input.PlanId is not null && Regex.IsMatch(input.PlanId, "^[0-9a-f]{8}$")) ? input.PlanId : null },
+        ["geometry"] = new JsonObject
+        {
+            ["type"] = "MultiLineString",
+            ["coordinates"] = new JsonArray(lines.Select(l => (JsonNode)new JsonArray(l.Select(c => (JsonNode)new JsonArray(c[0], c[1])).ToArray())).ToArray())
+        }
+    };
+    var entity = new UserRouteEntity { UserId = uid.Value, Name = name, Note = string.IsNullOrEmpty(note) ? null : note, Json = clean.ToJsonString(), Km = Math.Round(km, 2), CreatedAt = DateTime.UtcNow };
+    db.UserRoutes.Add(entity);
+    await db.SaveChangesAsync();
+    return Results.Ok(new { id = entity.Id, km = entity.Km });
+});
+
+app.MapDelete("/api/my/routes/{id:int}", async (int id, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var r = await db.UserRoutes.FirstOrDefaultAsync(x => x.Id == id && x.UserId == uid);
+    if (r is null) return Results.NotFound();
+    db.UserRoutes.Remove(r);
+    await db.SaveChangesAsync();
+    return Results.Ok(new { deleted = true });
+});
+
+// Профіль: змінити ім'я
+app.MapPost("/api/auth/profile", async (AuthInput input, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var u = await db.Users.FirstOrDefaultAsync(x => x.Id == uid);
+    if (u is null) return Results.StatusCode(401);
+    var name = (input.Name ?? "").Trim();
+    if (name.Length > 60) name = name[..60];
+    u.DisplayName = string.IsNullOrEmpty(name) ? null : name;
+    await db.SaveChangesAsync();
+    return Results.Ok(new { name = u.DisplayName });
+});
+
+// Змінити пароль: Password = поточний, Name = новий (поле перевикористано, щоб не плодити типи)
+app.MapPost("/api/auth/password", async (AuthInput input, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var u = await db.Users.FirstOrDefaultAsync(x => x.Id == uid);
+    if (u is null) return Results.StatusCode(401);
+    var newPass = input.Name ?? "";
+    if (!VerifyPassword(input.Password ?? "", u.PasswordHash)) return Results.BadRequest(new { error = "Поточний пароль невірний." });
+    if (newPass.Length < 8 || newPass.Length > 100) return Results.BadRequest(new { error = "Новий пароль має містити від 8 до 100 символів." });
+    u.PasswordHash = HashPassword(newPass);
+    await db.SaveChangesAsync();
+    return Results.Ok(new { ok = true });
+});
+
+// Видалити акаунт разом з усіма особистими маршрутами (потрібен пароль у Password)
+app.MapPost("/api/auth/delete", async (AuthInput input, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var u = await db.Users.FirstOrDefaultAsync(x => x.Id == uid);
+    if (u is null) return Results.StatusCode(401);
+    if (!VerifyPassword(input.Password ?? "", u.PasswordHash)) return Results.BadRequest(new { error = "Пароль невірний." });
+    db.UserRoutes.RemoveRange(db.UserRoutes.Where(r => r.UserId == uid));
+    db.DoneRoutes.RemoveRange(db.DoneRoutes.Where(r => r.UserId == uid));
+    db.Reviews.RemoveRange(db.Reviews.Where(r => r.UserId == uid));
+    db.Users.Remove(u);
+    await db.SaveChangesAsync();
+    await ctx.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+    return Results.Ok(new { deleted = true });
+});
+
+// ---------- Пройдені маршрути й відгуки ----------
+
+app.MapGet("/api/my/done", async (HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var list = await db.DoneRoutes.AsNoTracking().Where(d => d.UserId == uid).OrderByDescending(d => d.DoneAt).ToListAsync();
+    var slugs = list.Select(d => d.Slug).ToList();
+    var names = await db.Routes.AsNoTracking().Where(r => slugs.Contains(r.Slug)).ToDictionaryAsync(r => r.Slug, r => r.Name);
+    return Results.Ok(list.Select(d => new { slug = d.Slug, name = names.GetValueOrDefault(d.Slug, d.Slug), doneAt = d.DoneAt, note = d.Note }));
+});
+
+app.MapPut("/api/my/done/{slug}", async (string slug, DoneInput input, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    if (!await db.Routes.AnyAsync(r => r.Slug == slug)) return Results.NotFound();
+    var date = DateTime.UtcNow.Date;
+    if (!string.IsNullOrWhiteSpace(input.Date))
+    {
+        if (!DateTime.TryParseExact(input.Date, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out date))
+            return Results.BadRequest(new { error = "Некоректна дата." });
+        if (date > DateTime.UtcNow.Date.AddDays(1)) return Results.BadRequest(new { error = "Дата не може бути в майбутньому." });
+    }
+    var note = (input.Note ?? "").Trim();
+    if (note.Length > 500) note = note[..500];
+    var row = await db.DoneRoutes.FirstOrDefaultAsync(d => d.UserId == uid && d.Slug == slug);
+    if (row is null) { row = new DoneRouteEntity { UserId = uid.Value, Slug = slug }; db.DoneRoutes.Add(row); }
+    row.DoneAt = date.ToString("yyyy-MM-dd");
+    row.Note = string.IsNullOrEmpty(note) ? null : note;
+    await db.SaveChangesAsync();
+    return Results.Ok(new { slug, doneAt = row.DoneAt });
+});
+
+app.MapDelete("/api/my/done/{slug}", async (string slug, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var row = await db.DoneRoutes.FirstOrDefaultAsync(d => d.UserId == uid && d.Slug == slug);
+    if (row is null) return Results.NotFound();
+    db.DoneRoutes.Remove(row);
+    await db.SaveChangesAsync();
+    return Results.Ok(new { deleted = true });
+});
+
+app.MapGet("/api/my/reviews", async (HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var list = await db.Reviews.AsNoTracking().Where(r => r.UserId == uid).OrderByDescending(r => r.CreatedAt).ToListAsync();
+    var slugs = list.Select(d => d.Slug).ToList();
+    var names = await db.Routes.AsNoTracking().Where(r => slugs.Contains(r.Slug)).ToDictionaryAsync(r => r.Slug, r => r.Name);
+    return Results.Ok(list.Select(r => new { slug = r.Slug, name = names.GetValueOrDefault(r.Slug, r.Slug), scenery = r.Scenery, trailCondition = r.TrailCondition,
+        crowdedness = r.Crowdedness, safetyFeeling = r.SafetyFeeling, text = r.Text, createdAt = r.CreatedAt }));
+});
+
+app.MapGet("/api/my/reviews/{slug}", async (string slug, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var r = await db.Reviews.AsNoTracking().FirstOrDefaultAsync(x => x.UserId == uid && x.Slug == slug);
+    return r is null ? Results.NotFound() : Results.Ok(new { slug, scenery = r.Scenery, trailCondition = r.TrailCondition, crowdedness = r.Crowdedness, safetyFeeling = r.SafetyFeeling, text = r.Text });
+});
+
+app.MapPut("/api/my/reviews/{slug}", async (string slug, ReviewInput input, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    if (!await db.Routes.AnyAsync(r => r.Slug == slug)) return Results.NotFound();
+    if (new[] { input.Scenery, input.TrailCondition, input.Crowdedness, input.SafetyFeeling }.Any(v => v < 1 || v > 5))
+        return Results.BadRequest(new { error = "Кожна оцінка має бути від 1 до 5." });
+    var text = (input.Text ?? "").Trim();
+    if (text.Length > 2000) text = text[..2000];
+    var row = await db.Reviews.FirstOrDefaultAsync(r => r.UserId == uid && r.Slug == slug);
+    if (row is null) { row = new ReviewEntity { UserId = uid.Value, Slug = slug, CreatedAt = DateTime.UtcNow }; db.Reviews.Add(row); }
+    row.Scenery = input.Scenery; row.TrailCondition = input.TrailCondition; row.Crowdedness = input.Crowdedness; row.SafetyFeeling = input.SafetyFeeling;
+    row.Text = string.IsNullOrEmpty(text) ? null : text;
+    await db.SaveChangesAsync();
+    return Results.Ok(new { saved = true });
+});
+
+app.MapDelete("/api/my/reviews/{slug}", async (string slug, HttpContext ctx, AppDbContext db) =>
+{
+    var uid = CurrentUserId(ctx);
+    if (uid is null) return Results.StatusCode(401);
+    var row = await db.Reviews.FirstOrDefaultAsync(r => r.UserId == uid && r.Slug == slug);
+    if (row is null) return Results.NotFound();
+    db.Reviews.Remove(row);
+    await db.SaveChangesAsync();
+    return Results.Ok(new { deleted = true });
+});
+
+// Публічні відгуки з текстом (без пошти автора)
+app.MapGet("/api/routes/{slug}/reviews", async (string slug, AppDbContext db) =>
+{
+    var rows = await (from r in db.Reviews.AsNoTracking()
+                      join u in db.Users.AsNoTracking() on r.UserId equals u.Id
+                      where r.Slug == slug && r.Text != null
+                      orderby r.CreatedAt descending
+                      select new { author = u.DisplayName ?? "Мандрівник", r.Scenery, r.TrailCondition, r.Crowdedness, r.SafetyFeeling, r.Text, r.CreatedAt }).Take(50).ToListAsync();
+    return Results.Ok(rows.Select(r => new { r.author, scenery = r.Scenery, trailCondition = r.TrailCondition, crowdedness = r.Crowdedness, safetyFeeling = r.SafetyFeeling, text = r.Text, createdAt = r.CreatedAt }));
 });
 
 app.Run();

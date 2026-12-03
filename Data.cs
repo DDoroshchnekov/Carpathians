@@ -72,6 +72,52 @@ public class SavedPlanEntity
     public DateTime CreatedAt { get; set; }
 }
 
+// Користувач сайту (реєстрація за e-mail + пароль; пароль зберігається лише як PBKDF2-хеш)
+public class UserEntity
+{
+    public int Id { get; set; }
+    public string Email { get; set; } = "";
+    public string PasswordHash { get; set; } = "";
+    public string? DisplayName { get; set; }
+    public DateTime CreatedAt { get; set; }
+}
+
+// Особистий маршрут користувача: бачить і змінює лише власник
+public class UserRouteEntity
+{
+    public int Id { get; set; }
+    public int UserId { get; set; }
+    public string Name { get; set; } = "";
+    public string? Note { get; set; }
+    public string Json { get; set; } = "";          // GeoJSON Feature (MultiLineString) + властивості
+    public double Km { get; set; }
+    public DateTime CreatedAt { get; set; }
+}
+
+// Позначка «пройдено» (один запис на користувача й маршрут)
+public class DoneRouteEntity
+{
+    public int Id { get; set; }
+    public int UserId { get; set; }
+    public string Slug { get; set; } = "";
+    public string DoneAt { get; set; } = "";        // дата yyyy-MM-dd
+    public string? Note { get; set; }
+}
+
+// Відгук користувача: чотири оцінки + текст (один на користувача й маршрут)
+public class ReviewEntity
+{
+    public int Id { get; set; }
+    public int UserId { get; set; }
+    public string Slug { get; set; } = "";
+    public int Scenery { get; set; }
+    public int TrailCondition { get; set; }
+    public int Crowdedness { get; set; }
+    public int SafetyFeeling { get; set; }
+    public string? Text { get; set; }
+    public DateTime CreatedAt { get; set; }
+}
+
 // ---------- Контекст бази даних ----------
 
 public class AppDbContext : DbContext
@@ -83,6 +129,10 @@ public class AppDbContext : DbContext
     public DbSet<PlaceEntity> Places => Set<PlaceEntity>();
     public DbSet<RatingEntity> Ratings => Set<RatingEntity>();
     public DbSet<SavedPlanEntity> SavedPlans => Set<SavedPlanEntity>();
+    public DbSet<UserEntity> Users => Set<UserEntity>();
+    public DbSet<UserRouteEntity> UserRoutes => Set<UserRouteEntity>();
+    public DbSet<DoneRouteEntity> DoneRoutes => Set<DoneRouteEntity>();
+    public DbSet<ReviewEntity> Reviews => Set<ReviewEntity>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -90,6 +140,10 @@ public class AppDbContext : DbContext
         modelBuilder.Entity<PeakEntity>().HasIndex(p => p.Slug).IsUnique();
         modelBuilder.Entity<PlaceEntity>().HasIndex(p => p.Slug).IsUnique();
         modelBuilder.Entity<SavedPlanEntity>().HasKey(p => p.Id);
+        modelBuilder.Entity<UserEntity>().HasIndex(u => u.Email).IsUnique();
+        modelBuilder.Entity<UserRouteEntity>().HasIndex(r => r.UserId);
+        modelBuilder.Entity<DoneRouteEntity>().HasIndex(r => new { r.UserId, r.Slug }).IsUnique();
+        modelBuilder.Entity<ReviewEntity>().HasIndex(r => new { r.UserId, r.Slug }).IsUnique();
     }
 }
 
@@ -222,3 +276,7 @@ public record RatingSummary(int Count, double Scenery, double TrailCondition, do
 public record RouteExtra(string? Range, int? Days, string? RouteType, string? TargetName, double? TargetElev, (double Lat, double Lon)? Summit);
 public record PlaceDto(string Slug, string Kind, string? Name, int? ElevationM, double Lat, double Lon, string? Note, bool Confirmed);
 public record PlanInput(string? Name, JsonElement Plan);
+public record AuthInput(string? Email, string? Password, string? Name);
+public record MyRouteInput(string? Name, string? Note, JsonElement Feature, string? PlanId);
+public record DoneInput(string? Date, string? Note);
+public record ReviewInput(int Scenery, int TrailCondition, int Crowdedness, int SafetyFeeling, string? Text);

@@ -367,5 +367,5 @@ C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\bin\Debug\net9.0\publish
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\bin\Debug\net9.0\publish\schema\peak.schema.json
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\bin\Debug\net9.0\publish\schema\route.schema.json
 C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\bin\Debug\net9.0\publish\schema\segment.schema.json
-C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Debug\net9.0\compressed\rf7hjn9r22-{0}-5sbt3mewlp-5sbt3mewlp.gz
-C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Debug\net9.0\compressed\o58xzgun85-{0}-8lyzha41p9-8lyzha41p9.gz
+C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Debug\net9.0\compressed\rf7hjn9r22-{0}-jgix4mwe1y-jgix4mwe1y.gz
+C:\Users\хз\Desktop\Carpathians-main\Carpathians-main\obj\Debug\net9.0\compressed\o58xzgun85-{0}-yrzxjm9v1c-yrzxjm9v1c.gz
