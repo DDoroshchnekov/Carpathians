@@ -402,7 +402,7 @@
       "name": "Славське",
       "kind": "base",
       "massif": "Бескиди",
-      "elevation_m": null,
+      "elevation_m": 600,
       "coordinates": {
         "lat": 48.84487,
         "lon": 23.44482

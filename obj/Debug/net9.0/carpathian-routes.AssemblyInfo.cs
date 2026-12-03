@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("carpathian-routes")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+42f0f219fc868bd4b14d243b4c7d1593b24553aa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f92f16f80696446331f4d11f259fa0c19805605")]
 [assembly: System.Reflection.AssemblyProductAttribute("carpathian-routes")]
 [assembly: System.Reflection.AssemblyTitleAttribute("carpathian-routes")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,104 +1,104 @@
 {
- "id": "carpathians-kostrych-bystrets-001",
- "slug": "kostrych-bystrets",
- "name": "Кострич з Бистреця",
- "summary": "Одноденний маршрут з Бистреця на Кострич (1516 м) і Кострицю (1589 м) і назад.",
- "description": "Повернення тим самим шляхом.",
- "region": {
-  "oblast": "Івано-Франківська область",
-  "range": "Чорногірський хребет, Українські Карпати",
-  "nearest_settlement": "Бистрець"
- },
- "route_type": "radial",
- "target_peak": {
-  "name": "Кострича",
-  "elevation_m": 1589
- },
- "start": {
-  "name": "Бистрець",
-  "elevation_m": 743
- },
- "finish": {
-  "name": "Бистрець",
-  "elevation_m": 743
- },
- "waypoints": [
-  {
-   "name": "Бистрець (старт/фініш)",
-   "type": "start",
-   "elevation_m": 743
+  "id": "carpathians-kostrych-bystrets-001",
+  "slug": "kostrych-bystrets",
+  "name": "Кострич з Бистреця",
+  "summary": "Одноденний маршрут з Бистреця на Кострич (1516 м) і Кострицю (1589 м) і назад.",
+  "description": "Повернення тим самим шляхом.",
+  "region": {
+    "oblast": "Івано-Франківська область",
+    "range": "Хребет Кострич, Українські Карпати",
+    "nearest_settlement": "Бистрець"
   },
-  {
-   "name": "Ружа Важковата",
-   "type": "peak",
-   "elevation_m": 1341
+  "route_type": "radial",
+  "target_peak": {
+    "name": "Кострича",
+    "elevation_m": 1589
   },
-  {
-   "name": "Явірник",
-   "type": "peak",
-   "elevation_m": 1460
+  "start": {
+    "name": "Бистрець",
+    "elevation_m": 743
   },
-  {
-   "name": "Кострич",
-   "type": "peak",
-   "elevation_m": 1516
+  "finish": {
+    "name": "Бистрець",
+    "elevation_m": 743
   },
-  {
-   "name": "Кострича",
-   "type": "summit",
-   "elevation_m": 1589
-  }
- ],
- "metrics": {
-  "distance_km": 13.4,
-  "elevation_gain_m": 904,
-  "min_elevation_m": 743,
-  "max_elevation_m": 1589,
-  "days": 1,
-  "duration_hours": {
-   "min": 6,
-   "max": 10
-  }
- },
- "difficulty": {
-  "overall_level": "moderate",
-  "overall_score": 2.45,
-  "scores": {
-   "physical": 3,
-   "technical": 1.5,
-   "navigation": 2.5,
-   "objective_hazards": 2.5,
-   "remoteness": 2.5
-  }
- },
- "season": {
-  "recommended_months": [
-   6,
-   7,
-   8,
-   9
+  "waypoints": [
+    {
+      "name": "Бистрець (старт/фініш)",
+      "type": "start",
+      "elevation_m": 743
+    },
+    {
+      "name": "Ружа Важковата",
+      "type": "peak",
+      "elevation_m": 1341
+    },
+    {
+      "name": "Явірник",
+      "type": "peak",
+      "elevation_m": 1460
+    },
+    {
+      "name": "Кострич",
+      "type": "peak",
+      "elevation_m": 1516
+    },
+    {
+      "name": "Кострича",
+      "type": "summit",
+      "elevation_m": 1589
+    }
   ],
-  "winter_accessible": false
- },
- "surface": [
-  "forest_path",
-  "alpine_meadow"
- ],
- "access": {
-  "how_to_get": "Старт і фініш у Бистреці."
- },
- "points_of_interest": [
-  {
-   "name": "Сироварня",
-   "type": "poi",
-   "elevation_m": 1249
-  }
- ],
- "sources": [
-  {
-   "title": "Кострич з села Бистрець (vpohid.com.ua)",
-   "url": "https://vpohid.com.ua/routes/v/route/69/",
-   "used_for": "довжина, набір, висоти точок"
-  }
- ]
+  "metrics": {
+    "distance_km": 13.4,
+    "elevation_gain_m": 904,
+    "min_elevation_m": 743,
+    "max_elevation_m": 1589,
+    "days": 1,
+    "duration_hours": {
+      "min": 6,
+      "max": 10
+    }
+  },
+  "difficulty": {
+    "overall_level": "moderate",
+    "overall_score": 2.45,
+    "scores": {
+      "physical": 3,
+      "technical": 1.5,
+      "navigation": 2.5,
+      "objective_hazards": 2.5,
+      "remoteness": 2.5
+    }
+  },
+  "season": {
+    "recommended_months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "winter_accessible": false
+  },
+  "surface": [
+    "forest_path",
+    "alpine_meadow"
+  ],
+  "access": {
+    "how_to_get": "Старт і фініш у Бистреці."
+  },
+  "points_of_interest": [
+    {
+      "name": "Сироварня",
+      "type": "poi",
+      "elevation_m": 1249
+    }
+  ],
+  "sources": [
+    {
+      "title": "Кострич з села Бистрець (vpohid.com.ua)",
+      "url": "https://vpohid.com.ua/routes/v/route/69/",
+      "used_for": "довжина, набір, висоти точок"
+    }
+  ]
 }
